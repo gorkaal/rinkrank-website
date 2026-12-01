@@ -230,28 +230,28 @@
       "game_count": 92
     },
     "u18-a-east": {
-      "as_of_toronto": "2026-11-17",
-      "collected_at_utc": "2026-11-18T03:09:18+00:00",
+      "as_of_toronto": "2026-12-01",
+      "collected_at_utc": "2026-12-01T09:28:30+00:00",
       "team_count": 8,
-      "game_count": 42
+      "game_count": 59
     },
     "u18-a-west": {
-      "as_of_toronto": "2026-11-17",
-      "collected_at_utc": "2026-11-18T03:10:07+00:00",
+      "as_of_toronto": "2026-12-01",
+      "collected_at_utc": "2026-12-01T09:29:19+00:00",
       "team_count": 7,
-      "game_count": 29
+      "game_count": 45
     },
     "u18-aa": {
-      "as_of_toronto": "2026-11-17",
-      "collected_at_utc": "2026-11-18T03:11:09+00:00",
+      "as_of_toronto": "2026-12-01",
+      "collected_at_utc": "2026-12-01T09:30:23+00:00",
       "team_count": 13,
-      "game_count": 68
+      "game_count": 91
     },
     "u18-aaa": {
-      "as_of_toronto": "2026-11-17",
-      "collected_at_utc": "2026-11-18T03:12:07+00:00",
+      "as_of_toronto": "2026-12-01",
+      "collected_at_utc": "2026-12-01T09:31:24+00:00",
       "team_count": 12,
-      "game_count": 65
+      "game_count": 92
     }
   }
 }
