@@ -1,5 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; font-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Club Rankings · PuckLadder</title>
 <meta name="description" content="Independent club rankings across verified GTHL divisions">
 <link rel="stylesheet" href="./club-style.css"></head><body><main class="wrap">
@@ -12,5 +14,5 @@
 <div class="scroll" role="region" tabindex="0" aria-label="Sortable club rankings table"><table class="clubLeaders"><thead id="tableHead"></thead><tbody id="tableBody"><tr><td>Loading…</td></tr></tbody></table></div><p class="meta" id="rowCount"></p></section>
 <details class="details"><summary>Club rankings methodology and coverage</summary><p>Each team receives a normalized divisional percentile of (division size − League Rank) ÷ (division size − 1) × 100. A club's score is the unweighted average of its eligible teams' percentiles. Divisions with fewer than two teams do not contribute to that average. Ties are broken by Club Win % and then lower average Power Rank. Category filters include only teams in the selected A, AA and/or AAA categories. A club's average considers its eligible teams equally, regardless of how many teams the club fields in a category. All averages use existing verified team-level values; no power ratings are recalculated.</p><p>Win % = (wins + 0.5 × ties) ÷ games × 100. Zero-game records have unavailable win percentages, never zero. Club rankings are generated solely from PuckLadder’s verified division datasets. Every included team is assigned to one club. Clubs absent from the verified data are excluded, and operating fewer teams or age groups does not lower coverage. GP, W, L, T, GF, GA and points are summed across included teams.</p><p>League Rank refers to published GTHL division position; Power Rank and Momentum are independent PuckLadder analytics. Average ranks are descriptive, not the club ranking formula.</p></details>
 <p class="timestamp" id="verifiedAt">Checking verified collection timestamps…</p>
-<footer class="footer">Independent of the GTHL · Derived only from verified 2026–27 division snapshots · <a href="./index.html">Team rankings</a> · <a href="https://gthlcanada.com/standing/">GTHL standings</a></footer>
+<footer class="footer">Independent of the GTHL · Derived only from verified 2026–27 division snapshots · <a href="./index.html">Team rankings</a> · <a href="https://gthlcanada.com/standing/">GTHL standings</a> · <a href="./privacy.html">Privacy</a></footer>
 </main><script src="./club-ui.js" defer></script></body></html>
