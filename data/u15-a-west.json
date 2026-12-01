@@ -1,119 +1,119 @@
 {
-  "as_of_toronto": "2026-11-19",
+  "as_of_toronto": "2026-12-01",
   "division": "GTHL U15 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 27,
+  "game_count": 39,
   "team_count": 6,
   "rankings": [
     {
       "rank": "1",
       "team": "Vaughan Panthers",
-      "power_rating": "1.9274",
-      "momentum_rating": "0.9654",
-      "games_played": "9",
+      "power_rating": "2.1886",
+      "momentum_rating": "2.6633",
+      "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Vaughan Rangers",
-      "power_rating": "1.7982",
-      "momentum_rating": "1.7154",
-      "games_played": "10",
+      "power_rating": "1.9915",
+      "momentum_rating": "2.4242",
+      "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "3",
-      "team": "Humber Valley Sharks",
-      "power_rating": "1.0957",
-      "momentum_rating": "2.3857",
-      "games_played": "8",
-      "rank_change": 0
+      "team": "Duffield Devils",
+      "power_rating": "0.5609",
+      "momentum_rating": "0.3755",
+      "games_played": "13",
+      "rank_change": 1
     },
     {
       "rank": "4",
-      "team": "Duffield Devils",
-      "power_rating": "0.5368",
-      "momentum_rating": "1.0313",
-      "games_played": "9",
-      "rank_change": 0
+      "team": "Humber Valley Sharks",
+      "power_rating": "0.37",
+      "momentum_rating": "-1.2333",
+      "games_played": "12",
+      "rank_change": -1
     },
     {
       "rank": "5",
       "team": "West Mall Lightning",
-      "power_rating": "-0.4939",
-      "momentum_rating": "-1.7576",
-      "games_played": "9",
+      "power_rating": "-0.3443",
+      "momentum_rating": "-0.1367",
+      "games_played": "12",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Toronto Eagles",
-      "power_rating": "-4.8642",
-      "momentum_rating": "-4.34",
-      "games_played": "9",
+      "power_rating": "-4.7667",
+      "momentum_rating": "-4.093",
+      "games_played": "14",
       "rank_change": 0
     }
   ],
   "standings": [
     {
       "team": "Vaughan Rangers",
-      "gp": "10",
-      "w": "6",
+      "gp": "14",
+      "w": "10",
       "l": "2",
       "t": "2",
-      "gf": "61",
-      "ga": "25",
-      "pts": "14"
+      "gf": "95",
+      "ga": "32",
+      "pts": "22"
     },
     {
       "team": "Vaughan Panthers",
-      "gp": "9",
-      "w": "6",
+      "gp": "13",
+      "w": "10",
       "l": "2",
       "t": "1",
-      "gf": "40",
-      "ga": "17",
-      "pts": "13"
-    },
-    {
-      "team": "Humber Valley Sharks",
-      "gp": "8",
-      "w": "5",
-      "l": "3",
-      "t": "0",
-      "gf": "36",
+      "gf": "65",
       "ga": "22",
-      "pts": "10"
+      "pts": "21"
     },
     {
       "team": "Duffield Devils",
-      "gp": "9",
-      "w": "4",
-      "l": "3",
+      "gp": "13",
+      "w": "6",
+      "l": "5",
       "t": "2",
-      "gf": "40",
-      "ga": "24",
-      "pts": "10"
+      "gf": "56",
+      "ga": "38",
+      "pts": "14"
     },
     {
       "team": "West Mall Lightning",
-      "gp": "9",
-      "w": "3",
-      "l": "5",
+      "gp": "12",
+      "w": "5",
+      "l": "6",
       "t": "1",
-      "gf": "24",
-      "ga": "35",
-      "pts": "7"
+      "gf": "34",
+      "ga": "43",
+      "pts": "11"
+    },
+    {
+      "team": "Humber Valley Sharks",
+      "gp": "12",
+      "w": "5",
+      "l": "7",
+      "t": "0",
+      "gf": "42",
+      "ga": "39",
+      "pts": "10"
     },
     {
       "team": "Toronto Eagles",
-      "gp": "9",
+      "gp": "14",
       "w": "0",
-      "l": "9",
+      "l": "14",
       "t": "0",
-      "gf": "3",
-      "ga": "81",
+      "gf": "7",
+      "ga": "125",
       "pts": "0"
     }
   ],
@@ -360,10 +360,118 @@
       "home_score": "3",
       "arena": "Garnet A Williams Arena",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-11-20",
+      "away": "Humber Valley Sharks",
+      "away_score": "1",
+      "home": "Vaughan Panthers",
+      "home_score": "2",
+      "arena": "Scotiabank Pond 2",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-11-20",
+      "away": "Toronto Eagles",
+      "away_score": "1",
+      "home": "West Mall Lightning",
+      "home_score": "6",
+      "arena": "Etobicoke Centennial East",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-11-22",
+      "away": "Toronto Eagles",
+      "away_score": "1",
+      "home": "Duffield Devils",
+      "home_score": "7",
+      "arena": "Scotiabank Pond 2",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-11-22",
+      "away": "West Mall Lightning",
+      "away_score": "3",
+      "home": "Humber Valley Sharks",
+      "home_score": "2",
+      "arena": "CWENCH Centre Etobicoke 2",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-11-23",
+      "away": "Duffield Devils",
+      "away_score": "4",
+      "home": "Vaughan Rangers",
+      "home_score": "5",
+      "arena": "Vaughan Sports Village A",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-11-23",
+      "away": "Toronto Eagles",
+      "away_score": "1",
+      "home": "Vaughan Panthers",
+      "home_score": "11",
+      "arena": "Vaughan Sports Village B",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-11-24",
+      "away": "Vaughan Panthers",
+      "away_score": "5",
+      "home": "West Mall Lightning",
+      "home_score": "1",
+      "arena": "Mississauga Sports and Entertainment Centre 2",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-11-25",
+      "away": "Vaughan Rangers",
+      "away_score": "10",
+      "home": "Toronto Eagles",
+      "home_score": "0",
+      "arena": "Lambton",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-11-27",
+      "away": "Vaughan Rangers",
+      "away_score": "9",
+      "home": "Humber Valley Sharks",
+      "home_score": "2",
+      "arena": "Westwood 1",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-11-29",
+      "away": "Duffield Devils",
+      "away_score": "3",
+      "home": "Humber Valley Sharks",
+      "home_score": "1",
+      "arena": "CWENCH Centre Etobicoke 1",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Duffield Devils",
+      "away_score": "2",
+      "home": "Vaughan Panthers",
+      "home_score": "7",
+      "arena": "Vaughan Sports Village B",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Toronto Eagles",
+      "away_score": "1",
+      "home": "Vaughan Rangers",
+      "home_score": "10",
+      "arena": "Vaughan Sports Village A",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 1,
+    "added": 12,
     "changed": 0,
     "removed": 0
   },
