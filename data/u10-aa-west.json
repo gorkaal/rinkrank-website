@@ -12,7 +12,7 @@
       "power_rating": "2.467",
       "momentum_rating": "1.8121",
       "games_played": "12",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "2",
@@ -20,7 +20,7 @@
       "power_rating": "2.4013",
       "momentum_rating": "1.3513",
       "games_played": "14",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "3",
@@ -36,7 +36,7 @@
       "power_rating": "1.3634",
       "momentum_rating": "2.1938",
       "games_played": "15",
-      "rank_change": 3
+      "rank_change": 0
     },
     {
       "rank": "5",
@@ -52,7 +52,7 @@
       "power_rating": "0.8593",
       "momentum_rating": "1.9302",
       "games_played": "13",
-      "rank_change": 2
+      "rank_change": 0
     },
     {
       "rank": "7",
@@ -60,7 +60,7 @@
       "power_rating": "0.4019",
       "momentum_rating": "-1.6814",
       "games_played": "15",
-      "rank_change": -3
+      "rank_change": 0
     },
     {
       "rank": "8",
@@ -68,7 +68,7 @@
       "power_rating": "0.1252",
       "momentum_rating": "-1.4409",
       "games_played": "12",
-      "rank_change": -2
+      "rank_change": 0
     },
     {
       "rank": "9",
@@ -76,7 +76,7 @@
       "power_rating": "-0.1075",
       "momentum_rating": "-0.5916",
       "games_played": "12",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "10",
@@ -84,7 +84,7 @@
       "power_rating": "-0.1815",
       "momentum_rating": "-1.0047",
       "games_played": "14",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "11",
@@ -1173,7 +1173,7 @@
     }
   ],
   "changes": {
-    "added": 24,
+    "added": 0,
     "changed": 0,
     "removed": 0
   },

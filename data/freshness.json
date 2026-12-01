@@ -8,28 +8,28 @@
       "game_count": 98
     },
     "u10-a-west": {
-      "as_of_toronto": "2026-11-19",
-      "collected_at_utc": "2026-11-19T07:18:43+00:00",
+      "as_of_toronto": "2026-12-01",
+      "collected_at_utc": "2026-12-01T11:49:25+00:00",
       "team_count": 8,
-      "game_count": 37
+      "game_count": 52
     },
     "u10-aa-east": {
       "as_of_toronto": "2026-12-01",
-      "collected_at_utc": "2026-12-01T08:30:40+00:00",
+      "collected_at_utc": "2026-12-01T11:50:26+00:00",
       "team_count": 12,
       "game_count": 81
     },
     "u10-aa-west": {
       "as_of_toronto": "2026-12-01",
-      "collected_at_utc": "2026-12-01T08:31:48+00:00",
+      "collected_at_utc": "2026-12-01T11:51:40+00:00",
       "team_count": 15,
       "game_count": 99
     },
     "u10-aaa": {
-      "as_of_toronto": "2026-11-19",
-      "collected_at_utc": "2026-11-19T07:21:48+00:00",
+      "as_of_toronto": "2026-12-01",
+      "collected_at_utc": "2026-12-01T11:52:37+00:00",
       "team_count": 12,
-      "game_count": 62
+      "game_count": 77
     },
     "u11-a-east": {
       "as_of_toronto": "2026-12-01",
