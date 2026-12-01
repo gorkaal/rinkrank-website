@@ -36,7 +36,7 @@
       "power_rating": "1.4015",
       "momentum_rating": "2.2698",
       "games_played": "13",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "5",
@@ -44,7 +44,7 @@
       "power_rating": "1.1631",
       "momentum_rating": "0.5976",
       "games_played": "13",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "6",
@@ -84,7 +84,7 @@
       "power_rating": "-2.8267",
       "momentum_rating": "-1.9592",
       "games_played": "13",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "11",
@@ -92,7 +92,7 @@
       "power_rating": "-3.0552",
       "momentum_rating": "-3.0744",
       "games_played": "15",
-      "rank_change": -1
+      "rank_change": 0
     }
   ],
   "standings": [
@@ -876,7 +876,7 @@
     }
   ],
   "changes": {
-    "added": 17,
+    "added": 0,
     "changed": 0,
     "removed": 0
   },
