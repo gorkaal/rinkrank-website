@@ -1,88 +1,88 @@
 {
-  "as_of_toronto": "2026-12-01",
+  "as_of_toronto": "2026-12-02",
   "division": "GTHL U15 AA West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 62,
+  "game_count": 63,
   "team_count": 10,
   "rankings": [
     {
       "rank": "1",
       "team": "Greater Toronto Capitals",
-      "power_rating": "2.7857",
-      "momentum_rating": "2.0571",
+      "power_rating": "2.8319",
+      "momentum_rating": "2.044",
       "games_played": "12",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Mississauga Beast",
-      "power_rating": "2.5431",
-      "momentum_rating": "1.833",
+      "power_rating": "2.5419",
+      "momentum_rating": "2.0356",
       "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "3",
-      "team": "Mississauga Terriers",
-      "power_rating": "1.0008",
-      "momentum_rating": "0.8196",
+      "team": "Vaughan Rangers",
+      "power_rating": "0.9333",
+      "momentum_rating": "1.0246",
       "games_played": "12",
-      "rank_change": 0
+      "rank_change": 1
     },
     {
       "rank": "4",
-      "team": "Vaughan Rangers",
-      "power_rating": "0.913",
-      "momentum_rating": "1.1992",
-      "games_played": "12",
-      "rank_change": 0
+      "team": "Mississauga Rattlers",
+      "power_rating": "0.7851",
+      "momentum_rating": "1.573",
+      "games_played": "13",
+      "rank_change": 1
     },
     {
       "rank": "5",
-      "team": "Mississauga Rattlers",
-      "power_rating": "0.4775",
-      "momentum_rating": "0.5287",
-      "games_played": "12",
-      "rank_change": 0
+      "team": "Mississauga Terriers",
+      "power_rating": "0.6931",
+      "momentum_rating": "0.1446",
+      "games_played": "13",
+      "rank_change": -2
     },
     {
       "rank": "6",
       "team": "Faustina Toros",
-      "power_rating": "-0.1045",
-      "momentum_rating": "0.9714",
+      "power_rating": "-0.1318",
+      "momentum_rating": "0.7326",
       "games_played": "11",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Toronto Eagles",
-      "power_rating": "-1.2552",
-      "momentum_rating": "-2.05",
+      "power_rating": "-1.2748",
+      "momentum_rating": "-2.1364",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Humber Valley Sharks",
-      "power_rating": "-1.3534",
-      "momentum_rating": "-0.6804",
+      "power_rating": "-1.3768",
+      "momentum_rating": "-0.7397",
       "games_played": "12",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Avalanche",
-      "power_rating": "-2.3872",
-      "momentum_rating": "-2.6001",
+      "power_rating": "-2.3857",
+      "momentum_rating": "-2.5459",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Streetsville Tigers",
-      "power_rating": "-2.6199",
-      "momentum_rating": "-2.0784",
+      "power_rating": "-2.6163",
+      "momentum_rating": "-2.1325",
       "games_played": "12",
       "rank_change": 0
     }
@@ -120,23 +120,23 @@
     },
     {
       "team": "Mississauga Terriers",
-      "gp": "12",
+      "gp": "13",
       "w": "8",
-      "l": "3",
+      "l": "4",
       "t": "1",
-      "gf": "45",
-      "ga": "28",
+      "gf": "46",
+      "ga": "33",
       "pts": "17"
     },
     {
       "team": "Mississauga Rattlers",
-      "gp": "12",
-      "w": "4",
+      "gp": "13",
+      "w": "5",
       "l": "4",
       "t": "4",
-      "gf": "37",
-      "ga": "35",
-      "pts": "12"
+      "gf": "42",
+      "ga": "36",
+      "pts": "14"
     },
     {
       "team": "Faustina Toros",
@@ -747,10 +747,19 @@
       "home_score": "5",
       "arena": "Vaughan Sports Village C",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-01",
+      "away": "Mississauga Rattlers",
+      "away_score": "5",
+      "home": "Mississauga Terriers",
+      "home_score": "1",
+      "arena": "Mississauga Sports and Entertainment Centre 2",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 15,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },

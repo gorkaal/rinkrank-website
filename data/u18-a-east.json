@@ -1,72 +1,72 @@
 {
-  "as_of_toronto": "2026-12-01",
+  "as_of_toronto": "2026-12-02",
   "division": "GTHL U18 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 59,
+  "game_count": 61,
   "team_count": 8,
   "rankings": [
     {
       "rank": "1",
       "team": "North Toronto",
-      "power_rating": "2.3226",
-      "momentum_rating": "1.637",
-      "games_played": "14",
+      "power_rating": "2.4695",
+      "momentum_rating": "2.8836",
+      "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Forest Hill",
-      "power_rating": "2.0559",
-      "momentum_rating": "2.1374",
-      "games_played": "14",
+      "power_rating": "1.9909",
+      "momentum_rating": "1.2463",
+      "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Avenue Road Ducks",
-      "power_rating": "0.9629",
-      "momentum_rating": "0.3584",
-      "games_played": "13",
+      "power_rating": "1.0222",
+      "momentum_rating": "0.2093",
+      "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Victoria Village Mustangs",
-      "power_rating": "0.8213",
-      "momentum_rating": "-0.0072",
+      "power_rating": "0.8248",
+      "momentum_rating": "0.1336",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-0.143",
-      "momentum_rating": "0.7483",
+      "power_rating": "-0.1555",
+      "momentum_rating": "0.4188",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "York Mills",
-      "power_rating": "-1.001",
-      "momentum_rating": "0.3259",
-      "games_played": "16",
+      "power_rating": "-1.1341",
+      "momentum_rating": "-0.0037",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Ted Reeve Thunder",
-      "power_rating": "-2.1649",
-      "momentum_rating": "-3.2249",
+      "power_rating": "-2.1648",
+      "momentum_rating": "-3.0689",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Leaside Flames",
-      "power_rating": "-2.8537",
-      "momentum_rating": "-1.9749",
+      "power_rating": "-2.8529",
+      "momentum_rating": "-1.8189",
       "games_played": "15",
       "rank_change": 0
     }
@@ -74,23 +74,23 @@
   "standings": [
     {
       "team": "North Toronto",
-      "gp": "14",
-      "w": "12",
+      "gp": "15",
+      "w": "13",
       "l": "1",
       "t": "1",
-      "gf": "78",
+      "gf": "85",
       "ga": "27",
-      "pts": "25"
+      "pts": "27"
     },
     {
       "team": "Forest Hill",
-      "gp": "14",
+      "gp": "15",
       "w": "11",
       "l": "3",
-      "t": "0",
-      "gf": "66",
-      "ga": "29",
-      "pts": "22"
+      "t": "1",
+      "gf": "69",
+      "ga": "32",
+      "pts": "23"
     },
     {
       "team": "Scarborough Ice Raiders",
@@ -104,13 +104,13 @@
     },
     {
       "team": "Avenue Road Ducks",
-      "gp": "13",
+      "gp": "14",
       "w": "7",
       "l": "4",
-      "t": "2",
-      "gf": "58",
-      "ga": "39",
-      "pts": "16"
+      "t": "3",
+      "gf": "61",
+      "ga": "42",
+      "pts": "17"
     },
     {
       "team": "Victoria Village Mustangs",
@@ -124,12 +124,12 @@
     },
     {
       "team": "York Mills",
-      "gp": "16",
+      "gp": "17",
       "w": "6",
-      "l": "7",
+      "l": "8",
       "t": "3",
       "gf": "38",
-      "ga": "52",
+      "ga": "59",
       "pts": "15"
     },
     {
@@ -684,10 +684,28 @@
       "home_score": "4",
       "arena": "Scarborough Gardens",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-01",
+      "away": "Avenue Road Ducks",
+      "away_score": "3",
+      "home": "Forest Hill",
+      "home_score": "3",
+      "arena": "Forest Hill/Larry Grossman",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-01",
+      "away": "North Toronto",
+      "away_score": "7",
+      "home": "York Mills",
+      "home_score": "0",
+      "arena": "Scotiabank Pond 3",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 17,
+    "added": 2,
     "changed": 0,
     "removed": 0
   },

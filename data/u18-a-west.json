@@ -1,5 +1,5 @@
 {
-  "as_of_toronto": "2026-12-01",
+  "as_of_toronto": "2026-12-02",
   "division": "GTHL U18 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
@@ -28,7 +28,7 @@
       "power_rating": "1.2143",
       "momentum_rating": "2.1423",
       "games_played": "12",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "4",
@@ -36,7 +36,7 @@
       "power_rating": "0.9952",
       "momentum_rating": "0.1837",
       "games_played": "13",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "5",
@@ -543,7 +543,7 @@
     }
   ],
   "changes": {
-    "added": 16,
+    "added": 0,
     "changed": 0,
     "removed": 0
   },

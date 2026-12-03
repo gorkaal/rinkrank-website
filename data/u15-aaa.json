@@ -1,5 +1,5 @@
 {
-  "as_of_toronto": "2026-12-01",
+  "as_of_toronto": "2026-12-02",
   "division": "GTHL U15 AAA",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
@@ -28,7 +28,7 @@
       "power_rating": "1.8682",
       "momentum_rating": "2.6128",
       "games_played": "15",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "4",
@@ -36,7 +36,7 @@
       "power_rating": "1.8149",
       "momentum_rating": "2.5709",
       "games_played": "15",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "5",
@@ -44,7 +44,7 @@
       "power_rating": "1.1211",
       "momentum_rating": "-0.239",
       "games_played": "14",
-      "rank_change": -2
+      "rank_change": 0
     },
     {
       "rank": "6",
@@ -1020,8 +1020,8 @@
     }
   ],
   "changes": {
-    "added": 21,
-    "changed": 1,
+    "added": 0,
+    "changed": 0,
     "removed": 0
   },
   "quality": {
