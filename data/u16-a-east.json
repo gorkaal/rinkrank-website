@@ -1,16 +1,16 @@
 {
-  "as_of_toronto": "2026-12-02",
+  "as_of_toronto": "2026-12-03",
   "division": "GTHL U16 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 74,
+  "game_count": 75,
   "team_count": 11,
   "rankings": [
     {
       "rank": "1",
       "team": "Markham Islanders",
-      "power_rating": "3.429",
-      "momentum_rating": "3.7834",
+      "power_rating": "3.4396",
+      "momentum_rating": "3.7911",
       "games_played": "12",
       "rank_change": 0
     },
@@ -18,79 +18,79 @@
       "rank": "2",
       "team": "Toronto Aeros",
       "power_rating": "2.1833",
-      "momentum_rating": "2.6202",
+      "momentum_rating": "2.5656",
       "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Leaside Flames",
-      "power_rating": "1.5246",
-      "momentum_rating": "1.3986",
+      "power_rating": "1.524",
+      "momentum_rating": "1.3303",
       "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "4",
-      "team": "North Toronto",
-      "power_rating": "0.7574",
-      "momentum_rating": "0.3702",
+      "team": "Avenue Road Ducks",
+      "power_rating": "0.6321",
+      "momentum_rating": "0.4375",
       "games_played": "14",
-      "rank_change": 0
+      "rank_change": 2
     },
     {
       "rank": "5",
-      "team": "East Enders Ticats",
-      "power_rating": "0.5205",
-      "momentum_rating": "0.9647",
-      "games_played": "13",
-      "rank_change": 0
+      "team": "North Toronto",
+      "power_rating": "0.6235",
+      "momentum_rating": "0.6871",
+      "games_played": "15",
+      "rank_change": -1
     },
     {
       "rank": "6",
-      "team": "Avenue Road Ducks",
-      "power_rating": "0.489",
-      "momentum_rating": "0.4829",
+      "team": "East Enders Ticats",
+      "power_rating": "0.5103",
+      "momentum_rating": "0.9515",
       "games_played": "13",
-      "rank_change": 0
+      "rank_change": -1
     },
     {
       "rank": "7",
       "team": "Leaside Flames Gold",
-      "power_rating": "0.1062",
-      "momentum_rating": "-0.0282",
+      "power_rating": "0.1052",
+      "momentum_rating": "-0.0961",
       "games_played": "12",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Willowdale Hawks",
-      "power_rating": "-1.1853",
-      "momentum_rating": "-1.319",
+      "power_rating": "-1.1846",
+      "momentum_rating": "-1.3773",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Ted Reeve Thunder",
-      "power_rating": "-1.3979",
-      "momentum_rating": "-0.9416",
+      "power_rating": "-1.3972",
+      "momentum_rating": "-0.9514",
       "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "West Hill Golden Hawks",
-      "power_rating": "-2.5767",
-      "momentum_rating": "-2.1891",
+      "power_rating": "-2.5846",
+      "momentum_rating": "-2.1833",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-3.8501",
-      "momentum_rating": "-5.142",
+      "power_rating": "-3.8515",
+      "momentum_rating": "-5.1551",
       "games_played": "13",
       "rank_change": 0
     }
@@ -128,13 +128,13 @@
     },
     {
       "team": "Avenue Road Ducks",
-      "gp": "13",
-      "w": "6",
+      "gp": "14",
+      "w": "7",
       "l": "5",
       "t": "2",
-      "gf": "43",
-      "ga": "37",
-      "pts": "14"
+      "gf": "49",
+      "ga": "41",
+      "pts": "16"
     },
     {
       "team": "East Enders Ticats",
@@ -148,12 +148,12 @@
     },
     {
       "team": "North Toronto",
-      "gp": "14",
+      "gp": "15",
       "w": "7",
-      "l": "7",
+      "l": "8",
       "t": "0",
-      "gf": "58",
-      "ga": "38",
+      "gf": "62",
+      "ga": "44",
       "pts": "14"
     },
     {
@@ -873,10 +873,19 @@
       "home_score": "1",
       "arena": "Don Montgomery 1",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-02",
+      "away": "Avenue Road Ducks",
+      "away_score": "6",
+      "home": "North Toronto",
+      "home_score": "4",
+      "arena": "North Toronto",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 0,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },

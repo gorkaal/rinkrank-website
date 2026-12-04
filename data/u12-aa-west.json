@@ -1,5 +1,5 @@
 {
-  "as_of_toronto": "2026-12-02",
+  "as_of_toronto": "2026-12-03",
   "division": "GTHL U12 AA West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
@@ -44,7 +44,7 @@
       "power_rating": "1.2747",
       "momentum_rating": "1.8425",
       "games_played": "15",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "6",
@@ -52,7 +52,7 @@
       "power_rating": "1.1694",
       "momentum_rating": "-0.081",
       "games_played": "15",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "7",
@@ -68,7 +68,7 @@
       "power_rating": "0.047",
       "momentum_rating": "-0.7592",
       "games_played": "14",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "9",
@@ -76,7 +76,7 @@
       "power_rating": "-0.2606",
       "momentum_rating": "0.3498",
       "games_played": "13",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "10",
@@ -1119,7 +1119,7 @@
     }
   ],
   "changes": {
-    "added": 2,
+    "added": 0,
     "changed": 0,
     "removed": 0
   },

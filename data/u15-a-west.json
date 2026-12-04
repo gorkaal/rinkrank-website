@@ -1,57 +1,57 @@
 {
-  "as_of_toronto": "2026-12-02",
+  "as_of_toronto": "2026-12-03",
   "division": "GTHL U15 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 39,
+  "game_count": 40,
   "team_count": 6,
   "rankings": [
     {
       "rank": "1",
       "team": "Vaughan Panthers",
-      "power_rating": "2.1886",
-      "momentum_rating": "2.6633",
+      "power_rating": "2.1876",
+      "momentum_rating": "2.6311",
       "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Vaughan Rangers",
-      "power_rating": "1.9915",
-      "momentum_rating": "2.4242",
+      "power_rating": "1.9989",
+      "momentum_rating": "2.5644",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Duffield Devils",
-      "power_rating": "0.5609",
-      "momentum_rating": "0.3755",
-      "games_played": "13",
+      "power_rating": "0.4311",
+      "momentum_rating": "-0.2222",
+      "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Humber Valley Sharks",
-      "power_rating": "0.37",
-      "momentum_rating": "-1.2333",
+      "power_rating": "0.3705",
+      "momentum_rating": "-1.3689",
       "games_played": "12",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "West Mall Lightning",
-      "power_rating": "-0.3443",
-      "momentum_rating": "-0.1367",
+      "power_rating": "-0.3438",
+      "momentum_rating": "-0.1689",
       "games_played": "12",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Toronto Eagles",
-      "power_rating": "-4.7667",
-      "momentum_rating": "-4.093",
-      "games_played": "14",
+      "power_rating": "-4.6443",
+      "momentum_rating": "-3.4356",
+      "games_played": "15",
       "rank_change": 0
     }
   ],
@@ -78,13 +78,13 @@
     },
     {
       "team": "Duffield Devils",
-      "gp": "13",
-      "w": "6",
+      "gp": "14",
+      "w": "7",
       "l": "5",
       "t": "2",
-      "gf": "56",
+      "gf": "59",
       "ga": "38",
-      "pts": "14"
+      "pts": "16"
     },
     {
       "team": "West Mall Lightning",
@@ -108,12 +108,12 @@
     },
     {
       "team": "Toronto Eagles",
-      "gp": "14",
+      "gp": "15",
       "w": "0",
-      "l": "14",
+      "l": "15",
       "t": "0",
       "gf": "7",
-      "ga": "125",
+      "ga": "128",
       "pts": "0"
     }
   ],
@@ -468,10 +468,19 @@
       "home_score": "10",
       "arena": "Vaughan Sports Village A",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-02",
+      "away": "Duffield Devils",
+      "away_score": "3",
+      "home": "Toronto Eagles",
+      "home_score": "0",
+      "arena": "Lambton",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 0,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },

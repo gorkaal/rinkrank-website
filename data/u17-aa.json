@@ -1,112 +1,112 @@
 {
-  "as_of_toronto": "2026-12-02",
+  "as_of_toronto": "2026-12-03",
   "division": "GTHL U17 AA",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 94,
+  "game_count": 96,
   "team_count": 13,
   "rankings": [
     {
       "rank": "1",
       "team": "Mississauga Beast",
-      "power_rating": "2.6397",
-      "momentum_rating": "1.4994",
+      "power_rating": "2.6423",
+      "momentum_rating": "1.2028",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Vaughan Rangers",
-      "power_rating": "2.4939",
-      "momentum_rating": "1.8063",
-      "games_played": "13",
+      "power_rating": "2.4335",
+      "momentum_rating": "0.9442",
+      "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Scarborough Young Bruins",
-      "power_rating": "1.8282",
-      "momentum_rating": "3.3699",
+      "power_rating": "1.8243",
+      "momentum_rating": "3.6195",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Streetsville Tigers",
-      "power_rating": "0.9876",
-      "momentum_rating": "-0.5006",
+      "power_rating": "0.9914",
+      "momentum_rating": "-0.7972",
       "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "5",
-      "team": "Humber Valley Sharks",
-      "power_rating": "0.6898",
-      "momentum_rating": "-0.0449",
-      "games_played": "13",
-      "rank_change": 0
+      "team": "Mississauga Rattlers",
+      "power_rating": "0.7068",
+      "momentum_rating": "2.2711",
+      "games_played": "14",
+      "rank_change": 1
     },
     {
       "rank": "6",
-      "team": "Mississauga Rattlers",
-      "power_rating": "0.6423",
-      "momentum_rating": "1.4339",
+      "team": "Humber Valley Sharks",
+      "power_rating": "0.6856",
+      "momentum_rating": "-0.1277",
       "games_played": "13",
-      "rank_change": 0
+      "rank_change": -1
     },
     {
       "rank": "7",
       "team": "Markham Islanders",
-      "power_rating": "0.5433",
-      "momentum_rating": "-0.0096",
-      "games_played": "15",
+      "power_rating": "0.49",
+      "momentum_rating": "0.6806",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Mississauga Jets",
-      "power_rating": "0.3112",
-      "momentum_rating": "0.6735",
+      "power_rating": "0.317",
+      "momentum_rating": "0.4861",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "West Mall Lightning",
-      "power_rating": "-0.3379",
-      "momentum_rating": "-0.7137",
-      "games_played": "16",
+      "power_rating": "-0.2904",
+      "momentum_rating": "-1.4489",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Faustina Toros",
-      "power_rating": "-0.9827",
-      "momentum_rating": "-1.0024",
+      "power_rating": "-0.9823",
+      "momentum_rating": "-1.1017",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "Mississauga Terriers",
-      "power_rating": "-2.6576",
-      "momentum_rating": "-2.338",
+      "power_rating": "-2.6646",
+      "momentum_rating": "-2.0639",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "12",
       "team": "Toronto Wolverines",
-      "power_rating": "-2.823",
-      "momentum_rating": "-3.0502",
+      "power_rating": "-2.819",
+      "momentum_rating": "-2.8404",
       "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "13",
       "team": "Goulding Park Rangers",
-      "power_rating": "-3.3348",
-      "momentum_rating": "-1.1235",
+      "power_rating": "-3.3347",
+      "momentum_rating": "-0.8244",
       "games_played": "15",
       "rank_change": 0
     }
@@ -124,13 +124,13 @@
     },
     {
       "team": "Vaughan Rangers",
-      "gp": "13",
-      "w": "13",
+      "gp": "14",
+      "w": "14",
       "l": "0",
       "t": "0",
-      "gf": "55",
-      "ga": "12",
-      "pts": "26"
+      "gf": "60",
+      "ga": "15",
+      "pts": "28"
     },
     {
       "team": "Mississauga Jets",
@@ -154,23 +154,13 @@
     },
     {
       "team": "Markham Islanders",
-      "gp": "15",
+      "gp": "16",
       "w": "7",
-      "l": "5",
+      "l": "6",
       "t": "3",
-      "gf": "47",
-      "ga": "34",
+      "gf": "50",
+      "ga": "38",
       "pts": "17"
-    },
-    {
-      "team": "Streetsville Tigers",
-      "gp": "13",
-      "w": "7",
-      "l": "4",
-      "t": "2",
-      "gf": "43",
-      "ga": "32",
-      "pts": "16"
     },
     {
       "team": "Humber Valley Sharks",
@@ -183,14 +173,24 @@
       "pts": "16"
     },
     {
-      "team": "Mississauga Rattlers",
+      "team": "Streetsville Tigers",
       "gp": "13",
-      "w": "6",
+      "w": "7",
+      "l": "4",
+      "t": "2",
+      "gf": "43",
+      "ga": "32",
+      "pts": "16"
+    },
+    {
+      "team": "Mississauga Rattlers",
+      "gp": "14",
+      "w": "7",
       "l": "5",
       "t": "2",
-      "gf": "51",
-      "ga": "28",
-      "pts": "14"
+      "gf": "55",
+      "ga": "31",
+      "pts": "16"
     },
     {
       "team": "Faustina Toros",
@@ -204,12 +204,12 @@
     },
     {
       "team": "West Mall Lightning",
-      "gp": "16",
+      "gp": "17",
       "w": "4",
-      "l": "11",
+      "l": "12",
       "t": "1",
-      "gf": "36",
-      "ga": "46",
+      "gf": "39",
+      "ga": "51",
       "pts": "9"
     },
     {
@@ -1088,6 +1088,24 @@
       "home": "Humber Valley Sharks",
       "home_score": "3",
       "arena": "Scotiabank Pond 4",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-02",
+      "away": "Mississauga Rattlers",
+      "away_score": "4",
+      "home": "Markham Islanders",
+      "home_score": "3",
+      "arena": "Thornhill Centre West",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-02",
+      "away": "Vaughan Rangers",
+      "away_score": "5",
+      "home": "West Mall Lightning",
+      "home_score": "3",
+      "arena": "Pinepoint",
       "source": "gthl_schedule"
     }
   ],
