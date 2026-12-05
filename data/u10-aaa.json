@@ -1,5 +1,5 @@
 {
-  "as_of_toronto": "2026-12-03",
+  "as_of_toronto": "2026-12-04",
   "division": "GTHL U10 AAA",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
@@ -185,16 +185,6 @@
       "pts": "10"
     },
     {
-      "team": "Mississauga Senators",
-      "gp": "13",
-      "w": "3",
-      "l": "7",
-      "t": "3",
-      "gf": "23",
-      "ga": "39",
-      "pts": "9"
-    },
-    {
       "team": "Reps Hockey Club",
       "gp": "13",
       "w": "4",
@@ -202,6 +192,16 @@
       "t": "1",
       "gf": "38",
       "ga": "43",
+      "pts": "9"
+    },
+    {
+      "team": "Mississauga Senators",
+      "gp": "13",
+      "w": "3",
+      "l": "7",
+      "t": "3",
+      "gf": "23",
+      "ga": "39",
       "pts": "9"
     },
     {

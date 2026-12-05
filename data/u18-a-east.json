@@ -1,73 +1,73 @@
 {
-  "as_of_toronto": "2026-12-03",
+  "as_of_toronto": "2026-12-04",
   "division": "GTHL U18 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 61,
+  "game_count": 62,
   "team_count": 8,
   "rankings": [
     {
       "rank": "1",
       "team": "North Toronto",
-      "power_rating": "2.4695",
-      "momentum_rating": "2.8836",
+      "power_rating": "2.4656",
+      "momentum_rating": "2.8016",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Forest Hill",
-      "power_rating": "1.9909",
-      "momentum_rating": "1.2463",
-      "games_played": "15",
+      "power_rating": "2.0519",
+      "momentum_rating": "1.5551",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Avenue Road Ducks",
-      "power_rating": "1.0222",
-      "momentum_rating": "0.2093",
+      "power_rating": "1.0225",
+      "momentum_rating": "0.3857",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Victoria Village Mustangs",
-      "power_rating": "0.8248",
-      "momentum_rating": "0.1336",
+      "power_rating": "0.8249",
+      "momentum_rating": "0.1174",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-0.1555",
-      "momentum_rating": "0.4188",
+      "power_rating": "-0.1515",
+      "momentum_rating": "0.6306",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "York Mills",
-      "power_rating": "-1.1341",
-      "momentum_rating": "-0.0037",
+      "power_rating": "-1.1374",
+      "momentum_rating": "-0.0239",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Ted Reeve Thunder",
-      "power_rating": "-2.1648",
-      "momentum_rating": "-3.0689",
+      "power_rating": "-2.1616",
+      "momentum_rating": "-2.9738",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Leaside Flames",
-      "power_rating": "-2.8529",
-      "momentum_rating": "-1.8189",
-      "games_played": "15",
+      "power_rating": "-2.9143",
+      "momentum_rating": "-2.4926",
+      "games_played": "16",
       "rank_change": 0
     }
   ],
@@ -84,13 +84,13 @@
     },
     {
       "team": "Forest Hill",
-      "gp": "15",
-      "w": "11",
+      "gp": "16",
+      "w": "12",
       "l": "3",
       "t": "1",
-      "gf": "69",
-      "ga": "32",
-      "pts": "23"
+      "gf": "81",
+      "ga": "33",
+      "pts": "25"
     },
     {
       "team": "Scarborough Ice Raiders",
@@ -144,12 +144,12 @@
     },
     {
       "team": "Leaside Flames",
-      "gp": "15",
+      "gp": "16",
       "w": "0",
-      "l": "14",
+      "l": "15",
       "t": "1",
-      "gf": "21",
-      "ga": "84",
+      "gf": "22",
+      "ga": "96",
       "pts": "1"
     }
   ],
@@ -702,10 +702,19 @@
       "home_score": "0",
       "arena": "Scotiabank Pond 3",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Forest Hill",
+      "away_score": "12",
+      "home": "Leaside Flames",
+      "home_score": "1",
+      "arena": "Leaside Memorial A",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 0,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },

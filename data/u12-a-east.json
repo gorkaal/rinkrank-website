@@ -1,126 +1,126 @@
 {
-  "as_of_toronto": "2026-12-03",
+  "as_of_toronto": "2026-12-04",
   "division": "GTHL U12 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 93,
+  "game_count": 95,
   "team_count": 13,
   "rankings": [
     {
       "rank": "1",
       "team": "Forest Hill",
-      "power_rating": "3.7672",
-      "momentum_rating": "1.8193",
+      "power_rating": "3.7689",
+      "momentum_rating": "1.8133",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Leaside Flames",
-      "power_rating": "2.8837",
-      "momentum_rating": "3.9931",
+      "power_rating": "2.8859",
+      "momentum_rating": "3.9943",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "1.519",
-      "momentum_rating": "0.0916",
-      "games_played": "15",
+      "power_rating": "1.5486",
+      "momentum_rating": "0.6011",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "4",
-      "team": "West Hill Golden Hawks",
-      "power_rating": "1.0895",
-      "momentum_rating": "1.0125",
-      "games_played": "14",
-      "rank_change": 0
+      "team": "North Toronto Green",
+      "power_rating": "1.0878",
+      "momentum_rating": "2.462",
+      "games_played": "15",
+      "rank_change": 1
     },
     {
       "rank": "5",
-      "team": "North Toronto Green",
-      "power_rating": "1.0859",
-      "momentum_rating": "2.3646",
-      "games_played": "15",
-      "rank_change": 0
+      "team": "West Hill Golden Hawks",
+      "power_rating": "1.0877",
+      "momentum_rating": "0.8731",
+      "games_played": "14",
+      "rank_change": -1
     },
     {
       "rank": "6",
       "team": "Ted Reeve Thunder",
-      "power_rating": "0.9439",
-      "momentum_rating": "0.3578",
-      "games_played": "13",
+      "power_rating": "0.9173",
+      "momentum_rating": "0.0353",
+      "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Toronto Aeros",
-      "power_rating": "0.2527",
-      "momentum_rating": "-0.4592",
+      "power_rating": "0.2561",
+      "momentum_rating": "-0.4162",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "North Toronto",
-      "power_rating": "-0.4201",
-      "momentum_rating": "0.4869",
-      "games_played": "14",
+      "power_rating": "-0.3972",
+      "momentum_rating": "0.0474",
+      "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "North York Knights",
-      "power_rating": "-0.7504",
-      "momentum_rating": "-0.1876",
+      "power_rating": "-0.7481",
+      "momentum_rating": "-0.1232",
       "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "East Enders Ticats",
-      "power_rating": "-1.3777",
-      "momentum_rating": "-2.3946",
+      "power_rating": "-1.3795",
+      "momentum_rating": "-2.51",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "York Mills",
-      "power_rating": "-1.5864",
-      "momentum_rating": "-0.7718",
+      "power_rating": "-1.5866",
+      "momentum_rating": "-0.5776",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "12",
       "team": "Avenue Road Ducks",
-      "power_rating": "-3.398",
-      "momentum_rating": "-2.6774",
+      "power_rating": "-3.3999",
+      "momentum_rating": "-2.5197",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "13",
       "team": "Markham Islanders",
-      "power_rating": "-4.0093",
-      "momentum_rating": "-3.6352",
-      "games_played": "13",
+      "power_rating": "-4.0412",
+      "momentum_rating": "-3.6799",
+      "games_played": "14",
       "rank_change": 0
     }
   ],
   "standings": [
     {
       "team": "Scarborough Ice Raiders",
-      "gp": "15",
-      "w": "13",
+      "gp": "16",
+      "w": "14",
       "l": "1",
       "t": "1",
-      "gf": "47",
+      "gf": "56",
       "ga": "25",
-      "pts": "27"
+      "pts": "29"
     },
     {
       "team": "Forest Hill",
@@ -144,13 +144,13 @@
     },
     {
       "team": "Ted Reeve Thunder",
-      "gp": "13",
-      "w": "9",
+      "gp": "14",
+      "w": "10",
       "l": "4",
       "t": "0",
-      "gf": "43",
-      "ga": "25",
-      "pts": "18"
+      "gf": "46",
+      "ga": "27",
+      "pts": "20"
     },
     {
       "team": "North Toronto Green",
@@ -174,12 +174,12 @@
     },
     {
       "team": "North Toronto",
-      "gp": "14",
+      "gp": "15",
       "w": "5",
-      "l": "5",
+      "l": "6",
       "t": "4",
-      "gf": "36",
-      "ga": "47",
+      "gf": "38",
+      "ga": "50",
       "pts": "14"
     },
     {
@@ -223,16 +223,6 @@
       "pts": "8"
     },
     {
-      "team": "Markham Islanders",
-      "gp": "13",
-      "w": "0",
-      "l": "11",
-      "t": "2",
-      "gf": "8",
-      "ga": "75",
-      "pts": "2"
-    },
-    {
       "team": "Avenue Road Ducks",
       "gp": "14",
       "w": "0",
@@ -240,6 +230,16 @@
       "t": "2",
       "gf": "25",
       "ga": "76",
+      "pts": "2"
+    },
+    {
+      "team": "Markham Islanders",
+      "gp": "14",
+      "w": "0",
+      "l": "12",
+      "t": "2",
+      "gf": "8",
+      "ga": "84",
       "pts": "2"
     }
   ],
@@ -1080,10 +1080,28 @@
       "home_score": "1",
       "arena": "Scarborough Centennial Arena",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Markham Islanders",
+      "away_score": "0",
+      "home": "Scarborough Ice Raiders",
+      "home_score": "9",
+      "arena": "Don Montgomery 1",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-03",
+      "away": "North Toronto",
+      "away_score": "2",
+      "home": "Ted Reeve Thunder",
+      "home_score": "3",
+      "arena": "Ted Reeve",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 1,
+    "added": 2,
     "changed": 0,
     "removed": 0
   },

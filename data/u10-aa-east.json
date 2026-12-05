@@ -1,5 +1,5 @@
 {
-  "as_of_toronto": "2026-12-03",
+  "as_of_toronto": "2026-12-04",
   "division": "GTHL U10 AA East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
@@ -10,95 +10,95 @@
       "rank": "1",
       "team": "North Toronto",
       "power_rating": "3.7658",
-      "momentum_rating": "2.7214",
+      "momentum_rating": "2.7371",
       "games_played": "12",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Ted Reeve Thunder",
-      "power_rating": "2.8112",
-      "momentum_rating": "3.5205",
+      "power_rating": "2.752",
+      "momentum_rating": "3.2841",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Goulding Park Rangers",
-      "power_rating": "1.9019",
-      "momentum_rating": "2.0675",
+      "power_rating": "1.8981",
+      "momentum_rating": "2.0628",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Avenue Road Ducks",
-      "power_rating": "1.5357",
-      "momentum_rating": "2.1097",
+      "power_rating": "1.5352",
+      "momentum_rating": "2.1174",
       "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "North York Knights",
-      "power_rating": "1.4651",
-      "momentum_rating": "1.9263",
+      "power_rating": "1.4689",
+      "momentum_rating": "1.9681",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Leaside Flames",
-      "power_rating": "0.6703",
-      "momentum_rating": "0.1545",
+      "power_rating": "0.6738",
+      "momentum_rating": "0.1624",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Scarborough Young Bruins",
-      "power_rating": "-1.5563",
-      "momentum_rating": "-2.5152",
+      "power_rating": "-1.5558",
+      "momentum_rating": "-2.4417",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Markham Islanders",
-      "power_rating": "-1.7799",
-      "momentum_rating": "-1.6046",
+      "power_rating": "-1.7764",
+      "momentum_rating": "-1.5816",
       "games_played": "15",
-      "rank_change": 2
+      "rank_change": 0
     },
     {
       "rank": "9",
       "team": "West Hill Golden Hawks",
-      "power_rating": "-1.7907",
-      "momentum_rating": "-2.337",
+      "power_rating": "-1.7946",
+      "momentum_rating": "-2.3889",
       "games_played": "14",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Forest Hill",
-      "power_rating": "-1.8911",
-      "momentum_rating": "-1.0102",
+      "power_rating": "-1.8951",
+      "momentum_rating": "-1.0132",
       "games_played": "15",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "11",
       "team": "Toronto Aeros",
-      "power_rating": "-2.4025",
-      "momentum_rating": "-1.3926",
+      "power_rating": "-2.406",
+      "momentum_rating": "-1.4932",
       "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "12",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-2.7295",
-      "momentum_rating": "-3.6403",
+      "power_rating": "-2.6658",
+      "momentum_rating": "-3.4134",
       "games_played": "14",
       "rank_change": 0
     }
@@ -111,7 +111,7 @@
       "l": "2",
       "t": "1",
       "gf": "94",
-      "ga": "31",
+      "ga": "32",
       "pts": "25"
     },
     {
@@ -200,7 +200,7 @@
       "w": "2",
       "l": "11",
       "t": "1",
-      "gf": "22",
+      "gf": "23",
       "ga": "69",
       "pts": "5"
     },
@@ -850,7 +850,7 @@
     {
       "date": "2026-11-24",
       "away": "Scarborough Ice Raiders",
-      "away_score": "0",
+      "away_score": "1",
       "home": "Ted Reeve Thunder",
       "home_score": "5",
       "arena": "Ted Reeve",
@@ -984,8 +984,8 @@
     }
   ],
   "changes": {
-    "added": 1,
-    "changed": 0,
+    "added": 0,
+    "changed": 1,
     "removed": 0
   },
   "quality": {

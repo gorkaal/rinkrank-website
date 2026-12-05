@@ -1,40 +1,40 @@
 {
-  "as_of_toronto": "2026-12-03",
+  "as_of_toronto": "2026-12-04",
   "division": "GTHL U13 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 75,
+  "game_count": 76,
   "team_count": 12,
   "rankings": [
     {
       "rank": "1",
       "team": "MHL-Erindale Spitfires",
       "power_rating": "2.8509",
-      "momentum_rating": "1.8899",
+      "momentum_rating": "1.373",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Vaughan Panthers",
-      "power_rating": "2.5877",
-      "momentum_rating": "1.808",
+      "power_rating": "2.5878",
+      "momentum_rating": "1.9721",
       "games_played": "11",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "The Attack",
-      "power_rating": "2.1408",
-      "momentum_rating": "3.5559",
-      "games_played": "11",
+      "power_rating": "2.1392",
+      "momentum_rating": "4.1542",
+      "games_played": "12",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Toronto Eagles",
-      "power_rating": "0.7401",
-      "momentum_rating": "0.3694",
+      "power_rating": "0.74",
+      "momentum_rating": "-0.0915",
       "games_played": "13",
       "rank_change": 0
     },
@@ -42,55 +42,55 @@
       "rank": "5",
       "team": "Vaughan Rangers",
       "power_rating": "0.3278",
-      "momentum_rating": "-1.6466",
+      "momentum_rating": "-1.924",
       "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Humber Valley Sharks",
-      "power_rating": "0.1216",
-      "momentum_rating": "-0.7236",
-      "games_played": "12",
+      "power_rating": "0.123",
+      "momentum_rating": "0.4721",
+      "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "MHL-Applewood Coyotes",
-      "power_rating": "-0.0039",
-      "momentum_rating": "0.9026",
+      "power_rating": "-0.004",
+      "momentum_rating": "0.6648",
       "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "MHL-Port Credit Storm",
-      "power_rating": "-0.796",
-      "momentum_rating": "-0.2605",
+      "power_rating": "-0.7963",
+      "momentum_rating": "-0.3458",
       "games_played": "11",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Vaughan Rangers Blue",
-      "power_rating": "-1.3396",
-      "momentum_rating": "-0.7985",
+      "power_rating": "-1.3395",
+      "momentum_rating": "-0.8351",
       "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Avalanche",
-      "power_rating": "-1.3474",
-      "momentum_rating": "-1.3236",
+      "power_rating": "-1.3473",
+      "momentum_rating": "-1.1526",
       "games_played": "12",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "West Mall Lightning",
-      "power_rating": "-2.1733",
-      "momentum_rating": "-0.8546",
+      "power_rating": "-2.1732",
+      "momentum_rating": "-1.3182",
       "games_played": "14",
       "rank_change": 0
     },
@@ -98,7 +98,7 @@
       "rank": "12",
       "team": "Greater Toronto Capitals",
       "power_rating": "-3.1086",
-      "momentum_rating": "-2.9184",
+      "momentum_rating": "-2.969",
       "games_played": "13",
       "rank_change": 0
     }
@@ -126,13 +126,13 @@
     },
     {
       "team": "The Attack",
-      "gp": "11",
-      "w": "7",
+      "gp": "12",
+      "w": "8",
       "l": "3",
       "t": "1",
-      "gf": "51",
-      "ga": "24",
-      "pts": "15"
+      "gf": "56",
+      "ga": "27",
+      "pts": "17"
     },
     {
       "team": "Toronto Eagles",
@@ -146,12 +146,12 @@
     },
     {
       "team": "Humber Valley Sharks",
-      "gp": "12",
+      "gp": "13",
       "w": "6",
-      "l": "4",
+      "l": "5",
       "t": "2",
-      "gf": "44",
-      "ga": "36",
+      "gf": "47",
+      "ga": "41",
       "pts": "14"
     },
     {
@@ -900,10 +900,19 @@
       "home_score": "3",
       "arena": "Pinepoint",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Humber Valley Sharks",
+      "away_score": "3",
+      "home": "The Attack",
+      "home_score": "5",
+      "arena": "Amesbury",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 0,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },
