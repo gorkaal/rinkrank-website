@@ -1,72 +1,72 @@
 {
-  "as_of_toronto": "2026-12-04",
+  "as_of_toronto": "2026-12-05",
   "division": "GTHL U10 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 52,
+  "game_count": 54,
   "team_count": 8,
   "rankings": [
     {
       "rank": "1",
       "team": "Vaughan Rangers",
-      "power_rating": "4.2781",
-      "momentum_rating": "3.2734",
-      "games_played": "13",
+      "power_rating": "4.2371",
+      "momentum_rating": "3.663",
+      "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Duffield Devils",
-      "power_rating": "1.5821",
-      "momentum_rating": "2.8924",
-      "games_played": "12",
+      "power_rating": "1.6266",
+      "momentum_rating": "2.1861",
+      "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "The Attack",
       "power_rating": "0.75",
-      "momentum_rating": "1.0841",
+      "momentum_rating": "1.1686",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Humber Valley Sharks",
-      "power_rating": "0.3307",
-      "momentum_rating": "-0.3084",
-      "games_played": "12",
+      "power_rating": "0.3422",
+      "momentum_rating": "-0.4746",
+      "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Greater Toronto Capitals",
-      "power_rating": "-0.171",
-      "momentum_rating": "0.1677",
+      "power_rating": "-0.1662",
+      "momentum_rating": "0.1411",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Toronto Eagles",
-      "power_rating": "-0.4388",
-      "momentum_rating": "-1.7084",
-      "games_played": "13",
+      "power_rating": "-0.4553",
+      "momentum_rating": "-1.5091",
+      "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Vaughan Panthers",
-      "power_rating": "-1.2118",
-      "momentum_rating": "-0.7159",
+      "power_rating": "-1.2154",
+      "momentum_rating": "-0.6314",
       "games_played": "12",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "George Bell Titans",
-      "power_rating": "-5.1192",
-      "momentum_rating": "-4.6849",
+      "power_rating": "-5.119",
+      "momentum_rating": "-4.5439",
       "games_played": "13",
       "rank_change": 0
     }
@@ -74,22 +74,22 @@
   "standings": [
     {
       "team": "Vaughan Rangers",
-      "gp": "13",
-      "w": "13",
+      "gp": "14",
+      "w": "14",
       "l": "0",
       "t": "0",
-      "gf": "107",
-      "ga": "13",
-      "pts": "26"
+      "gf": "110",
+      "ga": "14",
+      "pts": "28"
     },
     {
       "team": "Duffield Devils",
-      "gp": "12",
+      "gp": "13",
       "w": "7",
-      "l": "3",
+      "l": "4",
       "t": "2",
-      "gf": "64",
-      "ga": "32",
+      "gf": "65",
+      "ga": "35",
       "pts": "16"
     },
     {
@@ -114,22 +114,22 @@
     },
     {
       "team": "Humber Valley Sharks",
-      "gp": "12",
-      "w": "6",
+      "gp": "13",
+      "w": "7",
       "l": "6",
       "t": "0",
-      "gf": "54",
+      "gf": "55",
       "ga": "38",
-      "pts": "12"
+      "pts": "14"
     },
     {
       "team": "Toronto Eagles",
-      "gp": "13",
+      "gp": "14",
       "w": "6",
-      "l": "7",
+      "l": "8",
       "t": "0",
       "gf": "49",
-      "ga": "48",
+      "ga": "49",
       "pts": "12"
     },
     {
@@ -621,10 +621,28 @@
       "home_score": "2",
       "arena": "Pinepoint",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Duffield Devils",
+      "away_score": "1",
+      "home": "Vaughan Rangers",
+      "home_score": "3",
+      "arena": "Vaughan Sports Village C",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Toronto Eagles",
+      "away_score": "0",
+      "home": "Humber Valley Sharks",
+      "home_score": "1",
+      "arena": "CWENCH Centre Etobicoke 2",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 0,
+    "added": 2,
     "changed": 0,
     "removed": 0
   },
