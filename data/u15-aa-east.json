@@ -1,64 +1,64 @@
 {
-  "as_of_toronto": "2026-12-05",
+  "as_of_toronto": "2026-12-06",
   "division": "GTHL U15 AA East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 65,
+  "game_count": 66,
   "team_count": 9,
   "rankings": [
     {
       "rank": "1",
       "team": "Leaside Flames",
-      "power_rating": "1.3108",
-      "momentum_rating": "1.0895",
+      "power_rating": "1.3328",
+      "momentum_rating": "1.1004",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Ted Reeve Thunder",
-      "power_rating": "1.1987",
-      "momentum_rating": "1.6997",
+      "power_rating": "1.1986",
+      "momentum_rating": "1.9115",
       "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Forest Hill",
-      "power_rating": "1.1752",
-      "momentum_rating": "1.4553",
-      "games_played": "14",
+      "power_rating": "0.804",
+      "momentum_rating": "0.6781",
+      "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "North Toronto",
-      "power_rating": "0.5951",
-      "momentum_rating": "-0.5308",
+      "power_rating": "0.5937",
+      "momentum_rating": "-0.8019",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "5",
-      "team": "Markham Islanders",
-      "power_rating": "0.0546",
-      "momentum_rating": "1.6984",
-      "games_played": "14",
-      "rank_change": 0
+      "team": "Scarborough Young Bruins",
+      "power_rating": "0.2569",
+      "momentum_rating": "1.3067",
+      "games_played": "15",
+      "rank_change": 1
     },
     {
       "rank": "6",
-      "team": "Scarborough Young Bruins",
-      "power_rating": "-0.1143",
-      "momentum_rating": "0.3578",
+      "team": "Markham Islanders",
+      "power_rating": "0.056",
+      "momentum_rating": "1.7686",
       "games_played": "14",
-      "rank_change": 0
+      "rank_change": -1
     },
     {
       "rank": "7",
       "team": "East Enders Ticats",
-      "power_rating": "-0.3462",
-      "momentum_rating": "-1.5385",
+      "power_rating": "-0.3681",
+      "momentum_rating": "-1.6074",
       "games_played": "15",
       "rank_change": 0
     },
@@ -66,15 +66,15 @@
       "rank": "8",
       "team": "Scarborough Ice Raiders",
       "power_rating": "-1.3562",
-      "momentum_rating": "-0.6275",
+      "momentum_rating": "-0.6386",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "North York Knights",
-      "power_rating": "-2.5178",
-      "momentum_rating": "-3.604",
+      "power_rating": "-2.5179",
+      "momentum_rating": "-3.7175",
       "games_played": "15",
       "rank_change": 0
     }
@@ -92,12 +92,12 @@
     },
     {
       "team": "Forest Hill",
-      "gp": "14",
+      "gp": "15",
       "w": "10",
-      "l": "4",
+      "l": "5",
       "t": "0",
-      "gf": "47",
-      "ga": "27",
+      "gf": "48",
+      "ga": "33",
       "pts": "20"
     },
     {
@@ -121,6 +121,16 @@
       "pts": "15"
     },
     {
+      "team": "Scarborough Young Bruins",
+      "gp": "15",
+      "w": "5",
+      "l": "5",
+      "t": "5",
+      "gf": "34",
+      "ga": "29",
+      "pts": "15"
+    },
+    {
       "team": "Markham Islanders",
       "gp": "14",
       "w": "5",
@@ -139,16 +149,6 @@
       "gf": "26",
       "ga": "32",
       "pts": "14"
-    },
-    {
-      "team": "Scarborough Young Bruins",
-      "gp": "14",
-      "w": "4",
-      "l": "5",
-      "t": "5",
-      "gf": "28",
-      "ga": "28",
-      "pts": "13"
     },
     {
       "team": "Scarborough Ice Raiders",
@@ -756,10 +756,19 @@
       "home_score": "2",
       "arena": "Leaside Memorial A",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Forest Hill",
+      "away_score": "1",
+      "home": "Scarborough Young Bruins",
+      "home_score": "6",
+      "arena": "Herbert Carnegie",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 2,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },

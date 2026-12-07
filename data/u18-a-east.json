@@ -1,73 +1,73 @@
 {
-  "as_of_toronto": "2026-12-05",
+  "as_of_toronto": "2026-12-06",
   "division": "GTHL U18 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 63,
+  "game_count": 64,
   "team_count": 8,
   "rankings": [
     {
       "rank": "1",
       "team": "North Toronto",
-      "power_rating": "2.4778",
-      "momentum_rating": "2.8016",
+      "power_rating": "2.4738",
+      "momentum_rating": "2.8149",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Forest Hill",
-      "power_rating": "2.0463",
-      "momentum_rating": "1.5551",
+      "power_rating": "2.0428",
+      "momentum_rating": "1.5653",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Avenue Road Ducks",
-      "power_rating": "1.0217",
-      "momentum_rating": "0.3857",
+      "power_rating": "1.0261",
+      "momentum_rating": "0.3514",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Victoria Village Mustangs",
-      "power_rating": "0.8248",
-      "momentum_rating": "0.1174",
-      "games_played": "15",
+      "power_rating": "0.8919",
+      "momentum_rating": "0.9728",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Scarborough Ice Raiders",
       "power_rating": "-0.2575",
-      "momentum_rating": "0.6306",
+      "momentum_rating": "0.6291",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "York Mills",
-      "power_rating": "-1.0425",
-      "momentum_rating": "-0.0239",
+      "power_rating": "-1.0458",
+      "momentum_rating": "-0.2242",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Ted Reeve Thunder",
-      "power_rating": "-2.1619",
-      "momentum_rating": "-2.9738",
+      "power_rating": "-2.1587",
+      "momentum_rating": "-2.7967",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Leaside Flames",
-      "power_rating": "-2.9087",
-      "momentum_rating": "-2.4926",
-      "games_played": "16",
+      "power_rating": "-2.9726",
+      "momentum_rating": "-3.3127",
+      "games_played": "17",
       "rank_change": 0
     }
   ],
@@ -113,6 +113,16 @@
       "pts": "17"
     },
     {
+      "team": "Victoria Village Mustangs",
+      "gp": "16",
+      "w": "8",
+      "l": "7",
+      "t": "1",
+      "gf": "68",
+      "ga": "47",
+      "pts": "17"
+    },
+    {
       "team": "York Mills",
       "gp": "18",
       "w": "7",
@@ -121,16 +131,6 @@
       "gf": "39",
       "ga": "59",
       "pts": "17"
-    },
-    {
-      "team": "Victoria Village Mustangs",
-      "gp": "15",
-      "w": "7",
-      "l": "7",
-      "t": "1",
-      "gf": "62",
-      "ga": "46",
-      "pts": "15"
     },
     {
       "team": "Ted Reeve Thunder",
@@ -144,12 +144,12 @@
     },
     {
       "team": "Leaside Flames",
-      "gp": "16",
+      "gp": "17",
       "w": "0",
-      "l": "15",
+      "l": "16",
       "t": "1",
-      "gf": "22",
-      "ga": "96",
+      "gf": "23",
+      "ga": "102",
       "pts": "1"
     }
   ],
@@ -719,6 +719,15 @@
       "home": "York Mills",
       "home_score": "1",
       "arena": "Victoria Village",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Leaside Flames",
+      "away_score": "1",
+      "home": "Victoria Village Mustangs",
+      "home_score": "6",
+      "arena": "Don Mills Arena",
       "source": "gthl_schedule"
     }
   ],
