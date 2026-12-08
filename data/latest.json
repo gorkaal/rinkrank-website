@@ -1,40 +1,40 @@
 {
-  "as_of_toronto": "2026-12-07",
+  "as_of_toronto": "2026-12-08",
   "division": "GTHL U10 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 111,
+  "game_count": 112,
   "team_count": 15,
   "rankings": [
     {
       "rank": "1",
       "team": "Forest Hill",
-      "power_rating": "4.3962",
-      "momentum_rating": "3.7126",
+      "power_rating": "4.3961",
+      "momentum_rating": "3.5578",
       "games_played": "14",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "2",
       "team": "North Toronto Green",
-      "power_rating": "4.3328",
-      "momentum_rating": "4.5054",
+      "power_rating": "4.3479",
+      "momentum_rating": "4.6779",
       "games_played": "15",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Leaside Flames",
-      "power_rating": "3.9049",
-      "momentum_rating": "3.394",
+      "power_rating": "3.904",
+      "momentum_rating": "3.4196",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "North York Knights",
-      "power_rating": "1.836",
-      "momentum_rating": "1.4234",
+      "power_rating": "1.8226",
+      "momentum_rating": "1.2653",
       "games_played": "16",
       "rank_change": 0
     },
@@ -42,87 +42,87 @@
       "rank": "5",
       "team": "Ted Reeve Thunder",
       "power_rating": "1.4",
-      "momentum_rating": "0.5591",
+      "momentum_rating": "0.517",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "East Enders Ticats",
-      "power_rating": "1.3553",
-      "momentum_rating": "1.3669",
+      "power_rating": "1.3535",
+      "momentum_rating": "1.39",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Leaside Flames Gold",
-      "power_rating": "0.9066",
-      "momentum_rating": "1.5701",
+      "power_rating": "0.9073",
+      "momentum_rating": "1.4556",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "North Toronto",
-      "power_rating": "0.5077",
-      "momentum_rating": "-0.1233",
+      "power_rating": "0.5237",
+      "momentum_rating": "-0.0074",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-0.8501",
-      "momentum_rating": "1.7243",
+      "power_rating": "-0.8633",
+      "momentum_rating": "1.7671",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Vaughan Rangers East",
-      "power_rating": "-1.5407",
-      "momentum_rating": "-1.2417",
+      "power_rating": "-1.5416",
+      "momentum_rating": "-1.2494",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "Avenue Road Ducks",
-      "power_rating": "-1.7112",
-      "momentum_rating": "-2.7627",
+      "power_rating": "-1.7253",
+      "momentum_rating": "-2.7503",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "12",
       "team": "West Hill Golden Hawks",
-      "power_rating": "-2.2781",
-      "momentum_rating": "-1.1974",
-      "games_played": "15",
+      "power_rating": "-2.0538",
+      "momentum_rating": "-0.6599",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "13",
       "team": "Toronto Aeros",
       "power_rating": "-2.4837",
-      "momentum_rating": "-3.2599",
+      "momentum_rating": "-3.1874",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "14",
       "team": "Markham Islanders",
-      "power_rating": "-4.2826",
-      "momentum_rating": "-3.8862",
-      "games_played": "15",
+      "power_rating": "-4.5069",
+      "momentum_rating": "-4.5675",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "15",
       "team": "Victoria Village Mustangs",
-      "power_rating": "-5.493",
-      "momentum_rating": "-5.7845",
+      "power_rating": "-5.4804",
+      "momentum_rating": "-5.6283",
       "games_played": "16",
       "rank_change": 0
     }
@@ -229,6 +229,16 @@
       "pts": "12"
     },
     {
+      "team": "West Hill Golden Hawks",
+      "gp": "16",
+      "w": "5",
+      "l": "11",
+      "t": "0",
+      "gf": "47",
+      "ga": "106",
+      "pts": "10"
+    },
+    {
       "team": "Toronto Aeros",
       "gp": "15",
       "w": "4",
@@ -236,16 +246,6 @@
       "t": "0",
       "gf": "33",
       "ga": "66",
-      "pts": "8"
-    },
-    {
-      "team": "West Hill Golden Hawks",
-      "gp": "15",
-      "w": "4",
-      "l": "11",
-      "t": "0",
-      "gf": "39",
-      "ga": "106",
       "pts": "8"
     },
     {
@@ -260,12 +260,12 @@
     },
     {
       "team": "Markham Islanders",
-      "gp": "15",
+      "gp": "16",
       "w": "1",
-      "l": "14",
+      "l": "15",
       "t": "0",
       "gf": "14",
-      "ga": "129",
+      "ga": "137",
       "pts": "2"
     },
     {
@@ -1278,10 +1278,19 @@
       "home_score": "5",
       "arena": "North Toronto",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-07",
+      "away": "West Hill Golden Hawks",
+      "away_score": "8",
+      "home": "Markham Islanders",
+      "home_score": "0",
+      "arena": "Thornhill Centre West",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 4,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },
