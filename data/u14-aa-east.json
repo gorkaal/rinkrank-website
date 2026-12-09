@@ -1,78 +1,88 @@
 {
-  "as_of_toronto": "2026-12-07",
+  "as_of_toronto": "2026-12-08",
   "division": "GTHL U14 AA East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 55,
+  "game_count": 57,
   "team_count": 7,
   "rankings": [
     {
       "rank": "1",
       "team": "East Enders Ticats",
-      "power_rating": "1.418",
-      "momentum_rating": "1.4212",
-      "games_played": "17",
+      "power_rating": "1.4386",
+      "momentum_rating": "1.5432",
+      "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "North Toronto",
-      "power_rating": "0.9373",
-      "momentum_rating": "-1.2294",
-      "games_played": "15",
+      "power_rating": "1.0369",
+      "momentum_rating": "-0.3563",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Leaside Flames",
-      "power_rating": "0.6249",
-      "momentum_rating": "0.406",
+      "power_rating": "0.6274",
+      "momentum_rating": "0.3872",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Ted Reeve Thunder",
-      "power_rating": "-0.1091",
-      "momentum_rating": "1.5206",
-      "games_played": "16",
+      "power_rating": "-0.2005",
+      "momentum_rating": "0.4437",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Markham Islanders",
-      "power_rating": "-0.7915",
-      "momentum_rating": "-0.7325",
+      "power_rating": "-0.7931",
+      "momentum_rating": "-0.7209",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "North York Knights",
-      "power_rating": "-0.9433",
-      "momentum_rating": "-0.6565",
+      "power_rating": "-0.9502",
+      "momentum_rating": "-0.4384",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-1.1363",
-      "momentum_rating": "-0.7294",
-      "games_played": "15",
+      "power_rating": "-1.1592",
+      "momentum_rating": "-0.8585",
+      "games_played": "16",
       "rank_change": 0
     }
   ],
   "standings": [
     {
       "team": "East Enders Ticats",
-      "gp": "17",
-      "w": "12",
+      "gp": "18",
+      "w": "13",
       "l": "4",
       "t": "1",
-      "gf": "60",
-      "ga": "34",
-      "pts": "25"
+      "gf": "64",
+      "ga": "35",
+      "pts": "27"
+    },
+    {
+      "team": "North Toronto",
+      "gp": "16",
+      "w": "10",
+      "l": "3",
+      "t": "3",
+      "gf": "59",
+      "ga": "42",
+      "pts": "23"
     },
     {
       "team": "Leaside Flames",
@@ -85,23 +95,13 @@
       "pts": "22"
     },
     {
-      "team": "North Toronto",
-      "gp": "15",
-      "w": "9",
-      "l": "3",
-      "t": "3",
-      "gf": "53",
-      "ga": "39",
-      "pts": "21"
-    },
-    {
       "team": "Ted Reeve Thunder",
-      "gp": "16",
+      "gp": "17",
       "w": "5",
-      "l": "7",
+      "l": "8",
       "t": "4",
-      "gf": "40",
-      "ga": "44",
+      "gf": "43",
+      "ga": "50",
       "pts": "14"
     },
     {
@@ -116,12 +116,12 @@
     },
     {
       "team": "Scarborough Ice Raiders",
-      "gp": "15",
+      "gp": "16",
       "w": "4",
-      "l": "9",
+      "l": "10",
       "t": "2",
-      "gf": "21",
-      "ga": "40",
+      "gf": "22",
+      "ga": "44",
       "pts": "10"
     },
     {
@@ -630,10 +630,28 @@
       "home_score": "0",
       "arena": "St. Michaels",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-07",
+      "away": "East Enders Ticats",
+      "away_score": "4",
+      "home": "Scarborough Ice Raiders",
+      "home_score": "1",
+      "arena": "Don Montgomery 1",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-07",
+      "away": "Ted Reeve Thunder",
+      "away_score": "3",
+      "home": "North Toronto",
+      "home_score": "6",
+      "arena": "North Toronto",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 0,
+    "added": 2,
     "changed": 0,
     "removed": 0
   },

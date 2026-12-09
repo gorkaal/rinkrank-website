@@ -1,104 +1,104 @@
 {
-  "as_of_toronto": "2026-12-07",
+  "as_of_toronto": "2026-12-08",
   "division": "GTHL U12 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 84,
+  "game_count": 87,
   "team_count": 12,
   "rankings": [
     {
       "rank": "1",
       "team": "Humber Valley Sharks",
-      "power_rating": "3.0057",
-      "momentum_rating": "0.1458",
-      "games_played": "13",
+      "power_rating": "3.0363",
+      "momentum_rating": "1.17",
+      "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Vaughan Rangers",
-      "power_rating": "1.4161",
-      "momentum_rating": "1.9892",
-      "games_played": "14",
+      "power_rating": "1.4077",
+      "momentum_rating": "1.9712",
+      "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "MHL-Applewood Coyotes",
-      "power_rating": "1.2422",
-      "momentum_rating": "2.1541",
-      "games_played": "13",
+      "power_rating": "1.1888",
+      "momentum_rating": "1.6196",
+      "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Toronto Eagles",
-      "power_rating": "0.2564",
-      "momentum_rating": "-1.0225",
-      "games_played": "14",
-      "rank_change": 1
+      "power_rating": "0.2646",
+      "momentum_rating": "-0.9571",
+      "games_played": "15",
+      "rank_change": 0
     },
     {
       "rank": "5",
       "team": "The Attack",
-      "power_rating": "0.1338",
-      "momentum_rating": "-2.4995",
+      "power_rating": "0.135",
+      "momentum_rating": "-2.4176",
       "games_played": "14",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "6",
       "team": "MHL-Erindale Spitfires",
-      "power_rating": "0.0659",
-      "momentum_rating": "2.7626",
+      "power_rating": "0.0624",
+      "momentum_rating": "2.388",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "MHL-Lorne Park Clarkson Wild",
-      "power_rating": "-0.3103",
-      "momentum_rating": "-0.1678",
+      "power_rating": "-0.3104",
+      "momentum_rating": "-0.0604",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Vaughan Rangers Blue",
-      "power_rating": "-0.5557",
-      "momentum_rating": "-0.6315",
-      "games_played": "13",
+      "power_rating": "-0.5317",
+      "momentum_rating": "-0.3708",
+      "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "George Bell Titans",
-      "power_rating": "-0.7607",
-      "momentum_rating": "0.4667",
+      "power_rating": "-0.7573",
+      "momentum_rating": "0.2301",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Faustina Toros",
-      "power_rating": "-0.8391",
-      "momentum_rating": "-0.8632",
+      "power_rating": "-0.8393",
+      "momentum_rating": "-1.1133",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "West Mall Lightning",
-      "power_rating": "-1.2901",
-      "momentum_rating": "-0.3092",
+      "power_rating": "-1.2908",
+      "momentum_rating": "-0.6129",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "12",
       "team": "MHL-Port Credit Storm",
-      "power_rating": "-2.3643",
-      "momentum_rating": "-2.0247",
+      "power_rating": "-2.3653",
+      "momentum_rating": "-1.8469",
       "games_played": "15",
       "rank_change": 0
     }
@@ -106,42 +106,42 @@
   "standings": [
     {
       "team": "Humber Valley Sharks",
-      "gp": "13",
-      "w": "10",
+      "gp": "14",
+      "w": "11",
       "l": "1",
       "t": "2",
-      "gf": "58",
-      "ga": "18",
-      "pts": "22"
+      "gf": "63",
+      "ga": "19",
+      "pts": "24"
     },
     {
       "team": "Vaughan Rangers",
-      "gp": "14",
-      "w": "9",
+      "gp": "15",
+      "w": "10",
       "l": "3",
       "t": "2",
-      "gf": "49",
+      "gf": "50",
       "ga": "28",
-      "pts": "20"
+      "pts": "22"
     },
     {
       "team": "MHL-Applewood Coyotes",
-      "gp": "13",
-      "w": "7",
+      "gp": "14",
+      "w": "8",
       "l": "3",
       "t": "3",
-      "gf": "35",
-      "ga": "16",
-      "pts": "17"
+      "gf": "38",
+      "ga": "18",
+      "pts": "19"
     },
     {
       "team": "Toronto Eagles",
-      "gp": "14",
+      "gp": "15",
       "w": "6",
-      "l": "3",
+      "l": "4",
       "t": "5",
       "gf": "48",
-      "ga": "39",
+      "ga": "40",
       "pts": "17"
     },
     {
@@ -206,12 +206,12 @@
     },
     {
       "team": "Vaughan Rangers Blue",
-      "gp": "13",
+      "gp": "15",
       "w": "3",
-      "l": "6",
+      "l": "8",
       "t": "4",
-      "gf": "26",
-      "ga": "28",
+      "gf": "29",
+      "ga": "36",
       "pts": "10"
     },
     {
@@ -966,6 +966,15 @@
     },
     {
       "date": "2026-12-06",
+      "away": "MHL-Applewood Coyotes",
+      "away_score": "3",
+      "home": "Vaughan Rangers Blue",
+      "home_score": "2",
+      "arena": "Vaughan Sports Village C",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-06",
       "away": "The Attack",
       "away_score": "2",
       "home": "Humber Valley Sharks",
@@ -980,6 +989,24 @@
       "home": "MHL-Lorne Park Clarkson Wild",
       "home_score": "2",
       "arena": "Mississauga Sports and Entertainment Centre 4",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-07",
+      "away": "Vaughan Rangers",
+      "away_score": "1",
+      "home": "Toronto Eagles",
+      "home_score": "0",
+      "arena": "Scotiabank Pond 3",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-07",
+      "away": "Vaughan Rangers Blue",
+      "away_score": "1",
+      "home": "Humber Valley Sharks",
+      "home_score": "5",
+      "arena": "Scotiabank Pond 2",
       "source": "gthl_schedule"
     }
   ],

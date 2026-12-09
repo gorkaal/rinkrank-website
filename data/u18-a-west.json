@@ -1,65 +1,65 @@
 {
-  "as_of_toronto": "2026-12-07",
+  "as_of_toronto": "2026-12-08",
   "division": "GTHL U18 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 49,
+  "game_count": 51,
   "team_count": 7,
   "rankings": [
     {
       "rank": "1",
       "team": "Avalanche",
-      "power_rating": "2.5547",
-      "momentum_rating": "2.3044",
+      "power_rating": "2.5634",
+      "momentum_rating": "2.5236",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Vaughan Rangers",
-      "power_rating": "1.8966",
-      "momentum_rating": "2.3639",
-      "games_played": "14",
+      "power_rating": "1.9503",
+      "momentum_rating": "2.4413",
+      "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Toronto Eagles",
-      "power_rating": "1.1949",
-      "momentum_rating": "2.5178",
-      "games_played": "13",
+      "power_rating": "0.9931",
+      "momentum_rating": "1.0827",
+      "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Humber Valley Sharks",
-      "power_rating": "0.9231",
-      "momentum_rating": "0.8291",
+      "power_rating": "0.915",
+      "momentum_rating": "0.4668",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Toronto Wolverines",
-      "power_rating": "-1.3987",
-      "momentum_rating": "-2.2734",
+      "power_rating": "-1.389",
+      "momentum_rating": "-2.3224",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Duffield Devils",
-      "power_rating": "-1.9511",
-      "momentum_rating": "-2.0802",
-      "games_played": "13",
+      "power_rating": "-2.0076",
+      "momentum_rating": "-2.2242",
+      "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Vaughan Panthers",
-      "power_rating": "-3.2195",
-      "momentum_rating": "-3.6617",
-      "games_played": "13",
+      "power_rating": "-3.0251",
+      "momentum_rating": "-1.9678",
+      "games_played": "14",
       "rank_change": 0
     }
   ],
@@ -76,12 +76,22 @@
     },
     {
       "team": "Vaughan Rangers",
-      "gp": "14",
-      "w": "9",
+      "gp": "15",
+      "w": "10",
       "l": "4",
       "t": "1",
-      "gf": "64",
-      "ga": "30",
+      "gf": "70",
+      "ga": "31",
+      "pts": "21"
+    },
+    {
+      "team": "Toronto Eagles",
+      "gp": "14",
+      "w": "8",
+      "l": "3",
+      "t": "3",
+      "gf": "58",
+      "ga": "38",
       "pts": "19"
     },
     {
@@ -95,16 +105,6 @@
       "pts": "18"
     },
     {
-      "team": "Toronto Eagles",
-      "gp": "13",
-      "w": "7",
-      "l": "3",
-      "t": "3",
-      "gf": "55",
-      "ga": "36",
-      "pts": "17"
-    },
-    {
       "team": "Toronto Wolverines",
       "gp": "15",
       "w": "3",
@@ -116,22 +116,22 @@
     },
     {
       "team": "Duffield Devils",
-      "gp": "13",
+      "gp": "14",
       "w": "2",
-      "l": "10",
+      "l": "11",
       "t": "1",
-      "gf": "25",
-      "ga": "56",
+      "gf": "26",
+      "ga": "62",
       "pts": "5"
     },
     {
       "team": "Vaughan Panthers",
-      "gp": "13",
+      "gp": "14",
       "w": "2",
-      "l": "11",
+      "l": "12",
       "t": "0",
-      "gf": "20",
-      "ga": "77",
+      "gf": "22",
+      "ga": "80",
       "pts": "4"
     }
   ],
@@ -576,10 +576,28 @@
       "home_score": "0",
       "arena": "CWENCH Centre Etobicoke 2",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-06",
+      "away": "Duffield Devils",
+      "away_score": "1",
+      "home": "Vaughan Rangers",
+      "home_score": "6",
+      "arena": "Vaughan Sports Village C",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-06",
+      "away": "Toronto Eagles",
+      "away_score": "3",
+      "home": "Vaughan Panthers",
+      "home_score": "2",
+      "arena": "Vaughan Sports Village B",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 0,
+    "added": 2,
     "changed": 0,
     "removed": 0
   },
