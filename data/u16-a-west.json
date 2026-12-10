@@ -1,73 +1,73 @@
 {
-  "as_of_toronto": "2026-12-08",
+  "as_of_toronto": "2026-12-09",
   "division": "GTHL U16 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 61,
+  "game_count": 62,
   "team_count": 8,
   "rankings": [
     {
       "rank": "1",
       "team": "Avalanche",
-      "power_rating": "3.3417",
-      "momentum_rating": "2.3287",
+      "power_rating": "3.3314",
+      "momentum_rating": "2.1893",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "2",
-      "team": "Toronto Eagles",
-      "power_rating": "1.7682",
-      "momentum_rating": "1.2491",
+      "team": "Vaughan Panthers",
+      "power_rating": "1.7021",
+      "momentum_rating": "1.4814",
       "games_played": "15",
-      "rank_change": 0
+      "rank_change": 1
     },
     {
       "rank": "3",
-      "team": "Vaughan Panthers",
-      "power_rating": "1.7031",
-      "momentum_rating": "1.5984",
-      "games_played": "15",
-      "rank_change": 0
+      "team": "Toronto Eagles",
+      "power_rating": "1.6857",
+      "momentum_rating": "1.6373",
+      "games_played": "16",
+      "rank_change": -1
     },
     {
       "rank": "4",
       "team": "Vaughan Rangers",
-      "power_rating": "1.4466",
-      "momentum_rating": "1.9486",
+      "power_rating": "1.4524",
+      "momentum_rating": "1.8156",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Humber Valley Sharks",
-      "power_rating": "0.4246",
-      "momentum_rating": "1.0034",
+      "power_rating": "0.4302",
+      "momentum_rating": "0.888",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "West Mall Lightning",
-      "power_rating": "-0.9429",
-      "momentum_rating": "-0.0713",
+      "power_rating": "-0.9441",
+      "momentum_rating": "-0.2107",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Vaughan Rangers Blue",
-      "power_rating": "-2.9405",
-      "momentum_rating": "-3.6544",
+      "power_rating": "-2.9462",
+      "momentum_rating": "-3.899",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Duffield Devils",
-      "power_rating": "-4.8008",
-      "momentum_rating": "-4.4026",
-      "games_played": "14",
+      "power_rating": "-4.7114",
+      "momentum_rating": "-3.902",
+      "games_played": "15",
       "rank_change": 0
     }
   ],
@@ -84,13 +84,13 @@
     },
     {
       "team": "Toronto Eagles",
-      "gp": "15",
-      "w": "10",
+      "gp": "16",
+      "w": "11",
       "l": "2",
       "t": "3",
-      "gf": "67",
-      "ga": "29",
-      "pts": "23"
+      "gf": "73",
+      "ga": "30",
+      "pts": "25"
     },
     {
       "team": "Vaughan Panthers",
@@ -144,12 +144,12 @@
     },
     {
       "team": "Duffield Devils",
-      "gp": "14",
+      "gp": "15",
       "w": "0",
-      "l": "14",
+      "l": "15",
       "t": "0",
-      "gf": "10",
-      "ga": "114",
+      "gf": "11",
+      "ga": "120",
       "pts": "0"
     }
   ],
@@ -702,10 +702,19 @@
       "home_score": "6",
       "arena": "Pinepoint",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Toronto Eagles",
+      "away_score": "6",
+      "home": "Duffield Devils",
+      "home_score": "1",
+      "arena": "Scotiabank Pond 3",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 3,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },

@@ -1,80 +1,80 @@
 {
-  "as_of_toronto": "2026-12-08",
+  "as_of_toronto": "2026-12-09",
   "division": "GTHL U12 AA East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 67,
+  "game_count": 70,
   "team_count": 9,
   "rankings": [
     {
       "rank": "1",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "2.577",
-      "momentum_rating": "2.3004",
-      "games_played": "13",
+      "power_rating": "2.6873",
+      "momentum_rating": "1.9734",
+      "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "North Toronto",
-      "power_rating": "2.0738",
-      "momentum_rating": "1.4405",
-      "games_played": "14",
+      "power_rating": "2.155",
+      "momentum_rating": "2.4988",
+      "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Leaside Flames",
       "power_rating": "0.8333",
-      "momentum_rating": "1.1943",
+      "momentum_rating": "1.3693",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Scarborough Young Bruins",
-      "power_rating": "0.756",
-      "momentum_rating": "0.789",
-      "games_played": "15",
+      "power_rating": "0.7265",
+      "momentum_rating": "0.7006",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "5",
-      "team": "Ted Reeve Thunder",
-      "power_rating": "0.5251",
-      "momentum_rating": "0.4961",
+      "team": "North York Knights",
+      "power_rating": "0.5209",
+      "momentum_rating": "0.756",
       "games_played": "15",
-      "rank_change": 0
+      "rank_change": 1
     },
     {
       "rank": "6",
-      "team": "North York Knights",
-      "power_rating": "0.5153",
-      "momentum_rating": "0.9772",
-      "games_played": "14",
-      "rank_change": 0
+      "team": "Ted Reeve Thunder",
+      "power_rating": "0.4444",
+      "momentum_rating": "0.0892",
+      "games_played": "16",
+      "rank_change": -1
     },
     {
       "rank": "7",
       "team": "Toronto Aeros",
-      "power_rating": "-1.4977",
-      "momentum_rating": "-1.7551",
-      "games_played": "15",
+      "power_rating": "-1.6011",
+      "momentum_rating": "-2.7613",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "East Enders Ticats",
-      "power_rating": "-1.8222",
-      "momentum_rating": "-1.6507",
+      "power_rating": "-1.8159",
+      "momentum_rating": "-1.1789",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Markham Islanders",
-      "power_rating": "-3.9606",
-      "momentum_rating": "-3.7918",
+      "power_rating": "-3.9505",
+      "momentum_rating": "-3.447",
       "games_played": "17",
       "rank_change": 0
     }
@@ -82,33 +82,33 @@
   "standings": [
     {
       "team": "North Toronto",
-      "gp": "14",
-      "w": "12",
+      "gp": "15",
+      "w": "13",
       "l": "1",
       "t": "1",
-      "gf": "67",
-      "ga": "21",
-      "pts": "25"
+      "gf": "71",
+      "ga": "22",
+      "pts": "27"
     },
     {
       "team": "Scarborough Ice Raiders",
-      "gp": "13",
-      "w": "11",
+      "gp": "14",
+      "w": "12",
       "l": "2",
       "t": "0",
-      "gf": "80",
+      "gf": "86",
       "ga": "20",
-      "pts": "22"
+      "pts": "24"
     },
     {
       "team": "Scarborough Young Bruins",
-      "gp": "15",
+      "gp": "16",
       "w": "10",
       "l": "3",
-      "t": "2",
+      "t": "3",
       "gf": "46",
       "ga": "23",
-      "pts": "22"
+      "pts": "23"
     },
     {
       "team": "Leaside Flames",
@@ -122,23 +122,23 @@
     },
     {
       "team": "Ted Reeve Thunder",
-      "gp": "15",
+      "gp": "16",
       "w": "8",
-      "l": "5",
+      "l": "6",
       "t": "2",
-      "gf": "44",
-      "ga": "32",
+      "gf": "45",
+      "ga": "36",
       "pts": "18"
     },
     {
       "team": "North York Knights",
-      "gp": "14",
+      "gp": "15",
       "w": "6",
       "l": "6",
-      "t": "2",
+      "t": "3",
       "gf": "46",
       "ga": "29",
-      "pts": "14"
+      "pts": "15"
     },
     {
       "team": "East Enders Ticats",
@@ -152,12 +152,12 @@
     },
     {
       "team": "Toronto Aeros",
-      "gp": "15",
+      "gp": "16",
       "w": "2",
-      "l": "13",
+      "l": "14",
       "t": "0",
       "gf": "20",
-      "ga": "52",
+      "ga": "58",
       "pts": "4"
     },
     {
@@ -774,10 +774,37 @@
       "home_score": "1",
       "arena": "Chesswood 1",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-08",
+      "away": "North Toronto",
+      "away_score": "4",
+      "home": "Ted Reeve Thunder",
+      "home_score": "1",
+      "arena": "Ted Reeve",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-08",
+      "away": "North York Knights",
+      "away_score": "0",
+      "home": "Scarborough Young Bruins",
+      "home_score": "0",
+      "arena": "Scarborough Gardens",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Toronto Aeros",
+      "away_score": "0",
+      "home": "Scarborough Ice Raiders",
+      "home_score": "6",
+      "arena": "Scarborough Centennial Arena",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 0,
+    "added": 3,
     "changed": 0,
     "removed": 0
   },

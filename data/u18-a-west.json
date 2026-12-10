@@ -1,64 +1,64 @@
 {
-  "as_of_toronto": "2026-12-08",
+  "as_of_toronto": "2026-12-09",
   "division": "GTHL U18 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 51,
+  "game_count": 52,
   "team_count": 7,
   "rankings": [
     {
       "rank": "1",
       "team": "Avalanche",
-      "power_rating": "2.5634",
-      "momentum_rating": "2.5236",
-      "games_played": "15",
+      "power_rating": "2.3727",
+      "momentum_rating": "1.6791",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Vaughan Rangers",
-      "power_rating": "1.9503",
-      "momentum_rating": "2.4413",
-      "games_played": "15",
+      "power_rating": "2.1437",
+      "momentum_rating": "3.2318",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Toronto Eagles",
-      "power_rating": "0.9931",
-      "momentum_rating": "1.0827",
+      "power_rating": "0.9924",
+      "momentum_rating": "1.0692",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Humber Valley Sharks",
-      "power_rating": "0.915",
-      "momentum_rating": "0.4668",
+      "power_rating": "0.927",
+      "momentum_rating": "0.6171",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Toronto Wolverines",
-      "power_rating": "-1.389",
-      "momentum_rating": "-2.3224",
+      "power_rating": "-1.3767",
+      "momentum_rating": "-2.2079",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Duffield Devils",
-      "power_rating": "-2.0076",
-      "momentum_rating": "-2.2242",
+      "power_rating": "-2.0098",
+      "momentum_rating": "-2.2428",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Vaughan Panthers",
-      "power_rating": "-3.0251",
-      "momentum_rating": "-1.9678",
+      "power_rating": "-3.0493",
+      "momentum_rating": "-2.1465",
       "games_played": "14",
       "rank_change": 0
     }
@@ -66,23 +66,23 @@
   "standings": [
     {
       "team": "Avalanche",
-      "gp": "15",
+      "gp": "16",
       "w": "13",
-      "l": "0",
+      "l": "1",
       "t": "2",
-      "gf": "85",
-      "ga": "30",
+      "gf": "87",
+      "ga": "35",
       "pts": "28"
     },
     {
       "team": "Vaughan Rangers",
-      "gp": "15",
-      "w": "10",
+      "gp": "16",
+      "w": "11",
       "l": "4",
       "t": "1",
-      "gf": "70",
-      "ga": "31",
-      "pts": "21"
+      "gf": "75",
+      "ga": "33",
+      "pts": "23"
     },
     {
       "team": "Toronto Eagles",
@@ -594,10 +594,19 @@
       "home_score": "2",
       "arena": "Vaughan Sports Village B",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Vaughan Rangers",
+      "away_score": "5",
+      "home": "Avalanche",
+      "home_score": "2",
+      "arena": "Scotiabank Pond 4",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 2,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },

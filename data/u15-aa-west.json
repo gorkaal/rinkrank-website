@@ -1,48 +1,48 @@
 {
-  "as_of_toronto": "2026-12-08",
+  "as_of_toronto": "2026-12-09",
   "division": "GTHL U15 AA West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 72,
+  "game_count": 73,
   "team_count": 10,
   "rankings": [
     {
       "rank": "1",
       "team": "Mississauga Beast",
       "power_rating": "2.3446",
-      "momentum_rating": "1.4557",
+      "momentum_rating": "1.4735",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Greater Toronto Capitals",
-      "power_rating": "2.2718",
-      "momentum_rating": "0.7422",
+      "power_rating": "2.2716",
+      "momentum_rating": "0.6724",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Vaughan Rangers",
-      "power_rating": "1.0051",
-      "momentum_rating": "2.297",
+      "power_rating": "1.0049",
+      "momentum_rating": "2.336",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Mississauga Terriers",
-      "power_rating": "0.9706",
-      "momentum_rating": "0.6446",
-      "games_played": "15",
+      "power_rating": "0.9747",
+      "momentum_rating": "0.4488",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Mississauga Rattlers",
-      "power_rating": "0.7438",
-      "momentum_rating": "1.4802",
+      "power_rating": "0.744",
+      "momentum_rating": "1.4242",
       "games_played": "13",
       "rank_change": 0
     },
@@ -50,7 +50,7 @@
       "rank": "6",
       "team": "Faustina Toros",
       "power_rating": "0.3309",
-      "momentum_rating": "1.4641",
+      "momentum_rating": "1.5229",
       "games_played": "14",
       "rank_change": 0
     },
@@ -58,32 +58,32 @@
       "rank": "7",
       "team": "Humber Valley Sharks",
       "power_rating": "-1.135",
-      "momentum_rating": "-0.1902",
+      "momentum_rating": "-0.181",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Toronto Eagles",
-      "power_rating": "-1.2598",
-      "momentum_rating": "-2.2385",
+      "power_rating": "-1.2596",
+      "momentum_rating": "-2.1737",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Avalanche",
-      "power_rating": "-2.3145",
-      "momentum_rating": "-2.2127",
+      "power_rating": "-2.3143",
+      "momentum_rating": "-2.2739",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Streetsville Tigers",
-      "power_rating": "-2.9575",
-      "momentum_rating": "-3.4423",
-      "games_played": "14",
+      "power_rating": "-2.9617",
+      "momentum_rating": "-3.2492",
+      "games_played": "15",
       "rank_change": 0
     }
   ],
@@ -97,6 +97,16 @@
       "gf": "71",
       "ga": "23",
       "pts": "26"
+    },
+    {
+      "team": "Mississauga Terriers",
+      "gp": "16",
+      "w": "11",
+      "l": "4",
+      "t": "1",
+      "gf": "59",
+      "ga": "37",
+      "pts": "23"
     },
     {
       "team": "Vaughan Rangers",
@@ -116,16 +126,6 @@
       "t": "1",
       "gf": "61",
       "ga": "14",
-      "pts": "21"
-    },
-    {
-      "team": "Mississauga Terriers",
-      "gp": "15",
-      "w": "10",
-      "l": "4",
-      "t": "1",
-      "gf": "53",
-      "ga": "35",
       "pts": "21"
     },
     {
@@ -180,12 +180,12 @@
     },
     {
       "team": "Streetsville Tigers",
-      "gp": "14",
+      "gp": "15",
       "w": "2",
-      "l": "11",
+      "l": "12",
       "t": "1",
-      "gf": "23",
-      "ga": "77",
+      "gf": "25",
+      "ga": "83",
       "pts": "5"
     }
   ],
@@ -836,6 +836,15 @@
       "home": "Vaughan Rangers",
       "home_score": "4",
       "arena": "Vaughan Sports Village C",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Streetsville Tigers",
+      "away_score": "2",
+      "home": "Mississauga Terriers",
+      "home_score": "6",
+      "arena": "Mississauga Sports and Entertainment Centre 3",
       "source": "gthl_schedule"
     }
   ],
