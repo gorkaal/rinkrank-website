@@ -1,97 +1,97 @@
 {
-  "as_of_toronto": "2026-12-10",
+  "as_of_toronto": "2026-12-11",
   "division": "GTHL U14 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 79,
+  "game_count": 80,
   "team_count": 11,
   "rankings": [
     {
       "rank": "1",
       "team": "MHL-Port Credit Storm",
-      "power_rating": "2.9253",
-      "momentum_rating": "3.0572",
+      "power_rating": "2.9259",
+      "momentum_rating": "2.9753",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Vaughan Rangers",
-      "power_rating": "1.6736",
-      "momentum_rating": "1.5854",
+      "power_rating": "1.6635",
+      "momentum_rating": "1.6182",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "West Mall Lightning",
-      "power_rating": "1.4272",
-      "momentum_rating": "2.2774",
+      "power_rating": "1.4401",
+      "momentum_rating": "2.2027",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Toronto Wolverines",
-      "power_rating": "0.5119",
-      "momentum_rating": "0.5905",
+      "power_rating": "0.4979",
+      "momentum_rating": "0.625",
       "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Humber Valley Sharks",
-      "power_rating": "0.3445",
-      "momentum_rating": "0.991",
+      "power_rating": "0.3545",
+      "momentum_rating": "0.8877",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "MHL-Heartland Dragons",
-      "power_rating": "0.101",
-      "momentum_rating": "-0.8619",
+      "power_rating": "0.1009",
+      "momentum_rating": "-0.9152",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "MHL-Lorne Park Clarkson Wild",
-      "power_rating": "-0.1054",
-      "momentum_rating": "-1.1183",
+      "power_rating": "-0.1037",
+      "momentum_rating": "-1.0551",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "George Bell Titans",
-      "power_rating": "-0.9581",
-      "momentum_rating": "1.3356",
-      "games_played": "14",
+      "power_rating": "-0.7782",
+      "momentum_rating": "1.1179",
+      "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "MHL-Erindale Spitfires",
-      "power_rating": "-0.9597",
-      "momentum_rating": "-1.3129",
+      "power_rating": "-0.9596",
+      "momentum_rating": "-1.4166",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Toronto Eagles",
-      "power_rating": "-2.0375",
-      "momentum_rating": "-2.3331",
+      "power_rating": "-2.0268",
+      "momentum_rating": "-2.444",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "The Attack",
-      "power_rating": "-2.9229",
-      "momentum_rating": "-4.2109",
-      "games_played": "13",
+      "power_rating": "-3.1147",
+      "momentum_rating": "-3.596",
+      "games_played": "14",
       "rank_change": 0
     }
   ],
@@ -158,13 +158,13 @@
     },
     {
       "team": "George Bell Titans",
-      "gp": "14",
-      "w": "6",
+      "gp": "15",
+      "w": "7",
       "l": "7",
       "t": "1",
-      "gf": "34",
-      "ga": "49",
-      "pts": "13"
+      "gf": "41",
+      "ga": "51",
+      "pts": "15"
     },
     {
       "team": "Humber Valley Sharks",
@@ -198,12 +198,12 @@
     },
     {
       "team": "The Attack",
-      "gp": "13",
+      "gp": "14",
       "w": "0",
-      "l": "13",
+      "l": "14",
       "t": "0",
-      "gf": "21",
-      "ga": "68",
+      "gf": "23",
+      "ga": "75",
       "pts": "0"
     }
   ],
@@ -918,10 +918,19 @@
       "home_score": "2",
       "arena": "Mississauga Sports and Entertainment Centre 4",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-10",
+      "away": "George Bell Titans",
+      "away_score": "7",
+      "home": "The Attack",
+      "home_score": "2",
+      "arena": "Amesbury",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 0,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },

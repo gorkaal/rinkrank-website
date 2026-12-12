@@ -1,104 +1,104 @@
 {
-  "as_of_toronto": "2026-12-10",
+  "as_of_toronto": "2026-12-11",
   "division": "GTHL U11 AAA",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 91,
+  "game_count": 92,
   "team_count": 12,
   "rankings": [
     {
       "rank": "1",
       "team": "Toronto Marlboros",
-      "power_rating": "3.141",
-      "momentum_rating": "3.2473",
+      "power_rating": "3.1405",
+      "momentum_rating": "3.3343",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Jr. Canadiens",
-      "power_rating": "2.5888",
-      "momentum_rating": "1.6839",
+      "power_rating": "2.5798",
+      "momentum_rating": "1.7662",
       "games_played": "13",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Vaughan Kings",
-      "power_rating": "1.6882",
-      "momentum_rating": "-0.2424",
+      "power_rating": "1.6812",
+      "momentum_rating": "-0.2109",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Toronto Young Nationals",
-      "power_rating": "1.1088",
-      "momentum_rating": "1.6382",
+      "power_rating": "1.1097",
+      "momentum_rating": "1.722",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Don Mills Flyers",
-      "power_rating": "0.1272",
-      "momentum_rating": "0.2222",
-      "games_played": "14",
+      "power_rating": "0.2454",
+      "momentum_rating": "-0.0305",
+      "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Toronto Titans",
-      "power_rating": "-0.3996",
-      "momentum_rating": "0.659",
+      "power_rating": "-0.3992",
+      "momentum_rating": "0.6298",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Toronto Red Wings",
-      "power_rating": "-0.4549",
-      "momentum_rating": "-0.1147",
+      "power_rating": "-0.4543",
+      "momentum_rating": "-0.0458",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Mississauga Rebels",
-      "power_rating": "-0.8845",
-      "momentum_rating": "-0.1903",
-      "games_played": "15",
+      "power_rating": "-0.9965",
+      "momentum_rating": "-0.3511",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "North York Rangers",
-      "power_rating": "-1.0679",
-      "momentum_rating": "-0.5348",
+      "power_rating": "-1.0671",
+      "momentum_rating": "-0.5703",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Reps Hockey Club",
-      "power_rating": "-1.6243",
-      "momentum_rating": "-2.2957",
+      "power_rating": "-1.6105",
+      "momentum_rating": "-2.2607",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "Mississauga Senators",
-      "power_rating": "-1.6375",
-      "momentum_rating": "-2.179",
+      "power_rating": "-1.6377",
+      "momentum_rating": "-2.1189",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "12",
       "team": "Markham Majors",
-      "power_rating": "-2.5852",
-      "momentum_rating": "-1.8936",
+      "power_rating": "-2.5913",
+      "momentum_rating": "-1.8639",
       "games_played": "15",
       "rank_change": 0
     }
@@ -146,13 +146,13 @@
     },
     {
       "team": "Don Mills Flyers",
-      "gp": "14",
-      "w": "7",
+      "gp": "15",
+      "w": "8",
       "l": "4",
       "t": "3",
-      "gf": "30",
-      "ga": "25",
-      "pts": "17"
+      "gf": "34",
+      "ga": "26",
+      "pts": "19"
     },
     {
       "team": "Toronto Titans",
@@ -165,16 +165,6 @@
       "pts": "16"
     },
     {
-      "team": "Mississauga Rebels",
-      "gp": "15",
-      "w": "6",
-      "l": "7",
-      "t": "2",
-      "gf": "40",
-      "ga": "56",
-      "pts": "14"
-    },
-    {
       "team": "Toronto Red Wings",
       "gp": "15",
       "w": "7",
@@ -182,6 +172,16 @@
       "t": "0",
       "gf": "42",
       "ga": "41",
+      "pts": "14"
+    },
+    {
+      "team": "Mississauga Rebels",
+      "gp": "16",
+      "w": "6",
+      "l": "8",
+      "t": "2",
+      "gf": "41",
+      "ga": "60",
       "pts": "14"
     },
     {
@@ -1043,6 +1043,15 @@
       "home": "Reps Hockey Club",
       "home_score": "0",
       "arena": "Westwood 1",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-10",
+      "away": "Don Mills Flyers",
+      "away_score": "4",
+      "home": "Mississauga Rebels",
+      "home_score": "1",
+      "arena": "Iceland 3",
       "source": "gthl_schedule"
     }
   ],
