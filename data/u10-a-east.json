@@ -1,40 +1,40 @@
 {
-  "as_of_toronto": "2026-12-12",
+  "as_of_toronto": "2026-12-13",
   "division": "GTHL U10 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 118,
+  "game_count": 120,
   "team_count": 15,
   "rankings": [
     {
       "rank": "1",
       "team": "North Toronto Green",
-      "power_rating": "4.5012",
-      "momentum_rating": "4.3313",
+      "power_rating": "4.5064",
+      "momentum_rating": "4.5548",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Forest Hill",
-      "power_rating": "4.22",
-      "momentum_rating": "3.9147",
+      "power_rating": "4.2205",
+      "momentum_rating": "4.3473",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Leaside Flames",
-      "power_rating": "3.8912",
-      "momentum_rating": "2.9585",
-      "games_played": "14",
+      "power_rating": "3.9573",
+      "momentum_rating": "3.9155",
+      "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "North York Knights",
-      "power_rating": "1.9412",
-      "momentum_rating": "2.1551",
+      "power_rating": "1.9452",
+      "momentum_rating": "2.2729",
       "games_played": "17",
       "rank_change": 0
     },
@@ -42,87 +42,87 @@
       "rank": "5",
       "team": "Ted Reeve Thunder",
       "power_rating": "1.6356",
-      "momentum_rating": "2.8942",
+      "momentum_rating": "3.0616",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "East Enders Ticats",
-      "power_rating": "1.2064",
-      "momentum_rating": "0.3288",
+      "power_rating": "1.207",
+      "momentum_rating": "0.439",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Leaside Flames Gold",
-      "power_rating": "0.8692",
-      "momentum_rating": "1.0872",
-      "games_played": "17",
+      "power_rating": "0.724",
+      "momentum_rating": "0.6287",
+      "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "North Toronto",
       "power_rating": "0.226",
-      "momentum_rating": "-1.4018",
+      "momentum_rating": "-1.003",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-0.8246",
-      "momentum_rating": "1.5175",
-      "games_played": "16",
+      "power_rating": "-0.9005",
+      "momentum_rating": "0.2976",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Vaughan Rangers East",
-      "power_rating": "-1.4485",
-      "momentum_rating": "-1.4054",
+      "power_rating": "-1.449",
+      "momentum_rating": "-1.1597",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "Avenue Road Ducks",
-      "power_rating": "-1.8173",
-      "momentum_rating": "-3.0763",
+      "power_rating": "-1.8262",
+      "momentum_rating": "-2.997",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "12",
       "team": "West Hill Golden Hawks",
-      "power_rating": "-2.0342",
-      "momentum_rating": "-0.6622",
-      "games_played": "16",
+      "power_rating": "-1.8799",
+      "momentum_rating": "-0.9827",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "13",
       "team": "Toronto Aeros",
-      "power_rating": "-2.4666",
-      "momentum_rating": "-3.2639",
+      "power_rating": "-2.4714",
+      "momentum_rating": "-3.5575",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "14",
       "team": "Markham Islanders",
-      "power_rating": "-4.479",
-      "momentum_rating": "-4.4063",
+      "power_rating": "-4.4742",
+      "momentum_rating": "-4.4292",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "15",
       "team": "Victoria Village Mustangs",
-      "power_rating": "-5.4206",
-      "momentum_rating": "-4.9713",
+      "power_rating": "-5.4209",
+      "momentum_rating": "-5.3881",
       "games_played": "17",
       "rank_change": 0
     }
@@ -140,13 +140,13 @@
     },
     {
       "team": "Leaside Flames",
-      "gp": "14",
-      "w": "13",
+      "gp": "15",
+      "w": "14",
       "l": "1",
       "t": "0",
-      "gf": "95",
+      "gf": "104",
       "ga": "7",
-      "pts": "26"
+      "pts": "28"
     },
     {
       "team": "Forest Hill",
@@ -180,13 +180,13 @@
     },
     {
       "team": "Leaside Flames Gold",
-      "gp": "17",
+      "gp": "18",
       "w": "10",
       "l": "6",
-      "t": "1",
-      "gf": "85",
-      "ga": "47",
-      "pts": "21"
+      "t": "2",
+      "gf": "87",
+      "ga": "49",
+      "pts": "22"
     },
     {
       "team": "East Enders Ticats",
@@ -220,23 +220,23 @@
     },
     {
       "team": "Scarborough Ice Raiders",
-      "gp": "16",
+      "gp": "17",
       "w": "6",
-      "l": "10",
+      "l": "11",
       "t": "0",
       "gf": "53",
-      "ga": "65",
+      "ga": "74",
       "pts": "12"
     },
     {
       "team": "West Hill Golden Hawks",
-      "gp": "16",
+      "gp": "17",
       "w": "5",
       "l": "11",
-      "t": "0",
-      "gf": "47",
-      "ga": "106",
-      "pts": "10"
+      "t": "1",
+      "gf": "49",
+      "ga": "108",
+      "pts": "11"
     },
     {
       "team": "Toronto Aeros",
@@ -1341,10 +1341,28 @@
       "home_score": "0",
       "arena": "Don Mills Arena",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-12",
+      "away": "Leaside Flames",
+      "away_score": "9",
+      "home": "Scarborough Ice Raiders",
+      "home_score": "0",
+      "arena": "Don Mills Arena",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-12",
+      "away": "Leaside Flames Gold",
+      "away_score": "2",
+      "home": "West Hill Golden Hawks",
+      "home_score": "2",
+      "arena": "Scarborough Gardens",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 0,
+    "added": 2,
     "changed": 0,
     "removed": 0
   },
