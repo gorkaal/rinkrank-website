@@ -1,80 +1,80 @@
 {
-  "as_of_toronto": "2026-12-11",
+  "as_of_toronto": "2026-12-13",
   "division": "GTHL U15 AA East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 71,
+  "game_count": 75,
   "team_count": 9,
   "rankings": [
     {
       "rank": "1",
       "team": "Leaside Flames",
-      "power_rating": "1.4582",
-      "momentum_rating": "0.6587",
-      "games_played": "16",
+      "power_rating": "1.5834",
+      "momentum_rating": "1.5954",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Ted Reeve Thunder",
-      "power_rating": "1.284",
-      "momentum_rating": "1.4576",
-      "games_played": "14",
+      "power_rating": "1.3483",
+      "momentum_rating": "1.963",
+      "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Forest Hill",
-      "power_rating": "0.7966",
-      "momentum_rating": "0.4386",
-      "games_played": "15",
+      "power_rating": "0.6667",
+      "momentum_rating": "-0.8704",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "North Toronto",
-      "power_rating": "0.4648",
-      "momentum_rating": "-1.4228",
-      "games_played": "16",
+      "power_rating": "0.4032",
+      "momentum_rating": "-1.2913",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Scarborough Young Bruins",
-      "power_rating": "0.2222",
-      "momentum_rating": "1.5769",
-      "games_played": "16",
+      "power_rating": "0.3414",
+      "momentum_rating": "1.775",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Markham Islanders",
-      "power_rating": "0.045",
-      "momentum_rating": "1.0421",
-      "games_played": "15",
+      "power_rating": "0.0845",
+      "momentum_rating": "0.8979",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "East Enders Ticats",
-      "power_rating": "-0.3134",
-      "momentum_rating": "-0.1465",
+      "power_rating": "-0.3113",
+      "momentum_rating": "0.2215",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-1.3685",
-      "momentum_rating": "-0.2022",
-      "games_played": "16",
+      "power_rating": "-1.5131",
+      "momentum_rating": "-0.8963",
+      "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "North York Knights",
-      "power_rating": "-2.5888",
-      "momentum_rating": "-3.4024",
+      "power_rating": "-2.6031",
+      "momentum_rating": "-3.3948",
       "games_played": "17",
       "rank_change": 0
     }
@@ -82,53 +82,63 @@
   "standings": [
     {
       "team": "Leaside Flames",
-      "gp": "16",
-      "w": "10",
+      "gp": "17",
+      "w": "11",
       "l": "3",
       "t": "3",
-      "gf": "58",
-      "ga": "30",
-      "pts": "23"
+      "gf": "63",
+      "ga": "32",
+      "pts": "25"
     },
     {
       "team": "Forest Hill",
-      "gp": "15",
+      "gp": "16",
       "w": "10",
-      "l": "5",
+      "l": "6",
       "t": "0",
-      "gf": "48",
-      "ga": "33",
+      "gf": "50",
+      "ga": "38",
       "pts": "20"
     },
     {
-      "team": "North Toronto",
-      "gp": "16",
+      "team": "Ted Reeve Thunder",
+      "gp": "15",
       "w": "8",
-      "l": "5",
+      "l": "4",
       "t": "3",
-      "gf": "58",
-      "ga": "46",
+      "gf": "44",
+      "ga": "24",
       "pts": "19"
     },
     {
-      "team": "Ted Reeve Thunder",
-      "gp": "14",
-      "w": "7",
-      "l": "4",
+      "team": "North Toronto",
+      "gp": "17",
+      "w": "8",
+      "l": "6",
       "t": "3",
-      "gf": "40",
-      "ga": "22",
-      "pts": "17"
+      "gf": "60",
+      "ga": "50",
+      "pts": "19"
     },
     {
       "team": "Scarborough Young Bruins",
-      "gp": "16",
-      "w": "5",
+      "gp": "17",
+      "w": "6",
       "l": "5",
       "t": "6",
-      "gf": "37",
+      "gf": "41",
       "ga": "32",
-      "pts": "16"
+      "pts": "18"
+    },
+    {
+      "team": "Markham Islanders",
+      "gp": "16",
+      "w": "6",
+      "l": "5",
+      "t": "5",
+      "gf": "36",
+      "ga": "34",
+      "pts": "17"
     },
     {
       "team": "East Enders Ticats",
@@ -141,23 +151,13 @@
       "pts": "16"
     },
     {
-      "team": "Markham Islanders",
-      "gp": "15",
-      "w": "5",
-      "l": "5",
-      "t": "5",
-      "gf": "33",
-      "ga": "33",
-      "pts": "15"
-    },
-    {
       "team": "Scarborough Ice Raiders",
-      "gp": "16",
+      "gp": "18",
       "w": "4",
-      "l": "8",
+      "l": "10",
       "t": "4",
-      "gf": "19",
-      "ga": "42",
+      "gf": "20",
+      "ga": "49",
       "pts": "12"
     },
     {
@@ -810,10 +810,46 @@
       "home_score": "1",
       "arena": "Scarborough Centennial Arena",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-11",
+      "away": "Leaside Flames",
+      "away_score": "5",
+      "home": "Forest Hill",
+      "home_score": "2",
+      "arena": "Forest Hill/Larry Grossman",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-11",
+      "away": "Markham Islanders",
+      "away_score": "3",
+      "home": "Scarborough Ice Raiders",
+      "home_score": "1",
+      "arena": "Oriole",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-11",
+      "away": "Ted Reeve Thunder",
+      "away_score": "4",
+      "home": "North Toronto",
+      "home_score": "2",
+      "arena": "North Toronto",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-12",
+      "away": "Scarborough Ice Raiders",
+      "away_score": "0",
+      "home": "Scarborough Young Bruins",
+      "home_score": "4",
+      "arena": "Scarborough Gardens",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 0,
+    "added": 4,
     "changed": 0,
     "removed": 0
   },

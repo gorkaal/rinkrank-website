@@ -1,96 +1,96 @@
 {
-  "as_of_toronto": "2026-12-12",
+  "as_of_toronto": "2026-12-13",
   "division": "GTHL U14 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 80,
+  "game_count": 81,
   "team_count": 11,
   "rankings": [
     {
       "rank": "1",
       "team": "MHL-Port Credit Storm",
-      "power_rating": "2.9259",
-      "momentum_rating": "2.9753",
+      "power_rating": "2.9319",
+      "momentum_rating": "3.049",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Vaughan Rangers",
-      "power_rating": "1.6635",
-      "momentum_rating": "1.6182",
+      "power_rating": "1.6642",
+      "momentum_rating": "1.5424",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "West Mall Lightning",
-      "power_rating": "1.4401",
-      "momentum_rating": "2.2027",
+      "power_rating": "1.4273",
+      "momentum_rating": "2.2961",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Toronto Wolverines",
-      "power_rating": "0.4979",
-      "momentum_rating": "0.625",
-      "games_played": "13",
+      "power_rating": "0.6093",
+      "momentum_rating": "1.0542",
+      "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Humber Valley Sharks",
       "power_rating": "0.3545",
-      "momentum_rating": "0.8877",
+      "momentum_rating": "0.854",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "MHL-Heartland Dragons",
-      "power_rating": "0.1009",
-      "momentum_rating": "-0.9152",
+      "power_rating": "0.1071",
+      "momentum_rating": "-0.7627",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "MHL-Lorne Park Clarkson Wild",
-      "power_rating": "-0.1037",
-      "momentum_rating": "-1.0551",
+      "power_rating": "-0.1181",
+      "momentum_rating": "-0.9638",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "George Bell Titans",
-      "power_rating": "-0.7782",
-      "momentum_rating": "1.1179",
-      "games_played": "15",
+      "power_rating": "-0.8749",
+      "momentum_rating": "0.5058",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "MHL-Erindale Spitfires",
-      "power_rating": "-0.9596",
-      "momentum_rating": "-1.4166",
+      "power_rating": "-0.9546",
+      "momentum_rating": "-1.4724",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Toronto Eagles",
-      "power_rating": "-2.0268",
-      "momentum_rating": "-2.444",
+      "power_rating": "-2.0321",
+      "momentum_rating": "-2.5194",
       "games_played": "14",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "The Attack",
-      "power_rating": "-3.1147",
-      "momentum_rating": "-3.596",
+      "power_rating": "-3.1146",
+      "momentum_rating": "-3.5831",
       "games_played": "14",
       "rank_change": 0
     }
@@ -127,6 +127,16 @@
       "pts": "21"
     },
     {
+      "team": "Toronto Wolverines",
+      "gp": "14",
+      "w": "8",
+      "l": "4",
+      "t": "2",
+      "gf": "47",
+      "ga": "35",
+      "pts": "18"
+    },
+    {
       "team": "MHL-Heartland Dragons",
       "gp": "15",
       "w": "8",
@@ -135,16 +145,6 @@
       "gf": "47",
       "ga": "46",
       "pts": "17"
-    },
-    {
-      "team": "Toronto Wolverines",
-      "gp": "13",
-      "w": "7",
-      "l": "4",
-      "t": "2",
-      "gf": "42",
-      "ga": "33",
-      "pts": "16"
     },
     {
       "team": "MHL-Lorne Park Clarkson Wild",
@@ -158,12 +158,12 @@
     },
     {
       "team": "George Bell Titans",
-      "gp": "15",
+      "gp": "16",
       "w": "7",
-      "l": "7",
+      "l": "8",
       "t": "1",
-      "gf": "41",
-      "ga": "51",
+      "gf": "43",
+      "ga": "56",
       "pts": "15"
     },
     {
@@ -927,10 +927,19 @@
       "home_score": "2",
       "arena": "Amesbury",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-12",
+      "away": "Toronto Wolverines",
+      "away_score": "5",
+      "home": "George Bell Titans",
+      "home_score": "2",
+      "arena": "George Bell Arena",
+      "source": "gthl_team_detail"
     }
   ],
   "changes": {
-    "added": 0,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },

@@ -1,16 +1,16 @@
 {
-  "as_of_toronto": "2026-12-12",
+  "as_of_toronto": "2026-12-13",
   "division": "GTHL U10 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 60,
+  "game_count": 61,
   "team_count": 8,
   "rankings": [
     {
       "rank": "1",
       "team": "Vaughan Rangers",
       "power_rating": "4.0868",
-      "momentum_rating": "3.1151",
+      "momentum_rating": "3.3033",
       "games_played": "15",
       "rank_change": 0
     },
@@ -18,7 +18,7 @@
       "rank": "2",
       "team": "Duffield Devils",
       "power_rating": "1.4754",
-      "momentum_rating": "1.104",
+      "momentum_rating": "1.1751",
       "games_played": "15",
       "rank_change": 0
     },
@@ -26,15 +26,15 @@
       "rank": "3",
       "team": "The Attack",
       "power_rating": "0.75",
-      "momentum_rating": "0.25",
-      "games_played": "14",
+      "momentum_rating": "0.1169",
+      "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Humber Valley Sharks",
       "power_rating": "0.4744",
-      "momentum_rating": "0.1743",
+      "momentum_rating": "0.3697",
       "games_played": "15",
       "rank_change": 0
     },
@@ -42,7 +42,7 @@
       "rank": "5",
       "team": "Toronto Eagles",
       "power_rating": "0.0651",
-      "momentum_rating": "1.8123",
+      "momentum_rating": "1.8835",
       "games_played": "16",
       "rank_change": 0
     },
@@ -50,7 +50,7 @@
       "rank": "6",
       "team": "Greater Toronto Capitals",
       "power_rating": "-0.3031",
-      "momentum_rating": "-0.3433",
+      "momentum_rating": "-0.1551",
       "games_played": "17",
       "rank_change": 0
     },
@@ -58,7 +58,7 @@
       "rank": "7",
       "team": "Vaughan Panthers",
       "power_rating": "-1.2987",
-      "momentum_rating": "-1.1512",
+      "momentum_rating": "-1.1311",
       "games_played": "14",
       "rank_change": 0
     },
@@ -66,8 +66,8 @@
       "rank": "8",
       "team": "George Bell Titans",
       "power_rating": "-5.25",
-      "momentum_rating": "-4.9611",
-      "games_played": "14",
+      "momentum_rating": "-5.5623",
+      "games_played": "15",
       "rank_change": 0
     }
   ],
@@ -94,13 +94,13 @@
     },
     {
       "team": "The Attack",
-      "gp": "14",
-      "w": "8",
+      "gp": "15",
+      "w": "9",
       "l": "6",
       "t": "0",
-      "gf": "74",
+      "gf": "84",
       "ga": "43",
-      "pts": "16"
+      "pts": "18"
     },
     {
       "team": "Humber Valley Sharks",
@@ -144,12 +144,12 @@
     },
     {
       "team": "George Bell Titans",
-      "gp": "14",
+      "gp": "15",
       "w": "0",
-      "l": "14",
+      "l": "15",
       "t": "0",
       "gf": "7",
-      "ga": "186",
+      "ga": "196",
       "pts": "0"
     }
   ],
@@ -693,10 +693,19 @@
       "home_score": "1",
       "arena": "Pinepoint",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-12",
+      "away": "The Attack",
+      "away_score": "10",
+      "home": "George Bell Titans",
+      "home_score": "0",
+      "arena": "George Bell Arena",
+      "source": "gthl_team_detail"
     }
   ],
   "changes": {
-    "added": 0,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },

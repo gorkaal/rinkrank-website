@@ -1,5 +1,5 @@
 {
-  "as_of_toronto": "2026-12-11",
+  "as_of_toronto": "2026-12-13",
   "division": "GTHL U16 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
@@ -44,7 +44,7 @@
       "power_rating": "0.7526",
       "momentum_rating": "0.9314",
       "games_played": "16",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "6",
@@ -52,7 +52,7 @@
       "power_rating": "0.5979",
       "momentum_rating": "0.9415",
       "games_played": "17",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "7",
@@ -147,16 +147,6 @@
       "pts": "18"
     },
     {
-      "team": "East Enders Ticats",
-      "gp": "17",
-      "w": "8",
-      "l": "8",
-      "t": "1",
-      "gf": "53",
-      "ga": "45",
-      "pts": "17"
-    },
-    {
       "team": "Leaside Flames Gold",
       "gp": "17",
       "w": "7",
@@ -164,6 +154,16 @@
       "t": "3",
       "gf": "54",
       "ga": "55",
+      "pts": "17"
+    },
+    {
+      "team": "East Enders Ticats",
+      "gp": "17",
+      "w": "8",
+      "l": "8",
+      "t": "1",
+      "gf": "53",
+      "ga": "45",
       "pts": "17"
     },
     {
@@ -1029,7 +1029,7 @@
     }
   ],
   "changes": {
-    "added": 2,
+    "added": 0,
     "changed": 0,
     "removed": 0
   },

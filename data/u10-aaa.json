@@ -1,5 +1,5 @@
 {
-  "as_of_toronto": "2026-12-12",
+  "as_of_toronto": "2026-12-13",
   "division": "GTHL U10 AAA",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
@@ -76,7 +76,7 @@
       "power_rating": "-0.8807",
       "momentum_rating": "-0.1115",
       "games_played": "17",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "10",
@@ -84,7 +84,7 @@
       "power_rating": "-0.8955",
       "momentum_rating": "-1.9919",
       "games_played": "16",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "11",
@@ -135,16 +135,6 @@
       "pts": "20"
     },
     {
-      "team": "Jr. Canadiens",
-      "gp": "15",
-      "w": "9",
-      "l": "4",
-      "t": "2",
-      "gf": "55",
-      "ga": "30",
-      "pts": "20"
-    },
-    {
       "team": "Don Mills Flyers",
       "gp": "15",
       "w": "9",
@@ -152,6 +142,16 @@
       "t": "2",
       "gf": "69",
       "ga": "37",
+      "pts": "20"
+    },
+    {
+      "team": "Jr. Canadiens",
+      "gp": "15",
+      "w": "9",
+      "l": "4",
+      "t": "2",
+      "gf": "55",
+      "ga": "30",
       "pts": "20"
     },
     {
@@ -1074,7 +1074,7 @@
     }
   ],
   "changes": {
-    "added": 2,
+    "added": 0,
     "changed": 0,
     "removed": 0
   },
