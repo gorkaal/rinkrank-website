@@ -1,104 +1,104 @@
 {
-  "as_of_toronto": "2026-12-14",
+  "as_of_toronto": "2026-12-15",
   "division": "GTHL U10 AA East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 105,
+  "game_count": 107,
   "team_count": 12,
   "rankings": [
     {
       "rank": "1",
       "team": "Ted Reeve Thunder",
-      "power_rating": "3.0632",
-      "momentum_rating": "4.2607",
+      "power_rating": "3.0635",
+      "momentum_rating": "4.211",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "North Toronto",
-      "power_rating": "2.8179",
-      "momentum_rating": "-0.1657",
+      "power_rating": "2.8177",
+      "momentum_rating": "-0.1833",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Goulding Park Rangers",
-      "power_rating": "1.986",
-      "momentum_rating": "2.4649",
+      "power_rating": "1.9838",
+      "momentum_rating": "2.7002",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "North York Knights",
-      "power_rating": "1.5777",
-      "momentum_rating": "2.7687",
+      "power_rating": "1.5787",
+      "momentum_rating": "2.7724",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Avenue Road Ducks",
-      "power_rating": "1.3803",
-      "momentum_rating": "1.2329",
-      "games_played": "16",
+      "power_rating": "1.3636",
+      "momentum_rating": "1.0251",
+      "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Leaside Flames",
-      "power_rating": "0.3187",
-      "momentum_rating": "-1.4647",
+      "power_rating": "0.3175",
+      "momentum_rating": "-1.289",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Scarborough Young Bruins",
-      "power_rating": "-1.3854",
-      "momentum_rating": "-0.4607",
+      "power_rating": "-1.3858",
+      "momentum_rating": "-0.2423",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Markham Islanders",
-      "power_rating": "-1.5454",
-      "momentum_rating": "-1.153",
-      "games_played": "18",
+      "power_rating": "-1.5488",
+      "momentum_rating": "-1.1102",
+      "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Forest Hill",
-      "power_rating": "-1.8547",
-      "momentum_rating": "-1.1886",
+      "power_rating": "-1.8557",
+      "momentum_rating": "-1.016",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Toronto Aeros",
-      "power_rating": "-2.0482",
-      "momentum_rating": "-1.2829",
-      "games_played": "16",
-      "rank_change": 1
+      "power_rating": "-2.0262",
+      "momentum_rating": "-1.9563",
+      "games_played": "17",
+      "rank_change": 0
     },
     {
       "rank": "11",
       "team": "West Hill Golden Hawks",
-      "power_rating": "-2.1085",
-      "momentum_rating": "-4.1649",
+      "power_rating": "-2.1075",
+      "momentum_rating": "-4.1092",
       "games_played": "17",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "12",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-2.2016",
-      "momentum_rating": "-0.8468",
+      "power_rating": "-2.2007",
+      "momentum_rating": "-0.8026",
       "games_played": "18",
       "rank_change": 0
     }
@@ -125,6 +125,16 @@
       "pts": "28"
     },
     {
+      "team": "Avenue Road Ducks",
+      "gp": "18",
+      "w": "12",
+      "l": "2",
+      "t": "4",
+      "gf": "66",
+      "ga": "38",
+      "pts": "28"
+    },
+    {
       "team": "Goulding Park Rangers",
       "gp": "19",
       "w": "12",
@@ -133,16 +143,6 @@
       "gf": "90",
       "ga": "46",
       "pts": "28"
-    },
-    {
-      "team": "Avenue Road Ducks",
-      "gp": "16",
-      "w": "10",
-      "l": "2",
-      "t": "4",
-      "gf": "56",
-      "ga": "34",
-      "pts": "24"
     },
     {
       "team": "North York Knights",
@@ -186,12 +186,12 @@
     },
     {
       "team": "Markham Islanders",
-      "gp": "18",
+      "gp": "19",
       "w": "4",
-      "l": "11",
+      "l": "12",
       "t": "3",
-      "gf": "33",
-      "ga": "62",
+      "gf": "35",
+      "ga": "67",
       "pts": "11"
     },
     {
@@ -206,12 +206,12 @@
     },
     {
       "team": "Toronto Aeros",
-      "gp": "16",
+      "gp": "17",
       "w": "2",
-      "l": "11",
+      "l": "12",
       "t": "3",
-      "gf": "27",
-      "ga": "60",
+      "gf": "29",
+      "ga": "65",
       "pts": "7"
     },
     {
@@ -1170,10 +1170,28 @@
       "home_score": "1",
       "arena": "Don Montgomery 1",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-14",
+      "away": "Markham Islanders",
+      "away_score": "2",
+      "home": "Avenue Road Ducks",
+      "home_score": "5",
+      "arena": "Amesbury",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-15",
+      "away": "Toronto Aeros",
+      "away_score": "2",
+      "home": "Avenue Road Ducks",
+      "home_score": "5",
+      "arena": "Cummer Park",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 5,
+    "added": 2,
     "changed": 0,
     "removed": 0
   },

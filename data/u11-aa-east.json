@@ -1,5 +1,5 @@
 {
-  "as_of_toronto": "2026-12-14",
+  "as_of_toronto": "2026-12-15",
   "division": "GTHL U11 AA East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
@@ -177,16 +177,6 @@
       "pts": "7"
     },
     {
-      "team": "Scarborough Young Bruins",
-      "gp": "19",
-      "w": "2",
-      "l": "16",
-      "t": "1",
-      "gf": "30",
-      "ga": "100",
-      "pts": "5"
-    },
-    {
       "team": "Scarborough Ice Raiders",
       "gp": "19",
       "w": "2",
@@ -194,6 +184,16 @@
       "t": "1",
       "gf": "30",
       "ga": "84",
+      "pts": "5"
+    },
+    {
+      "team": "Scarborough Young Bruins",
+      "gp": "19",
+      "w": "2",
+      "l": "16",
+      "t": "1",
+      "gf": "30",
+      "ga": "100",
       "pts": "5"
     },
     {
@@ -1065,7 +1065,7 @@
     }
   ],
   "changes": {
-    "added": 4,
+    "added": 0,
     "changed": 0,
     "removed": 0
   },
