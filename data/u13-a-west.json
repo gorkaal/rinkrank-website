@@ -1,109 +1,119 @@
 {
-  "as_of_toronto": "2026-12-13",
+  "as_of_toronto": "2026-12-14",
   "division": "GTHL U13 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 91,
+  "game_count": 95,
   "team_count": 12,
   "rankings": [
     {
       "rank": "1",
-      "team": "Vaughan Panthers",
-      "power_rating": "2.5083",
-      "momentum_rating": "1.5117",
-      "games_played": "14",
-      "rank_change": 0
+      "team": "MHL-Erindale Spitfires",
+      "power_rating": "2.568",
+      "momentum_rating": "1.5603",
+      "games_played": "18",
+      "rank_change": 1
     },
     {
       "rank": "2",
-      "team": "MHL-Erindale Spitfires",
-      "power_rating": "2.4395",
-      "momentum_rating": "0.7871",
-      "games_played": "17",
-      "rank_change": 0
+      "team": "The Attack",
+      "power_rating": "2.542",
+      "momentum_rating": "4.1081",
+      "games_played": "15",
+      "rank_change": 1
     },
     {
       "rank": "3",
-      "team": "The Attack",
-      "power_rating": "2.4059",
-      "momentum_rating": "4.8372",
+      "team": "Vaughan Panthers",
+      "power_rating": "2.4973",
+      "momentum_rating": "1.8528",
       "games_played": "14",
-      "rank_change": 0
+      "rank_change": -2
     },
     {
       "rank": "4",
       "team": "Toronto Eagles",
-      "power_rating": "0.5128",
-      "momentum_rating": "-0.9578",
-      "games_played": "14",
+      "power_rating": "0.3913",
+      "momentum_rating": "-1.5087",
+      "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Vaughan Rangers",
-      "power_rating": "0.2852",
-      "momentum_rating": "-0.9922",
+      "power_rating": "0.2951",
+      "momentum_rating": "-0.6172",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Humber Valley Sharks",
-      "power_rating": "0.2516",
-      "momentum_rating": "1.8523",
+      "power_rating": "0.2676",
+      "momentum_rating": "1.7214",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "MHL-Applewood Coyotes",
-      "power_rating": "0.0031",
-      "momentum_rating": "-0.1284",
-      "games_played": "16",
+      "power_rating": "0.0334",
+      "momentum_rating": "0.0361",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "MHL-Port Credit Storm",
-      "power_rating": "-0.5875",
-      "momentum_rating": "0.1835",
-      "games_played": "14",
+      "power_rating": "-0.5613",
+      "momentum_rating": "0.3287",
+      "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "9",
-      "team": "Avalanche",
-      "power_rating": "-1.0643",
-      "momentum_rating": "0.4203",
+      "team": "Vaughan Rangers Blue",
+      "power_rating": "-1.2233",
+      "momentum_rating": "-0.9576",
       "games_played": "15",
-      "rank_change": 0
+      "rank_change": 1
     },
     {
       "rank": "10",
-      "team": "Vaughan Rangers Blue",
-      "power_rating": "-1.2137",
-      "momentum_rating": "-1.0064",
-      "games_played": "15",
-      "rank_change": 0
+      "team": "Avalanche",
+      "power_rating": "-1.2249",
+      "momentum_rating": "-0.2662",
+      "games_played": "17",
+      "rank_change": -1
     },
     {
       "rank": "11",
       "team": "West Mall Lightning",
-      "power_rating": "-2.2579",
-      "momentum_rating": "-1.7556",
+      "power_rating": "-2.2622",
+      "momentum_rating": "-1.8462",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "12",
       "team": "Greater Toronto Capitals",
-      "power_rating": "-3.283",
-      "momentum_rating": "-4.7517",
-      "games_played": "16",
+      "power_rating": "-3.323",
+      "momentum_rating": "-4.4116",
+      "games_played": "17",
       "rank_change": 0
     }
   ],
   "standings": [
+    {
+      "team": "MHL-Erindale Spitfires",
+      "gp": "18",
+      "w": "14",
+      "l": "3",
+      "t": "1",
+      "gf": "92",
+      "ga": "40",
+      "pts": "29"
+    },
     {
       "team": "Vaughan Panthers",
       "gp": "14",
@@ -115,24 +125,24 @@
       "pts": "27"
     },
     {
-      "team": "MHL-Erindale Spitfires",
-      "gp": "17",
-      "w": "13",
+      "team": "The Attack",
+      "gp": "15",
+      "w": "11",
       "l": "3",
       "t": "1",
-      "gf": "84",
-      "ga": "39",
-      "pts": "27"
+      "gf": "78",
+      "ga": "30",
+      "pts": "23"
     },
     {
-      "team": "The Attack",
-      "gp": "14",
-      "w": "10",
-      "l": "3",
-      "t": "1",
-      "gf": "73",
-      "ga": "29",
-      "pts": "21"
+      "team": "MHL-Applewood Coyotes",
+      "gp": "17",
+      "w": "8",
+      "l": "7",
+      "t": "2",
+      "gf": "61",
+      "ga": "57",
+      "pts": "18"
     },
     {
       "team": "Vaughan Rangers",
@@ -155,44 +165,34 @@
       "pts": "16"
     },
     {
-      "team": "MHL-Applewood Coyotes",
-      "gp": "16",
-      "w": "7",
-      "l": "7",
-      "t": "2",
-      "gf": "56",
-      "ga": "56",
-      "pts": "16"
-    },
-    {
       "team": "Toronto Eagles",
-      "gp": "14",
+      "gp": "15",
       "w": "6",
-      "l": "5",
+      "l": "6",
       "t": "3",
-      "gf": "49",
-      "ga": "37",
+      "gf": "50",
+      "ga": "42",
       "pts": "15"
     },
     {
       "team": "Avalanche",
-      "gp": "15",
+      "gp": "17",
       "w": "7",
-      "l": "8",
+      "l": "10",
       "t": "0",
-      "gf": "42",
-      "ga": "59",
+      "gf": "43",
+      "ga": "68",
       "pts": "14"
     },
     {
       "team": "MHL-Port Credit Storm",
-      "gp": "14",
-      "w": "5",
+      "gp": "15",
+      "w": "6",
       "l": "9",
       "t": "0",
-      "gf": "27",
+      "gf": "28",
       "ga": "45",
-      "pts": "10"
+      "pts": "12"
     },
     {
       "team": "Vaughan Rangers Blue",
@@ -216,12 +216,12 @@
     },
     {
       "team": "Greater Toronto Capitals",
-      "gp": "16",
+      "gp": "17",
       "w": "1",
-      "l": "14",
+      "l": "15",
       "t": "1",
-      "gf": "34",
-      "ga": "90",
+      "gf": "35",
+      "ga": "95",
       "pts": "3"
     }
   ],
@@ -1044,10 +1044,46 @@
       "home_score": "9",
       "arena": "Westwood 1",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-13",
+      "away": "Avalanche",
+      "away_score": "0",
+      "home": "MHL-Port Credit Storm",
+      "home_score": "1",
+      "arena": "Mississauga Sports and Entertainment Centre 2",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-13",
+      "away": "The Attack",
+      "away_score": "5",
+      "home": "Toronto Eagles",
+      "home_score": "1",
+      "arena": "Lambton",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-14",
+      "away": "Avalanche",
+      "away_score": "1",
+      "home": "MHL-Erindale Spitfires",
+      "home_score": "8",
+      "arena": "Westwood 2",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-14",
+      "away": "MHL-Applewood Coyotes",
+      "away_score": "5",
+      "home": "Greater Toronto Capitals",
+      "home_score": "1",
+      "arena": "Pinepoint",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 3,
+    "added": 4,
     "changed": 0,
     "removed": 0
   },
