@@ -1,112 +1,112 @@
 {
-  "as_of_toronto": "2026-12-15",
+  "as_of_toronto": "2026-12-16",
   "division": "GTHL U18 AA",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 119,
+  "game_count": 121,
   "team_count": 13,
   "rankings": [
     {
       "rank": "1",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "2.8221",
-      "momentum_rating": "1.2985",
+      "power_rating": "2.7947",
+      "momentum_rating": "1.2686",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Mississauga North Stars",
-      "power_rating": "2.6555",
-      "momentum_rating": "3.7513",
+      "power_rating": "2.6639",
+      "momentum_rating": "4.0842",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Mississauga Rattlers",
-      "power_rating": "2.51",
-      "momentum_rating": "3.4059",
+      "power_rating": "2.4943",
+      "momentum_rating": "3.4482",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "North York Knights",
-      "power_rating": "0.7574",
-      "momentum_rating": "0.4954",
-      "games_played": "18",
-      "rank_change": 0
-    },
-    {
-      "rank": "5",
-      "team": "Ted Reeve Thunder",
-      "power_rating": "0.6586",
-      "momentum_rating": "0.3512",
+      "power_rating": "0.9213",
+      "momentum_rating": "1.2112",
       "games_played": "19",
       "rank_change": 0
     },
     {
+      "rank": "5",
+      "team": "Mississauga Beast",
+      "power_rating": "0.808",
+      "momentum_rating": "0.7872",
+      "games_played": "18",
+      "rank_change": 2
+    },
+    {
       "rank": "6",
       "team": "Leaside Flames",
-      "power_rating": "0.599",
-      "momentum_rating": "1.0375",
+      "power_rating": "0.5778",
+      "momentum_rating": "1.3997",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "7",
-      "team": "Mississauga Beast",
-      "power_rating": "0.5333",
-      "momentum_rating": "0.1042",
-      "games_played": "17",
-      "rank_change": 0
+      "team": "Ted Reeve Thunder",
+      "power_rating": "0.4085",
+      "momentum_rating": "-0.3571",
+      "games_played": "20",
+      "rank_change": -2
     },
     {
       "rank": "8",
       "team": "Mississauga Terriers",
-      "power_rating": "0.0464",
-      "momentum_rating": "-2.4828",
+      "power_rating": "0.0642",
+      "momentum_rating": "-2.4191",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Streetsville Tigers",
-      "power_rating": "-0.1629",
-      "momentum_rating": "1.6597",
+      "power_rating": "-0.1474",
+      "momentum_rating": "1.9219",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "North Toronto",
-      "power_rating": "-0.8081",
-      "momentum_rating": "-0.3149",
-      "games_played": "18",
+      "power_rating": "-0.9733",
+      "momentum_rating": "-1.6477",
+      "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "Vaughan Rangers",
-      "power_rating": "-2.2877",
-      "momentum_rating": "-4.1066",
+      "power_rating": "-2.2614",
+      "momentum_rating": "-4.3447",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "12",
       "team": "Humber Valley Sharks",
-      "power_rating": "-3.4815",
-      "momentum_rating": "-3.9617",
+      "power_rating": "-3.4801",
+      "momentum_rating": "-3.935",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "13",
       "team": "Toronto Royals",
-      "power_rating": "-3.8423",
-      "momentum_rating": "-1.2376",
+      "power_rating": "-3.8704",
+      "momentum_rating": "-1.4175",
       "games_played": "18",
       "rank_change": 0
     }
@@ -143,6 +143,16 @@
       "pts": "29"
     },
     {
+      "team": "North York Knights",
+      "gp": "19",
+      "w": "11",
+      "l": "7",
+      "t": "1",
+      "gf": "68",
+      "ga": "39",
+      "pts": "23"
+    },
+    {
       "team": "Leaside Flames",
       "gp": "20",
       "w": "10",
@@ -153,24 +163,14 @@
       "pts": "23"
     },
     {
-      "team": "North York Knights",
-      "gp": "18",
-      "w": "10",
-      "l": "7",
-      "t": "1",
-      "gf": "63",
-      "ga": "39",
-      "pts": "21"
-    },
-    {
       "team": "Mississauga Beast",
-      "gp": "17",
-      "w": "7",
+      "gp": "18",
+      "w": "8",
       "l": "5",
       "t": "5",
-      "gf": "57",
-      "ga": "48",
-      "pts": "19"
+      "gf": "65",
+      "ga": "51",
+      "pts": "21"
     },
     {
       "team": "Mississauga Terriers",
@@ -184,12 +184,12 @@
     },
     {
       "team": "Ted Reeve Thunder",
-      "gp": "19",
+      "gp": "20",
       "w": "7",
-      "l": "9",
+      "l": "10",
       "t": "3",
-      "gf": "75",
-      "ga": "63",
+      "gf": "78",
+      "ga": "71",
       "pts": "17"
     },
     {
@@ -204,12 +204,12 @@
     },
     {
       "team": "North Toronto",
-      "gp": "18",
+      "gp": "19",
       "w": "6",
-      "l": "9",
+      "l": "10",
       "t": "3",
       "gf": "61",
-      "ga": "72",
+      "ga": "77",
       "pts": "15"
     },
     {
@@ -1314,10 +1314,28 @@
       "home_score": "1",
       "arena": "Vaughan Sports Village A",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-15",
+      "away": "Mississauga Beast",
+      "away_score": "8",
+      "home": "Ted Reeve Thunder",
+      "home_score": "3",
+      "arena": "Ted Reeve",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-15",
+      "away": "North Toronto",
+      "away_score": "0",
+      "home": "North York Knights",
+      "home_score": "5",
+      "arena": "Herbert Carnegie",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 1,
+    "added": 2,
     "changed": 0,
     "removed": 0
   },

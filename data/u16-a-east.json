@@ -1,96 +1,96 @@
 {
-  "as_of_toronto": "2026-12-15",
+  "as_of_toronto": "2026-12-16",
   "division": "GTHL U16 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 96,
+  "game_count": 97,
   "team_count": 11,
   "rankings": [
     {
       "rank": "1",
       "team": "Markham Islanders",
-      "power_rating": "3.3806",
-      "momentum_rating": "3.7813",
+      "power_rating": "3.384",
+      "momentum_rating": "3.799",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Toronto Aeros",
-      "power_rating": "2.1903",
-      "momentum_rating": "1.9172",
-      "games_played": "17",
+      "power_rating": "1.9676",
+      "momentum_rating": "0.5936",
+      "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Leaside Flames",
-      "power_rating": "1.1808",
-      "momentum_rating": "0.8851",
+      "power_rating": "1.1818",
+      "momentum_rating": "1.4021",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "North Toronto",
-      "power_rating": "0.7946",
-      "momentum_rating": "1.1883",
-      "games_played": "18",
+      "power_rating": "1.0059",
+      "momentum_rating": "2.3191",
+      "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Avenue Road Ducks",
-      "power_rating": "0.7464",
-      "momentum_rating": "1.6853",
+      "power_rating": "0.757",
+      "momentum_rating": "2.0817",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "East Enders Ticats",
-      "power_rating": "0.6443",
-      "momentum_rating": "1.1459",
+      "power_rating": "0.6656",
+      "momentum_rating": "1.5213",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Leaside Flames Gold",
-      "power_rating": "0.2346",
-      "momentum_rating": "0.4548",
+      "power_rating": "0.2352",
+      "momentum_rating": "0.1139",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Willowdale Hawks",
-      "power_rating": "-1.3079",
-      "momentum_rating": "-1.0614",
+      "power_rating": "-1.3083",
+      "momentum_rating": "-0.9594",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Ted Reeve Thunder",
-      "power_rating": "-1.4862",
-      "momentum_rating": "-2.7431",
+      "power_rating": "-1.4875",
+      "momentum_rating": "-3.1666",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "West Hill Golden Hawks",
-      "power_rating": "-2.5594",
-      "momentum_rating": "-3.4002",
+      "power_rating": "-2.5599",
+      "momentum_rating": "-3.6235",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-3.8182",
-      "momentum_rating": "-3.8531",
+      "power_rating": "-3.8415",
+      "momentum_rating": "-4.0811",
       "games_played": "17",
       "rank_change": 0
     }
@@ -108,12 +108,12 @@
     },
     {
       "team": "Toronto Aeros",
-      "gp": "17",
+      "gp": "18",
       "w": "12",
-      "l": "2",
+      "l": "3",
       "t": "3",
-      "gf": "80",
-      "ga": "26",
+      "gf": "83",
+      "ga": "32",
       "pts": "27"
     },
     {
@@ -138,13 +138,13 @@
     },
     {
       "team": "North Toronto",
-      "gp": "18",
-      "w": "9",
+      "gp": "19",
+      "w": "10",
       "l": "8",
       "t": "1",
-      "gf": "72",
-      "ga": "51",
-      "pts": "19"
+      "gf": "78",
+      "ga": "54",
+      "pts": "21"
     },
     {
       "team": "Leaside Flames Gold",
@@ -1071,10 +1071,19 @@
       "home_score": "2",
       "arena": "Scarborough Centennial Arena",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-15",
+      "away": "North Toronto",
+      "away_score": "6",
+      "home": "Toronto Aeros",
+      "home_score": "3",
+      "arena": "Bayview",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 3,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },

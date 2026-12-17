@@ -1,77 +1,77 @@
 {
-  "as_of_toronto": "2026-12-15",
+  "as_of_toronto": "2026-12-16",
   "division": "GTHL U16 AA East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 63,
+  "game_count": 65,
   "team_count": 7,
   "rankings": [
     {
       "rank": "1",
       "team": "Forest Hill",
-      "power_rating": "2.1705",
-      "momentum_rating": "1.4003",
-      "games_played": "19",
+      "power_rating": "2.0593",
+      "momentum_rating": "0.7897",
+      "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Markham Islanders",
-      "power_rating": "2.0102",
-      "momentum_rating": "1.8644",
+      "power_rating": "2.0184",
+      "momentum_rating": "1.9824",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "North York Knights",
-      "power_rating": "0.673",
-      "momentum_rating": "0.1811",
-      "games_played": "17",
+      "power_rating": "0.7907",
+      "momentum_rating": "1.013",
+      "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Ted Reeve Thunder",
-      "power_rating": "0.4015",
-      "momentum_rating": "-0.2189",
-      "games_played": "19",
+      "power_rating": "0.379",
+      "momentum_rating": "0.0397",
+      "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "East Enders Ticats",
-      "power_rating": "-1.0357",
-      "momentum_rating": "-1.1452",
+      "power_rating": "-1.0405",
+      "momentum_rating": "-1.3569",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "North Toronto",
-      "power_rating": "-2.0808",
-      "momentum_rating": "0.2508",
+      "power_rating": "-2.0913",
+      "momentum_rating": "0.2691",
       "games_played": "17",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Scarborough Young Bruins",
-      "power_rating": "-2.1388",
-      "momentum_rating": "-2.3325",
-      "games_played": "18",
-      "rank_change": -1
+      "power_rating": "-2.1156",
+      "momentum_rating": "-2.737",
+      "games_played": "19",
+      "rank_change": 0
     }
   ],
   "standings": [
     {
       "team": "Forest Hill",
-      "gp": "19",
+      "gp": "20",
       "w": "15",
-      "l": "3",
+      "l": "4",
       "t": "1",
-      "gf": "86",
-      "ga": "35",
+      "gf": "88",
+      "ga": "38",
       "pts": "31"
     },
     {
@@ -86,23 +86,23 @@
     },
     {
       "team": "Ted Reeve Thunder",
-      "gp": "19",
-      "w": "11",
+      "gp": "20",
+      "w": "12",
       "l": "7",
       "t": "1",
-      "gf": "52",
-      "ga": "44",
-      "pts": "23"
+      "gf": "57",
+      "ga": "47",
+      "pts": "25"
     },
     {
       "team": "North York Knights",
-      "gp": "17",
-      "w": "9",
+      "gp": "18",
+      "w": "10",
       "l": "6",
       "t": "2",
-      "gf": "58",
-      "ga": "49",
-      "pts": "20"
+      "gf": "61",
+      "ga": "51",
+      "pts": "22"
     },
     {
       "team": "East Enders Ticats",
@@ -116,12 +116,12 @@
     },
     {
       "team": "Scarborough Young Bruins",
-      "gp": "18",
+      "gp": "19",
       "w": "3",
-      "l": "14",
+      "l": "15",
       "t": "1",
-      "gf": "32",
-      "ga": "80",
+      "gf": "35",
+      "ga": "85",
       "pts": "7"
     },
     {
@@ -702,10 +702,28 @@
       "home_score": "3",
       "arena": "Scotiabank Pond 3",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-15",
+      "away": "North York Knights",
+      "away_score": "3",
+      "home": "Forest Hill",
+      "home_score": "2",
+      "arena": "Scotiabank Pond 2",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-15",
+      "away": "Ted Reeve Thunder",
+      "away_score": "5",
+      "home": "Scarborough Young Bruins",
+      "home_score": "3",
+      "arena": "Scarborough Gardens",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 1,
+    "added": 2,
     "changed": 0,
     "removed": 0
   },

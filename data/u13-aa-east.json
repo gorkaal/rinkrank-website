@@ -1,88 +1,88 @@
 {
-  "as_of_toronto": "2026-12-15",
+  "as_of_toronto": "2026-12-16",
   "division": "GTHL U13 AA East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 92,
+  "game_count": 93,
   "team_count": 10,
   "rankings": [
     {
       "rank": "1",
       "team": "Ted Reeve Thunder",
-      "power_rating": "3.0692",
-      "momentum_rating": "3.4193",
+      "power_rating": "3.0739",
+      "momentum_rating": "3.5963",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Toronto Aeros",
-      "power_rating": "1.8349",
-      "momentum_rating": "2.2357",
+      "power_rating": "1.8346",
+      "momentum_rating": "2.6084",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "North Toronto",
-      "power_rating": "1.6626",
-      "momentum_rating": "-0.048",
-      "games_played": "17",
+      "power_rating": "1.7522",
+      "momentum_rating": "1.0429",
+      "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Leaside Flames",
-      "power_rating": "1.0242",
-      "momentum_rating": "-0.045",
+      "power_rating": "1.0241",
+      "momentum_rating": "-0.3218",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Markham Islanders",
-      "power_rating": "0.3671",
-      "momentum_rating": "0.6649",
+      "power_rating": "0.3621",
+      "momentum_rating": "0.6619",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "North York Knights",
-      "power_rating": "0.198",
-      "momentum_rating": "-0.1742",
+      "power_rating": "0.2024",
+      "momentum_rating": "0.1325",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "West Hill Golden Hawks",
-      "power_rating": "-0.5676",
-      "momentum_rating": "0.9339",
-      "games_played": "19",
+      "power_rating": "-0.6487",
+      "momentum_rating": "-0.1001",
+      "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "East Enders Ticats",
-      "power_rating": "-1.121",
-      "momentum_rating": "-0.2116",
+      "power_rating": "-1.1303",
+      "momentum_rating": "-0.3662",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-3.1371",
-      "momentum_rating": "-3.5078",
+      "power_rating": "-3.1406",
+      "momentum_rating": "-3.6896",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Scarborough Young Bruins",
-      "power_rating": "-3.3302",
-      "momentum_rating": "-3.2671",
+      "power_rating": "-3.3298",
+      "momentum_rating": "-3.5643",
       "games_played": "18",
       "rank_change": 0
     }
@@ -110,13 +110,13 @@
     },
     {
       "team": "North Toronto",
-      "gp": "17",
-      "w": "12",
+      "gp": "18",
+      "w": "13",
       "l": "4",
       "t": "1",
-      "gf": "69",
-      "ga": "37",
-      "pts": "25"
+      "gf": "75",
+      "ga": "39",
+      "pts": "27"
     },
     {
       "team": "Leaside Flames",
@@ -150,12 +150,12 @@
     },
     {
       "team": "West Hill Golden Hawks",
-      "gp": "19",
+      "gp": "20",
       "w": "5",
-      "l": "9",
+      "l": "10",
       "t": "5",
-      "gf": "52",
-      "ga": "56",
+      "gf": "54",
+      "ga": "62",
       "pts": "15"
     },
     {
@@ -1002,6 +1002,15 @@
     },
     {
       "date": "2026-12-15",
+      "away": "North Toronto",
+      "away_score": "6",
+      "home": "West Hill Golden Hawks",
+      "home_score": "2",
+      "arena": "Scarborough Centennial Arena",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-15",
       "away": "Scarborough Ice Raiders",
       "away_score": "1",
       "home": "North York Knights",
@@ -1020,7 +1029,7 @@
     }
   ],
   "changes": {
-    "added": 3,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },

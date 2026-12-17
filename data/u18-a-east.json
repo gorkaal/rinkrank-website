@@ -1,73 +1,73 @@
 {
-  "as_of_toronto": "2026-12-15",
+  "as_of_toronto": "2026-12-16",
   "division": "GTHL U18 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 73,
+  "game_count": 75,
   "team_count": 8,
   "rankings": [
     {
       "rank": "1",
       "team": "North Toronto",
-      "power_rating": "2.43",
-      "momentum_rating": "2.8446",
+      "power_rating": "2.4144",
+      "momentum_rating": "2.6013",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Forest Hill",
-      "power_rating": "1.8381",
-      "momentum_rating": "1.2365",
-      "games_played": "19",
+      "power_rating": "1.7136",
+      "momentum_rating": "0.4253",
+      "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Avenue Road Ducks",
-      "power_rating": "1.509",
-      "momentum_rating": "2.1594",
-      "games_played": "16",
+      "power_rating": "1.5853",
+      "momentum_rating": "3.3918",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Victoria Village Mustangs",
-      "power_rating": "1.06",
-      "momentum_rating": "2.3935",
-      "games_played": "17",
+      "power_rating": "1.1936",
+      "momentum_rating": "2.2241",
+      "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-0.231",
-      "momentum_rating": "-0.4593",
+      "power_rating": "-0.2413",
+      "momentum_rating": "-0.4082",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "York Mills",
-      "power_rating": "-1.2377",
-      "momentum_rating": "-1.625",
+      "power_rating": "-1.2388",
+      "momentum_rating": "-1.5699",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Ted Reeve Thunder",
-      "power_rating": "-2.2512",
-      "momentum_rating": "-2.8313",
+      "power_rating": "-2.249",
+      "momentum_rating": "-3.2501",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Leaside Flames",
-      "power_rating": "-3.1171",
-      "momentum_rating": "-3.7185",
-      "games_played": "19",
+      "power_rating": "-3.1777",
+      "momentum_rating": "-3.4142",
+      "games_played": "20",
       "rank_change": 0
     }
   ],
@@ -84,13 +84,23 @@
     },
     {
       "team": "Forest Hill",
-      "gp": "19",
+      "gp": "20",
       "w": "13",
-      "l": "4",
+      "l": "5",
       "t": "2",
-      "gf": "96",
-      "ga": "46",
+      "gf": "100",
+      "ga": "52",
       "pts": "28"
+    },
+    {
+      "team": "Avenue Road Ducks",
+      "gp": "17",
+      "w": "10",
+      "l": "4",
+      "t": "3",
+      "gf": "84",
+      "ga": "43",
+      "pts": "23"
     },
     {
       "team": "Scarborough Ice Raiders",
@@ -103,24 +113,14 @@
       "pts": "23"
     },
     {
-      "team": "Avenue Road Ducks",
-      "gp": "16",
-      "w": "9",
-      "l": "4",
-      "t": "3",
-      "gf": "76",
-      "ga": "43",
-      "pts": "21"
-    },
-    {
       "team": "Victoria Village Mustangs",
-      "gp": "17",
-      "w": "9",
+      "gp": "18",
+      "w": "10",
       "l": "7",
       "t": "1",
-      "gf": "75",
-      "ga": "48",
-      "pts": "19"
+      "gf": "81",
+      "ga": "52",
+      "pts": "21"
     },
     {
       "team": "York Mills",
@@ -144,12 +144,12 @@
     },
     {
       "team": "Leaside Flames",
-      "gp": "19",
+      "gp": "20",
       "w": "0",
-      "l": "18",
+      "l": "19",
       "t": "1",
       "gf": "26",
-      "ga": "117",
+      "ga": "125",
       "pts": "1"
     }
   ],
@@ -810,10 +810,28 @@
       "home_score": "6",
       "arena": "Don Montgomery 2",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-15",
+      "away": "Leaside Flames",
+      "away_score": "0",
+      "home": "Avenue Road Ducks",
+      "home_score": "8",
+      "arena": "Goulding Park",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-15",
+      "away": "Victoria Village Mustangs",
+      "away_score": "6",
+      "home": "Forest Hill",
+      "home_score": "4",
+      "arena": "Forest Hill/Larry Grossman",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 0,
+    "added": 2,
     "changed": 0,
     "removed": 0
   },
