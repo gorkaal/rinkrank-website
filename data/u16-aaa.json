@@ -1,105 +1,105 @@
 {
-  "as_of_toronto": "2026-12-16",
+  "as_of_toronto": "2026-12-17",
   "division": "GTHL U16 AAA",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 107,
+  "game_count": 109,
   "team_count": 12,
   "rankings": [
     {
       "rank": "1",
       "team": "Vaughan Kings",
-      "power_rating": "3.5557",
-      "momentum_rating": "1.0879",
+      "power_rating": "3.5511",
+      "momentum_rating": "1.3388",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Jr. Canadiens",
-      "power_rating": "3.5076",
-      "momentum_rating": "3.1237",
+      "power_rating": "3.5028",
+      "momentum_rating": "3.2044",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Toronto Marlboros",
-      "power_rating": "2.6865",
-      "momentum_rating": "3.8934",
+      "power_rating": "2.6877",
+      "momentum_rating": "3.5795",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Mississauga Rebels",
-      "power_rating": "1.636",
-      "momentum_rating": "4.3486",
+      "power_rating": "1.6272",
+      "momentum_rating": "4.2228",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Toronto Young Nationals",
-      "power_rating": "1.2296",
-      "momentum_rating": "-0.8763",
-      "games_played": "19",
+      "power_rating": "1.1468",
+      "momentum_rating": "-0.0563",
+      "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "North York Rangers",
-      "power_rating": "-0.091",
-      "momentum_rating": "1.0972",
+      "power_rating": "-0.0874",
+      "momentum_rating": "0.5936",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Mississauga Senators",
-      "power_rating": "-0.5473",
-      "momentum_rating": "-1.8302",
+      "power_rating": "-0.5394",
+      "momentum_rating": "-1.9782",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Markham Majors",
-      "power_rating": "-2.0004",
-      "momentum_rating": "-1.4726",
-      "games_played": "16",
+      "power_rating": "-1.9946",
+      "momentum_rating": "-0.8051",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Toronto Red Wings",
-      "power_rating": "-2.0466",
-      "momentum_rating": "-1.9575",
+      "power_rating": "-2.0449",
+      "momentum_rating": "-2.4181",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Don Mills Flyers",
-      "power_rating": "-2.2312",
-      "momentum_rating": "-4.3266",
+      "power_rating": "-2.2357",
+      "momentum_rating": "-4.2947",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "Reps Hockey Club",
-      "power_rating": "-2.6414",
-      "momentum_rating": "-0.4817",
-      "games_played": "19",
+      "power_rating": "-2.5588",
+      "momentum_rating": "-1.2329",
+      "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "12",
       "team": "Toronto Titans",
-      "power_rating": "-3.0575",
-      "momentum_rating": "-2.6058",
-      "games_played": "18",
+      "power_rating": "-3.0548",
+      "momentum_rating": "-2.1539",
+      "games_played": "19",
       "rank_change": 0
     }
   ],
@@ -136,13 +136,13 @@
     },
     {
       "team": "Toronto Young Nationals",
-      "gp": "19",
-      "w": "11",
+      "gp": "20",
+      "w": "12",
       "l": "5",
       "t": "3",
-      "gf": "74",
-      "ga": "55",
-      "pts": "25"
+      "gf": "78",
+      "ga": "57",
+      "pts": "27"
     },
     {
       "team": "Mississauga Rebels",
@@ -176,12 +176,12 @@
     },
     {
       "team": "Reps Hockey Club",
-      "gp": "19",
+      "gp": "20",
       "w": "3",
-      "l": "12",
+      "l": "13",
       "t": "4",
-      "gf": "31",
-      "ga": "81",
+      "gf": "33",
+      "ga": "85",
       "pts": "10"
     },
     {
@@ -196,22 +196,22 @@
     },
     {
       "team": "Markham Majors",
-      "gp": "16",
-      "w": "3",
+      "gp": "17",
+      "w": "4",
       "l": "12",
       "t": "1",
-      "gf": "26",
-      "ga": "65",
-      "pts": "7"
+      "gf": "29",
+      "ga": "67",
+      "pts": "9"
     },
     {
       "team": "Toronto Titans",
-      "gp": "18",
+      "gp": "19",
       "w": "0",
-      "l": "14",
+      "l": "15",
       "t": "4",
-      "gf": "23",
-      "ga": "90",
+      "gf": "25",
+      "ga": "93",
       "pts": "4"
     },
     {
@@ -1188,10 +1188,28 @@
       "home_score": "0",
       "arena": "Victoria Village",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-16",
+      "away": "Markham Majors",
+      "away_score": "3",
+      "home": "Toronto Titans",
+      "home_score": "2",
+      "arena": "Herbert Carnegie",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-16",
+      "away": "Toronto Young Nationals",
+      "away_score": "4",
+      "home": "Reps Hockey Club",
+      "home_score": "2",
+      "arena": "Westwood 1",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 1,
+    "added": 2,
     "changed": 0,
     "removed": 0
   },

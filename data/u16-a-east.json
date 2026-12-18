@@ -1,24 +1,24 @@
 {
-  "as_of_toronto": "2026-12-16",
+  "as_of_toronto": "2026-12-17",
   "division": "GTHL U16 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 97,
+  "game_count": 98,
   "team_count": 11,
   "rankings": [
     {
       "rank": "1",
       "team": "Markham Islanders",
-      "power_rating": "3.384",
-      "momentum_rating": "3.799",
+      "power_rating": "3.3839",
+      "momentum_rating": "3.7207",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Toronto Aeros",
-      "power_rating": "1.9676",
-      "momentum_rating": "0.5936",
+      "power_rating": "1.9684",
+      "momentum_rating": "0.918",
       "games_played": "18",
       "rank_change": 0
     },
@@ -26,7 +26,7 @@
       "rank": "3",
       "team": "Leaside Flames",
       "power_rating": "1.1818",
-      "momentum_rating": "1.4021",
+      "momentum_rating": "1.1738",
       "games_played": "18",
       "rank_change": 0
     },
@@ -34,39 +34,39 @@
       "rank": "4",
       "team": "North Toronto",
       "power_rating": "1.0059",
-      "momentum_rating": "2.3191",
+      "momentum_rating": "2.4745",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Avenue Road Ducks",
-      "power_rating": "0.757",
-      "momentum_rating": "2.0817",
-      "games_played": "17",
+      "power_rating": "0.741",
+      "momentum_rating": "0.9572",
+      "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "East Enders Ticats",
-      "power_rating": "0.6656",
-      "momentum_rating": "1.5213",
+      "power_rating": "0.6665",
+      "momentum_rating": "1.5355",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Leaside Flames Gold",
-      "power_rating": "0.2352",
-      "momentum_rating": "0.1139",
+      "power_rating": "0.2361",
+      "momentum_rating": "0.3583",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Willowdale Hawks",
-      "power_rating": "-1.3083",
-      "momentum_rating": "-0.9594",
+      "power_rating": "-1.3092",
+      "momentum_rating": "-1.1844",
       "games_played": "19",
       "rank_change": 0
     },
@@ -74,23 +74,23 @@
       "rank": "9",
       "team": "Ted Reeve Thunder",
       "power_rating": "-1.4875",
-      "momentum_rating": "-3.1666",
+      "momentum_rating": "-2.8805",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "West Hill Golden Hawks",
-      "power_rating": "-2.5599",
-      "momentum_rating": "-3.6235",
-      "games_played": "19",
+      "power_rating": "-2.5455",
+      "momentum_rating": "-2.9337",
+      "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-3.8415",
-      "momentum_rating": "-4.0811",
+      "power_rating": "-3.8414",
+      "momentum_rating": "-4.1393",
       "games_played": "17",
       "rank_change": 0
     }
@@ -128,13 +128,13 @@
     },
     {
       "team": "Avenue Road Ducks",
-      "gp": "17",
-      "w": "10",
+      "gp": "18",
+      "w": "11",
       "l": "5",
       "t": "2",
-      "gf": "61",
-      "ga": "45",
-      "pts": "22"
+      "gf": "65",
+      "ga": "46",
+      "pts": "24"
     },
     {
       "team": "North Toronto",
@@ -188,12 +188,12 @@
     },
     {
       "team": "West Hill Golden Hawks",
-      "gp": "19",
+      "gp": "20",
       "w": "3",
-      "l": "14",
+      "l": "15",
       "t": "2",
-      "gf": "26",
-      "ga": "87",
+      "gf": "27",
+      "ga": "91",
       "pts": "8"
     },
     {
@@ -1079,6 +1079,15 @@
       "home": "Toronto Aeros",
       "home_score": "3",
       "arena": "Bayview",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-16",
+      "away": "West Hill Golden Hawks",
+      "away_score": "1",
+      "home": "Avenue Road Ducks",
+      "home_score": "4",
+      "arena": "Pinepoint",
       "source": "gthl_schedule"
     }
   ],
