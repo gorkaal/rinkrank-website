@@ -1,86 +1,86 @@
 {
-  "as_of_toronto": "2026-12-17",
+  "as_of_toronto": "2026-12-18",
   "division": "GTHL U18 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 76,
+  "game_count": 78,
   "team_count": 8,
   "rankings": [
     {
       "rank": "1",
       "team": "North Toronto",
-      "power_rating": "2.4181",
-      "momentum_rating": "2.4344",
-      "games_played": "18",
+      "power_rating": "2.4799",
+      "momentum_rating": "2.2827",
+      "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Forest Hill",
-      "power_rating": "1.7153",
-      "momentum_rating": "0.4943",
+      "power_rating": "1.7116",
+      "momentum_rating": "0.4211",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Avenue Road Ducks",
-      "power_rating": "1.5452",
-      "momentum_rating": "3.2272",
+      "power_rating": "1.5395",
+      "momentum_rating": "3.2921",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Victoria Village Mustangs",
-      "power_rating": "1.1934",
-      "momentum_rating": "2.2948",
+      "power_rating": "1.1867",
+      "momentum_rating": "2.0956",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-0.2416",
-      "momentum_rating": "-0.5645",
+      "power_rating": "-0.247",
+      "momentum_rating": "-0.5413",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "York Mills",
-      "power_rating": "-1.2387",
-      "momentum_rating": "-1.7772",
-      "games_played": "20",
+      "power_rating": "-1.1531",
+      "momentum_rating": "-0.969",
+      "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Ted Reeve Thunder",
-      "power_rating": "-2.2108",
-      "momentum_rating": "-2.5471",
-      "games_played": "19",
+      "power_rating": "-2.2612",
+      "momentum_rating": "-2.4122",
+      "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Leaside Flames",
-      "power_rating": "-3.1809",
-      "momentum_rating": "-3.5621",
-      "games_played": "20",
+      "power_rating": "-3.2563",
+      "momentum_rating": "-4.169",
+      "games_played": "21",
       "rank_change": 0
     }
   ],
   "standings": [
     {
       "team": "North Toronto",
-      "gp": "18",
-      "w": "15",
+      "gp": "19",
+      "w": "16",
       "l": "1",
       "t": "2",
-      "gf": "101",
-      "ga": "32",
-      "pts": "32"
+      "gf": "108",
+      "ga": "33",
+      "pts": "34"
     },
     {
       "team": "Forest Hill",
@@ -124,32 +124,32 @@
     },
     {
       "team": "York Mills",
-      "gp": "20",
-      "w": "7",
+      "gp": "21",
+      "w": "8",
       "l": "10",
       "t": "3",
-      "gf": "40",
-      "ga": "72",
-      "pts": "17"
+      "gf": "46",
+      "ga": "74",
+      "pts": "19"
     },
     {
       "team": "Ted Reeve Thunder",
-      "gp": "19",
+      "gp": "20",
       "w": "2",
-      "l": "16",
+      "l": "17",
       "t": "1",
-      "gf": "45",
-      "ga": "102",
+      "gf": "46",
+      "ga": "109",
       "pts": "5"
     },
     {
       "team": "Leaside Flames",
-      "gp": "20",
+      "gp": "21",
       "w": "0",
-      "l": "19",
+      "l": "20",
       "t": "1",
-      "gf": "26",
-      "ga": "125",
+      "gf": "28",
+      "ga": "131",
       "pts": "1"
     }
   ],
@@ -837,10 +837,28 @@
       "home_score": "2",
       "arena": "Ted Reeve",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-17",
+      "away": "North Toronto",
+      "away_score": "7",
+      "home": "Ted Reeve Thunder",
+      "home_score": "1",
+      "arena": "Ted Reeve",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-17",
+      "away": "York Mills",
+      "away_score": "6",
+      "home": "Leaside Flames",
+      "home_score": "2",
+      "arena": "Leaside Memorial A",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 1,
+    "added": 2,
     "changed": 0,
     "removed": 0
   },

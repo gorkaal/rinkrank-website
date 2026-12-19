@@ -1,5 +1,5 @@
 {
-  "as_of_toronto": "2026-12-17",
+  "as_of_toronto": "2026-12-18",
   "division": "GTHL U18 AAA",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
@@ -185,16 +185,6 @@
       "pts": "17"
     },
     {
-      "team": "North York Rangers",
-      "gp": "18",
-      "w": "2",
-      "l": "13",
-      "t": "3",
-      "gf": "39",
-      "ga": "72",
-      "pts": "7"
-    },
-    {
       "team": "Mississauga Senators",
       "gp": "18",
       "w": "2",
@@ -202,6 +192,16 @@
       "t": "3",
       "gf": "44",
       "ga": "80",
+      "pts": "7"
+    },
+    {
+      "team": "North York Rangers",
+      "gp": "18",
+      "w": "2",
+      "l": "13",
+      "t": "3",
+      "gf": "39",
+      "ga": "72",
       "pts": "7"
     },
     {

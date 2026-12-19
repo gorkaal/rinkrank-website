@@ -1,5 +1,5 @@
 {
-  "as_of_toronto": "2026-12-17",
+  "as_of_toronto": "2026-12-18",
   "division": "GTHL U12 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
@@ -165,16 +165,6 @@
       "pts": "16"
     },
     {
-      "team": "West Mall Lightning",
-      "gp": "16",
-      "w": "5",
-      "l": "7",
-      "t": "4",
-      "gf": "45",
-      "ga": "66",
-      "pts": "14"
-    },
-    {
       "team": "George Bell Titans",
       "gp": "16",
       "w": "5",
@@ -192,6 +182,16 @@
       "t": "4",
       "gf": "34",
       "ga": "44",
+      "pts": "14"
+    },
+    {
+      "team": "West Mall Lightning",
+      "gp": "16",
+      "w": "5",
+      "l": "7",
+      "t": "4",
+      "gf": "45",
+      "ga": "66",
       "pts": "14"
     },
     {
