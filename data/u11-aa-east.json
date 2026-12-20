@@ -1,97 +1,97 @@
 {
-  "as_of_toronto": "2026-12-18",
+  "as_of_toronto": "2026-12-19",
   "division": "GTHL U11 AA East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 98,
+  "game_count": 101,
   "team_count": 11,
   "rankings": [
     {
       "rank": "1",
       "team": "Forest Hill",
-      "power_rating": "3.6318",
-      "momentum_rating": "3.6272",
+      "power_rating": "3.6337",
+      "momentum_rating": "3.8171",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "East Enders Ticats",
-      "power_rating": "3.0298",
-      "momentum_rating": "3.6057",
-      "games_played": "17",
+      "power_rating": "3.0595",
+      "momentum_rating": "3.3291",
+      "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Goulding Park Rangers",
-      "power_rating": "1.6161",
-      "momentum_rating": "2.924",
-      "games_played": "19",
+      "power_rating": "1.5893",
+      "momentum_rating": "2.608",
+      "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "4",
-      "team": "Ted Reeve Thunder",
-      "power_rating": "0.9967",
-      "momentum_rating": "-1.3821",
-      "games_played": "19",
-      "rank_change": 0
+      "team": "North Toronto",
+      "power_rating": "1.0777",
+      "momentum_rating": "0.2565",
+      "games_played": "18",
+      "rank_change": 1
     },
     {
       "rank": "5",
-      "team": "North Toronto",
-      "power_rating": "0.9781",
-      "momentum_rating": "-0.3728",
-      "games_played": "17",
-      "rank_change": 0
+      "team": "Ted Reeve Thunder",
+      "power_rating": "0.9965",
+      "momentum_rating": "-1.003",
+      "games_played": "19",
+      "rank_change": -1
     },
     {
       "rank": "6",
       "team": "North York Knights",
-      "power_rating": "0.7486",
-      "momentum_rating": "0.1416",
+      "power_rating": "0.7363",
+      "momentum_rating": "-0.2385",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Leaside Flames",
-      "power_rating": "-1.1711",
-      "momentum_rating": "-1.1008",
-      "games_played": "17",
+      "power_rating": "-0.9349",
+      "momentum_rating": "0.4347",
+      "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "West Hill Golden Hawks",
-      "power_rating": "-1.9314",
-      "momentum_rating": "-1.2633",
+      "power_rating": "-1.9267",
+      "momentum_rating": "-1.2731",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-2.4012",
-      "momentum_rating": "-1.6846",
+      "power_rating": "-2.4024",
+      "momentum_rating": "-2.118",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Markham Islanders",
-      "power_rating": "-2.5603",
-      "momentum_rating": "-2.3728",
-      "games_played": "17",
+      "power_rating": "-2.7905",
+      "momentum_rating": "-2.6175",
+      "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "Scarborough Young Bruins",
-      "power_rating": "-2.9371",
-      "momentum_rating": "-2.122",
-      "games_played": "19",
+      "power_rating": "-3.0386",
+      "momentum_rating": "-3.1953",
+      "games_played": "20",
       "rank_change": 0
     }
   ],
@@ -108,22 +108,22 @@
     },
     {
       "team": "East Enders Ticats",
-      "gp": "17",
-      "w": "15",
+      "gp": "18",
+      "w": "16",
       "l": "2",
       "t": "0",
-      "gf": "81",
+      "gf": "83",
       "ga": "21",
-      "pts": "30"
+      "pts": "32"
     },
     {
       "team": "Goulding Park Rangers",
-      "gp": "19",
+      "gp": "20",
       "w": "14",
-      "l": "5",
+      "l": "6",
       "t": "0",
       "gf": "73",
-      "ga": "29",
+      "ga": "31",
       "pts": "28"
     },
     {
@@ -148,23 +148,23 @@
     },
     {
       "team": "North Toronto",
-      "gp": "17",
-      "w": "7",
+      "gp": "18",
+      "w": "8",
       "l": "7",
       "t": "3",
-      "gf": "60",
+      "gf": "68",
       "ga": "44",
-      "pts": "17"
+      "pts": "19"
     },
     {
       "team": "Leaside Flames",
-      "gp": "17",
-      "w": "8",
+      "gp": "18",
+      "w": "9",
       "l": "9",
       "t": "0",
-      "gf": "35",
-      "ga": "71",
-      "pts": "16"
+      "gf": "46",
+      "ga": "72",
+      "pts": "18"
     },
     {
       "team": "West Hill Golden Hawks",
@@ -177,16 +177,6 @@
       "pts": "7"
     },
     {
-      "team": "Scarborough Young Bruins",
-      "gp": "19",
-      "w": "2",
-      "l": "16",
-      "t": "1",
-      "gf": "30",
-      "ga": "100",
-      "pts": "5"
-    },
-    {
       "team": "Scarborough Ice Raiders",
       "gp": "19",
       "w": "2",
@@ -197,13 +187,23 @@
       "pts": "5"
     },
     {
-      "team": "Markham Islanders",
-      "gp": "17",
+      "team": "Scarborough Young Bruins",
+      "gp": "20",
       "w": "2",
-      "l": "15",
-      "t": "0",
+      "l": "17",
+      "t": "1",
       "gf": "30",
-      "ga": "82",
+      "ga": "108",
+      "pts": "5"
+    },
+    {
+      "team": "Markham Islanders",
+      "gp": "18",
+      "w": "2",
+      "l": "16",
+      "t": "0",
+      "gf": "31",
+      "ga": "93",
       "pts": "4"
     }
   ],
@@ -1089,10 +1089,37 @@
       "home_score": "5",
       "arena": "Herbert Carnegie",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-18",
+      "away": "East Enders Ticats",
+      "away_score": "2",
+      "home": "Goulding Park Rangers",
+      "home_score": "0",
+      "arena": "Herbert Carnegie",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-18",
+      "away": "Markham Islanders",
+      "away_score": "1",
+      "home": "Leaside Flames",
+      "home_score": "11",
+      "arena": "Scotiabank Pond 1",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-18",
+      "away": "Scarborough Young Bruins",
+      "away_score": "0",
+      "home": "North Toronto",
+      "home_score": "8",
+      "arena": "Baycrest",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 0,
+    "added": 3,
     "changed": 0,
     "removed": 0
   },

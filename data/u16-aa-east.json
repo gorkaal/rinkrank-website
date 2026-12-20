@@ -1,65 +1,65 @@
 {
-  "as_of_toronto": "2026-12-18",
+  "as_of_toronto": "2026-12-19",
   "division": "GTHL U16 AA East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 67,
+  "game_count": 68,
   "team_count": 7,
   "rankings": [
     {
       "rank": "1",
       "team": "Forest Hill",
-      "power_rating": "2.0666",
-      "momentum_rating": "0.8397",
+      "power_rating": "2.0799",
+      "momentum_rating": "0.8214",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Markham Islanders",
-      "power_rating": "2.001",
-      "momentum_rating": "1.8397",
+      "power_rating": "1.988",
+      "momentum_rating": "1.8214",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "North York Knights",
-      "power_rating": "0.7888",
-      "momentum_rating": "1.0323",
+      "power_rating": "0.7961",
+      "momentum_rating": "0.9714",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Ted Reeve Thunder",
-      "power_rating": "0.3765",
-      "momentum_rating": "0.0897",
+      "power_rating": "0.3712",
+      "momentum_rating": "0.0714",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "East Enders Ticats",
-      "power_rating": "-1.0447",
-      "momentum_rating": "-1.3159",
-      "games_played": "18",
+      "power_rating": "-0.8755",
+      "momentum_rating": "-0.4286",
+      "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "North Toronto",
-      "power_rating": "-1.9939",
-      "momentum_rating": "0.2323",
+      "power_rating": "-2.0091",
+      "momentum_rating": "0.1714",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Scarborough Young Bruins",
-      "power_rating": "-2.1944",
-      "momentum_rating": "-2.7177",
-      "games_played": "20",
+      "power_rating": "-2.3506",
+      "momentum_rating": "-3.4286",
+      "games_played": "21",
       "rank_change": 0
     }
   ],
@@ -106,22 +106,22 @@
     },
     {
       "team": "East Enders Ticats",
-      "gp": "18",
-      "w": "5",
+      "gp": "19",
+      "w": "6",
       "l": "11",
       "t": "2",
-      "gf": "52",
-      "ga": "78",
-      "pts": "12"
+      "gf": "58",
+      "ga": "79",
+      "pts": "14"
     },
     {
       "team": "Scarborough Young Bruins",
-      "gp": "20",
+      "gp": "21",
       "w": "3",
-      "l": "16",
+      "l": "17",
       "t": "1",
-      "gf": "36",
-      "ga": "93",
+      "gf": "37",
+      "ga": "99",
       "pts": "7"
     },
     {
@@ -737,6 +737,15 @@
       "home": "Markham Islanders",
       "home_score": "8",
       "arena": "Thornhill Centre West",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-18",
+      "away": "Scarborough Young Bruins",
+      "away_score": "1",
+      "home": "East Enders Ticats",
+      "home_score": "6",
+      "arena": "Victoria Village",
       "source": "gthl_schedule"
     }
   ],

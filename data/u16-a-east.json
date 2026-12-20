@@ -1,80 +1,80 @@
 {
-  "as_of_toronto": "2026-12-18",
+  "as_of_toronto": "2026-12-19",
   "division": "GTHL U16 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 100,
+  "game_count": 101,
   "team_count": 11,
   "rankings": [
     {
       "rank": "1",
       "team": "Markham Islanders",
-      "power_rating": "3.3744",
-      "momentum_rating": "3.5449",
-      "games_played": "15",
+      "power_rating": "3.2408",
+      "momentum_rating": "2.5842",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Toronto Aeros",
-      "power_rating": "1.9755",
-      "momentum_rating": "0.8463",
+      "power_rating": "1.9824",
+      "momentum_rating": "0.9997",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "3",
-      "team": "Leaside Flames",
-      "power_rating": "1.0376",
-      "momentum_rating": "0.7914",
-      "games_played": "19",
-      "rank_change": 0
+      "team": "North Toronto",
+      "power_rating": "1.1068",
+      "momentum_rating": "2.5449",
+      "games_played": "20",
+      "rank_change": 1
     },
     {
       "rank": "4",
-      "team": "North Toronto",
-      "power_rating": "0.9989",
-      "momentum_rating": "2.1227",
+      "team": "Leaside Flames",
+      "power_rating": "1.044",
+      "momentum_rating": "1.0252",
       "games_played": "19",
-      "rank_change": 0
+      "rank_change": -1
     },
     {
       "rank": "5",
       "team": "Avenue Road Ducks",
-      "power_rating": "0.7642",
-      "momentum_rating": "1.2672",
+      "power_rating": "0.7636",
+      "momentum_rating": "1.3654",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "East Enders Ticats",
-      "power_rating": "0.6632",
-      "momentum_rating": "1.3461",
+      "power_rating": "0.6683",
+      "momentum_rating": "1.343",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Leaside Flames Gold",
-      "power_rating": "0.2121",
-      "momentum_rating": "0.4171",
+      "power_rating": "0.2124",
+      "momentum_rating": "0.2826",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Willowdale Hawks",
-      "power_rating": "-1.3141",
-      "momentum_rating": "-1.1498",
+      "power_rating": "-1.314",
+      "momentum_rating": "-1.0273",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Ted Reeve Thunder",
-      "power_rating": "-1.4777",
-      "momentum_rating": "-2.9409",
+      "power_rating": "-1.4784",
+      "momentum_rating": "-3.0612",
       "games_played": "16",
       "rank_change": 0
     },
@@ -82,15 +82,15 @@
       "rank": "10",
       "team": "West Hill Golden Hawks",
       "power_rating": "-2.5455",
-      "momentum_rating": "-3.0801",
+      "momentum_rating": "-3.0465",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-3.6886",
-      "momentum_rating": "-3.1648",
+      "power_rating": "-3.6803",
+      "momentum_rating": "-3.0098",
       "games_played": "18",
       "rank_change": 0
     }
@@ -98,13 +98,13 @@
   "standings": [
     {
       "team": "Markham Islanders",
-      "gp": "15",
+      "gp": "16",
       "w": "15",
       "l": "0",
-      "t": "0",
-      "gf": "69",
-      "ga": "14",
-      "pts": "30"
+      "t": "1",
+      "gf": "71",
+      "ga": "16",
+      "pts": "31"
     },
     {
       "team": "Toronto Aeros",
@@ -138,13 +138,13 @@
     },
     {
       "team": "North Toronto",
-      "gp": "19",
+      "gp": "20",
       "w": "10",
       "l": "8",
-      "t": "1",
-      "gf": "78",
-      "ga": "54",
-      "pts": "21"
+      "t": "2",
+      "gf": "80",
+      "ga": "56",
+      "pts": "22"
     },
     {
       "team": "East Enders Ticats",
@@ -1107,10 +1107,19 @@
       "home_score": "6",
       "arena": "Leaside Memorial A",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-18",
+      "away": "Markham Islanders",
+      "away_score": "2",
+      "home": "North Toronto",
+      "home_score": "2",
+      "arena": "North Toronto",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 2,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },

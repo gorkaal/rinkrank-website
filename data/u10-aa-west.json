@@ -1,133 +1,143 @@
 {
-  "as_of_toronto": "2026-12-18",
+  "as_of_toronto": "2026-12-19",
   "division": "GTHL U10 AA West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 131,
+  "game_count": 134,
   "team_count": 15,
   "rankings": [
     {
       "rank": "1",
       "team": "Humber Valley Sharks",
-      "power_rating": "2.4372",
-      "momentum_rating": "3.1752",
+      "power_rating": "2.4472",
+      "momentum_rating": "3.2674",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Vaughan Rangers",
-      "power_rating": "2.2445",
-      "momentum_rating": "0.4786",
-      "games_played": "17",
+      "power_rating": "2.2249",
+      "momentum_rating": "1.079",
+      "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Mississauga Jets",
-      "power_rating": "1.9694",
-      "momentum_rating": "3.8265",
+      "power_rating": "1.9709",
+      "momentum_rating": "3.9651",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Mississauga Beast",
-      "power_rating": "1.3149",
-      "momentum_rating": "1.8573",
+      "power_rating": "1.3248",
+      "momentum_rating": "2.143",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Greater Toronto Capitals",
-      "power_rating": "1.2315",
-      "momentum_rating": "0.6613",
+      "power_rating": "1.2287",
+      "momentum_rating": "0.8371",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Mississauga Rattlers",
-      "power_rating": "0.7622",
-      "momentum_rating": "0.2247",
-      "games_played": "16",
+      "power_rating": "0.7967",
+      "momentum_rating": "-0.5982",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Mississauga North Stars",
-      "power_rating": "0.4831",
-      "momentum_rating": "1.3445",
+      "power_rating": "0.4886",
+      "momentum_rating": "1.4223",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "West Mall Lightning",
-      "power_rating": "0.414",
-      "momentum_rating": "0.6368",
+      "power_rating": "0.3968",
+      "momentum_rating": "0.5872",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "9",
-      "team": "Duffield Devils",
-      "power_rating": "-0.0847",
-      "momentum_rating": "-1.0593",
-      "games_played": "16",
-      "rank_change": 0
+      "team": "Toronto Wolverines",
+      "power_rating": "0.0099",
+      "momentum_rating": "1.4001",
+      "games_played": "20",
+      "rank_change": 1
     },
     {
       "rank": "10",
-      "team": "Toronto Wolverines",
-      "power_rating": "-0.1364",
-      "momentum_rating": "0.8706",
-      "games_played": "19",
-      "rank_change": 0
+      "team": "Duffield Devils",
+      "power_rating": "-0.0853",
+      "momentum_rating": "-1.2431",
+      "games_played": "16",
+      "rank_change": -1
     },
     {
       "rank": "11",
       "team": "Vaughan Panthers",
-      "power_rating": "-0.3035",
-      "momentum_rating": "-0.1197",
+      "power_rating": "-0.2951",
+      "momentum_rating": "-0.2923",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "12",
       "team": "Faustina Toros",
-      "power_rating": "-0.771",
-      "momentum_rating": "-0.8578",
-      "games_played": "18",
+      "power_rating": "-0.7085",
+      "momentum_rating": "-1.1024",
+      "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "13",
       "team": "Mississauga Terriers",
-      "power_rating": "-0.9695",
-      "momentum_rating": "-1.3552",
-      "games_played": "18",
+      "power_rating": "-1.1229",
+      "momentum_rating": "-1.1136",
+      "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "14",
       "team": "Toronto Eagles",
-      "power_rating": "-3.2959",
-      "momentum_rating": "-3.5399",
+      "power_rating": "-3.2927",
+      "momentum_rating": "-3.517",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "15",
       "team": "Streetsville Tigers",
-      "power_rating": "-5.2958",
-      "momentum_rating": "-6.1436",
-      "games_played": "16",
+      "power_rating": "-5.3841",
+      "momentum_rating": "-6.8345",
+      "games_played": "17",
       "rank_change": 0
     }
   ],
   "standings": [
+    {
+      "team": "Vaughan Rangers",
+      "gp": "18",
+      "w": "14",
+      "l": "2",
+      "t": "2",
+      "gf": "82",
+      "ga": "36",
+      "pts": "30"
+    },
     {
       "team": "Greater Toronto Capitals",
       "gp": "19",
@@ -137,16 +147,6 @@
       "gf": "94",
       "ga": "46",
       "pts": "30"
-    },
-    {
-      "team": "Vaughan Rangers",
-      "gp": "17",
-      "w": "13",
-      "l": "2",
-      "t": "2",
-      "gf": "77",
-      "ga": "32",
-      "pts": "28"
     },
     {
       "team": "Humber Valley Sharks",
@@ -190,12 +190,12 @@
     },
     {
       "team": "Mississauga Rattlers",
-      "gp": "16",
+      "gp": "17",
       "w": "9",
-      "l": "5",
+      "l": "6",
       "t": "2",
-      "gf": "47",
-      "ga": "39",
+      "gf": "51",
+      "ga": "44",
       "pts": "20"
     },
     {
@@ -209,6 +209,16 @@
       "pts": "19"
     },
     {
+      "team": "Toronto Wolverines",
+      "gp": "20",
+      "w": "6",
+      "l": "11",
+      "t": "3",
+      "gf": "52",
+      "ga": "56",
+      "pts": "15"
+    },
+    {
       "team": "Duffield Devils",
       "gp": "16",
       "w": "5",
@@ -220,12 +230,22 @@
     },
     {
       "team": "Mississauga Terriers",
-      "gp": "18",
+      "gp": "19",
       "w": "5",
-      "l": "9",
+      "l": "10",
       "t": "4",
-      "gf": "51",
-      "ga": "59",
+      "gf": "52",
+      "ga": "64",
+      "pts": "14"
+    },
+    {
+      "team": "Faustina Toros",
+      "gp": "19",
+      "w": "6",
+      "l": "11",
+      "t": "2",
+      "gf": "49",
+      "ga": "58",
       "pts": "14"
     },
     {
@@ -239,26 +259,6 @@
       "pts": "13"
     },
     {
-      "team": "Toronto Wolverines",
-      "gp": "19",
-      "w": "5",
-      "l": "11",
-      "t": "3",
-      "gf": "47",
-      "ga": "55",
-      "pts": "13"
-    },
-    {
-      "team": "Faustina Toros",
-      "gp": "18",
-      "w": "5",
-      "l": "11",
-      "t": "2",
-      "gf": "42",
-      "ga": "58",
-      "pts": "12"
-    },
-    {
       "team": "Toronto Eagles",
       "gp": "17",
       "w": "1",
@@ -270,12 +270,12 @@
     },
     {
       "team": "Streetsville Tigers",
-      "gp": "16",
+      "gp": "17",
       "w": "0",
-      "l": "16",
+      "l": "17",
       "t": "0",
       "gf": "9",
-      "ga": "154",
+      "ga": "161",
       "pts": "0"
     }
   ],
@@ -1458,10 +1458,37 @@
       "home_score": "2",
       "arena": "Iceland 2",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-18",
+      "away": "Mississauga Rattlers",
+      "away_score": "4",
+      "home": "Vaughan Rangers",
+      "home_score": "5",
+      "arena": "Al Palladini West",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-18",
+      "away": "Mississauga Terriers",
+      "away_score": "1",
+      "home": "Toronto Wolverines",
+      "home_score": "5",
+      "arena": "CWENCH Centre Etobicoke 1",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-18",
+      "away": "Streetsville Tigers",
+      "away_score": "0",
+      "home": "Faustina Toros",
+      "home_score": "7",
+      "arena": "Westwood 3",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 2,
+    "added": 3,
     "changed": 0,
     "removed": 0
   },

@@ -1,73 +1,73 @@
 {
-  "as_of_toronto": "2026-12-18",
+  "as_of_toronto": "2026-12-19",
   "division": "GTHL U16 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 62,
+  "game_count": 65,
   "team_count": 8,
   "rankings": [
     {
       "rank": "1",
       "team": "Avalanche",
-      "power_rating": "3.3314",
-      "momentum_rating": "2.1893",
+      "power_rating": "3.3268",
+      "momentum_rating": "2.3699",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Vaughan Panthers",
-      "power_rating": "1.7021",
-      "momentum_rating": "1.4814",
+      "power_rating": "1.6845",
+      "momentum_rating": "1.6538",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Toronto Eagles",
-      "power_rating": "1.6857",
-      "momentum_rating": "1.6373",
-      "games_played": "16",
+      "power_rating": "1.6222",
+      "momentum_rating": "1.5506",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Vaughan Rangers",
-      "power_rating": "1.4524",
-      "momentum_rating": "1.8156",
-      "games_played": "14",
+      "power_rating": "1.6175",
+      "momentum_rating": "2.4213",
+      "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Humber Valley Sharks",
-      "power_rating": "0.4302",
-      "momentum_rating": "0.888",
-      "games_played": "16",
+      "power_rating": "0.5011",
+      "momentum_rating": "0.3234",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "West Mall Lightning",
-      "power_rating": "-0.9441",
-      "momentum_rating": "-0.2107",
-      "games_played": "18",
+      "power_rating": "-1.0724",
+      "momentum_rating": "-0.0766",
+      "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Vaughan Rangers Blue",
-      "power_rating": "-2.9462",
-      "momentum_rating": "-3.899",
-      "games_played": "15",
+      "power_rating": "-3.0169",
+      "momentum_rating": "-4.2123",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Duffield Devils",
-      "power_rating": "-4.7114",
-      "momentum_rating": "-3.902",
-      "games_played": "15",
+      "power_rating": "-4.6628",
+      "momentum_rating": "-4.0301",
+      "games_played": "16",
       "rank_change": 0
     }
   ],
@@ -84,13 +84,13 @@
     },
     {
       "team": "Toronto Eagles",
-      "gp": "16",
+      "gp": "17",
       "w": "11",
       "l": "2",
-      "t": "3",
+      "t": "4",
       "gf": "73",
       "ga": "30",
-      "pts": "25"
+      "pts": "26"
     },
     {
       "team": "Vaughan Panthers",
@@ -104,52 +104,52 @@
     },
     {
       "team": "Vaughan Rangers",
-      "gp": "14",
-      "w": "8",
+      "gp": "15",
+      "w": "9",
       "l": "4",
       "t": "2",
-      "gf": "61",
-      "ga": "30",
-      "pts": "18"
+      "gf": "69",
+      "ga": "33",
+      "pts": "20"
     },
     {
       "team": "Humber Valley Sharks",
-      "gp": "16",
+      "gp": "17",
       "w": "7",
       "l": "8",
-      "t": "1",
+      "t": "2",
       "gf": "49",
       "ga": "38",
-      "pts": "15"
+      "pts": "16"
     },
     {
       "team": "West Mall Lightning",
-      "gp": "18",
+      "gp": "19",
       "w": "5",
-      "l": "11",
+      "l": "12",
       "t": "2",
-      "gf": "45",
-      "ga": "59",
+      "gf": "48",
+      "ga": "67",
       "pts": "12"
     },
     {
       "team": "Vaughan Rangers Blue",
-      "gp": "15",
-      "w": "3",
+      "gp": "16",
+      "w": "4",
       "l": "12",
       "t": "0",
-      "gf": "28",
-      "ga": "78",
-      "pts": "6"
+      "gf": "33",
+      "ga": "82",
+      "pts": "8"
     },
     {
       "team": "Duffield Devils",
-      "gp": "15",
+      "gp": "16",
       "w": "0",
-      "l": "15",
+      "l": "16",
       "t": "0",
-      "gf": "11",
-      "ga": "120",
+      "gf": "15",
+      "ga": "125",
       "pts": "0"
     }
   ],
@@ -711,10 +711,37 @@
       "home_score": "1",
       "arena": "Scotiabank Pond 3",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-18",
+      "away": "Duffield Devils",
+      "away_score": "4",
+      "home": "Vaughan Rangers Blue",
+      "home_score": "5",
+      "arena": "Vaughan Sports Village C",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-18",
+      "away": "Toronto Eagles",
+      "away_score": "0",
+      "home": "Humber Valley Sharks",
+      "home_score": "0",
+      "arena": "Ford Performance Centre 2",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-18",
+      "away": "West Mall Lightning",
+      "away_score": "3",
+      "home": "Vaughan Rangers",
+      "home_score": "8",
+      "arena": "Al Palladini West",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 0,
+    "added": 3,
     "changed": 0,
     "removed": 0
   },
