@@ -1,56 +1,56 @@
 {
-  "as_of_toronto": "2026-12-19",
+  "as_of_toronto": "2026-12-20",
   "division": "GTHL U14 AA East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 68,
+  "game_count": 70,
   "team_count": 7,
   "rankings": [
     {
       "rank": "1",
       "team": "North Toronto",
-      "power_rating": "1.4253",
-      "momentum_rating": "3.2868",
+      "power_rating": "1.4225",
+      "momentum_rating": "3.5322",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "East Enders Ticats",
-      "power_rating": "1.2623",
-      "momentum_rating": "1.544",
-      "games_played": "20",
+      "power_rating": "1.2629",
+      "momentum_rating": "1.6465",
+      "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Leaside Flames",
-      "power_rating": "0.717",
-      "momentum_rating": "1.4725",
-      "games_played": "18",
+      "power_rating": "0.7934",
+      "momentum_rating": "0.6818",
+      "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Ted Reeve Thunder",
-      "power_rating": "-0.5378",
-      "momentum_rating": "-2.4165",
-      "games_played": "20",
+      "power_rating": "-0.6076",
+      "momentum_rating": "-2.7554",
+      "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "North York Knights",
-      "power_rating": "-0.7946",
-      "momentum_rating": "-1.0122",
-      "games_played": "18",
+      "power_rating": "-0.7985",
+      "momentum_rating": "-0.5392",
+      "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Markham Islanders",
-      "power_rating": "-0.8718",
-      "momentum_rating": "-1.555",
+      "power_rating": "-0.8722",
+      "momentum_rating": "-1.2249",
       "games_played": "20",
       "rank_change": 0
     },
@@ -58,7 +58,7 @@
       "rank": "7",
       "team": "Scarborough Ice Raiders",
       "power_rating": "-1.2004",
-      "momentum_rating": "-1.3196",
+      "momentum_rating": "-1.3411",
       "games_played": "20",
       "rank_change": 0
     }
@@ -76,23 +76,23 @@
     },
     {
       "team": "East Enders Ticats",
-      "gp": "20",
-      "w": "13",
+      "gp": "21",
+      "w": "14",
       "l": "6",
       "t": "1",
-      "gf": "66",
-      "ga": "41",
-      "pts": "27"
+      "gf": "69",
+      "ga": "42",
+      "pts": "29"
     },
     {
       "team": "Leaside Flames",
-      "gp": "18",
-      "w": "11",
+      "gp": "19",
+      "w": "12",
       "l": "5",
       "t": "2",
-      "gf": "59",
-      "ga": "46",
-      "pts": "24"
+      "gf": "63",
+      "ga": "47",
+      "pts": "26"
     },
     {
       "team": "Markham Islanders",
@@ -106,22 +106,22 @@
     },
     {
       "team": "Ted Reeve Thunder",
-      "gp": "20",
+      "gp": "21",
       "w": "5",
-      "l": "11",
+      "l": "12",
       "t": "4",
-      "gf": "47",
-      "ga": "60",
+      "gf": "48",
+      "ga": "64",
       "pts": "14"
     },
     {
       "team": "North York Knights",
-      "gp": "18",
+      "gp": "19",
       "w": "4",
-      "l": "9",
+      "l": "10",
       "t": "5",
-      "gf": "41",
-      "ga": "52",
+      "gf": "42",
+      "ga": "55",
       "pts": "13"
     },
     {
@@ -747,10 +747,28 @@
       "home_score": "5",
       "arena": "Scotiabank Pond 1",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "East Enders Ticats",
+      "away_score": "3",
+      "home": "North York Knights",
+      "home_score": "1",
+      "arena": "St. Michaels",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Ted Reeve Thunder",
+      "away_score": "1",
+      "home": "Leaside Flames",
+      "home_score": "4",
+      "arena": "Leaside Memorial B",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 1,
+    "added": 2,
     "changed": 0,
     "removed": 0
   },

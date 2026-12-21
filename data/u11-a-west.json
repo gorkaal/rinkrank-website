@@ -1,77 +1,87 @@
 {
-  "as_of_toronto": "2026-12-19",
+  "as_of_toronto": "2026-12-20",
   "division": "GTHL U11 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 62,
+  "game_count": 64,
   "team_count": 8,
   "rankings": [
     {
       "rank": "1",
       "team": "Humber Valley Sharks",
-      "power_rating": "2.2055",
-      "momentum_rating": "0.1443",
+      "power_rating": "2.2064",
+      "momentum_rating": "0.1002",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Toronto Eagles",
-      "power_rating": "1.4468",
-      "momentum_rating": "1.9648",
-      "games_played": "16",
+      "power_rating": "1.536",
+      "momentum_rating": "2.1258",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Duffield Devils",
-      "power_rating": "0.7648",
-      "momentum_rating": "0.3888",
-      "games_played": "15",
+      "power_rating": "0.6783",
+      "momentum_rating": "0.1353",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Vaughan Rangers",
-      "power_rating": "0.2136",
-      "momentum_rating": "-0.0318",
-      "games_played": "15",
+      "power_rating": "0.1142",
+      "momentum_rating": "-0.6693",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "The Attack",
-      "power_rating": "-0.4741",
-      "momentum_rating": "-0.9929",
+      "power_rating": "-0.4837",
+      "momentum_rating": "-0.9229",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "George Bell Titans",
-      "power_rating": "-0.8561",
-      "momentum_rating": "-0.1804",
-      "games_played": "15",
+      "power_rating": "-0.7659",
+      "momentum_rating": "0.1405",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Vaughan Panthers",
-      "power_rating": "-1.3412",
-      "momentum_rating": "-0.1602",
+      "power_rating": "-1.3255",
+      "momentum_rating": "0.0429",
       "games_played": "15",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "West Mall Lightning",
-      "power_rating": "-1.9594",
-      "momentum_rating": "-1.1327",
+      "power_rating": "-1.9599",
+      "momentum_rating": "-0.9525",
       "games_played": "16",
       "rank_change": 0
     }
   ],
   "standings": [
+    {
+      "team": "Toronto Eagles",
+      "gp": "17",
+      "w": "12",
+      "l": "3",
+      "t": "2",
+      "gf": "67",
+      "ga": "32",
+      "pts": "26"
+    },
     {
       "team": "Humber Valley Sharks",
       "gp": "16",
@@ -83,33 +93,23 @@
       "pts": "25"
     },
     {
-      "team": "Toronto Eagles",
+      "team": "Duffield Devils",
       "gp": "16",
-      "w": "11",
-      "l": "3",
-      "t": "2",
-      "gf": "64",
-      "ga": "32",
-      "pts": "24"
+      "w": "7",
+      "l": "4",
+      "t": "5",
+      "gf": "52",
+      "ga": "41",
+      "pts": "19"
     },
     {
       "team": "Vaughan Rangers",
-      "gp": "15",
+      "gp": "16",
       "w": "7",
-      "l": "4",
+      "l": "5",
       "t": "4",
       "gf": "40",
-      "ga": "38",
-      "pts": "18"
-    },
-    {
-      "team": "Duffield Devils",
-      "gp": "15",
-      "w": "7",
-      "l": "4",
-      "t": "4",
-      "gf": "50",
-      "ga": "39",
+      "ga": "41",
       "pts": "18"
     },
     {
@@ -134,13 +134,13 @@
     },
     {
       "team": "George Bell Titans",
-      "gp": "15",
+      "gp": "16",
       "w": "2",
       "l": "9",
-      "t": "4",
-      "gf": "29",
-      "ga": "47",
-      "pts": "8"
+      "t": "5",
+      "gf": "31",
+      "ga": "49",
+      "pts": "9"
     },
     {
       "team": "West Mall Lightning",
@@ -711,10 +711,28 @@
       "home_score": "1",
       "arena": "CWENCH Centre Etobicoke 2",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Duffield Devils",
+      "away_score": "2",
+      "home": "George Bell Titans",
+      "home_score": "2",
+      "arena": "George Bell Arena",
+      "source": "gthl_team_detail"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Vaughan Rangers",
+      "away_score": "0",
+      "home": "Toronto Eagles",
+      "home_score": "3",
+      "arena": "Chesswood 1",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 1,
+    "added": 2,
     "changed": 0,
     "removed": 0
   },
