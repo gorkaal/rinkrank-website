@@ -1,155 +1,155 @@
 {
-  "as_of_toronto": "2026-12-20",
+  "as_of_toronto": "2026-12-21",
   "division": "GTHL U11 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 64,
+  "game_count": 68,
   "team_count": 8,
   "rankings": [
     {
       "rank": "1",
       "team": "Humber Valley Sharks",
-      "power_rating": "2.2064",
-      "momentum_rating": "0.1002",
-      "games_played": "16",
+      "power_rating": "2.2498",
+      "momentum_rating": "0.8537",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Toronto Eagles",
-      "power_rating": "1.536",
-      "momentum_rating": "2.1258",
-      "games_played": "17",
+      "power_rating": "1.589",
+      "momentum_rating": "2.131",
+      "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Duffield Devils",
-      "power_rating": "0.6783",
-      "momentum_rating": "0.1353",
-      "games_played": "16",
+      "power_rating": "0.7889",
+      "momentum_rating": "1.0202",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Vaughan Rangers",
-      "power_rating": "0.1142",
-      "momentum_rating": "-0.6693",
-      "games_played": "16",
+      "power_rating": "0.0701",
+      "momentum_rating": "-1.3543",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "The Attack",
-      "power_rating": "-0.4837",
-      "momentum_rating": "-0.9229",
-      "games_played": "16",
+      "power_rating": "-0.5396",
+      "momentum_rating": "-0.7032",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "George Bell Titans",
-      "power_rating": "-0.7659",
-      "momentum_rating": "0.1405",
-      "games_played": "16",
+      "power_rating": "-0.8351",
+      "momentum_rating": "-0.5216",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Vaughan Panthers",
-      "power_rating": "-1.3255",
-      "momentum_rating": "0.0429",
-      "games_played": "15",
+      "power_rating": "-1.2442",
+      "momentum_rating": "0.2938",
+      "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "West Mall Lightning",
-      "power_rating": "-1.9599",
-      "momentum_rating": "-0.9525",
-      "games_played": "16",
+      "power_rating": "-2.079",
+      "momentum_rating": "-1.7196",
+      "games_played": "17",
       "rank_change": 0
     }
   ],
   "standings": [
     {
       "team": "Toronto Eagles",
-      "gp": "17",
-      "w": "12",
+      "gp": "18",
+      "w": "13",
       "l": "3",
       "t": "2",
-      "gf": "67",
+      "gf": "70",
       "ga": "32",
-      "pts": "26"
+      "pts": "28"
     },
     {
       "team": "Humber Valley Sharks",
-      "gp": "16",
-      "w": "12",
+      "gp": "17",
+      "w": "13",
       "l": "3",
       "t": "1",
-      "gf": "80",
-      "ga": "32",
-      "pts": "25"
+      "gf": "84",
+      "ga": "33",
+      "pts": "27"
     },
     {
       "team": "Duffield Devils",
-      "gp": "16",
-      "w": "7",
+      "gp": "17",
+      "w": "8",
       "l": "4",
       "t": "5",
-      "gf": "52",
+      "gf": "57",
       "ga": "41",
-      "pts": "19"
+      "pts": "21"
     },
     {
       "team": "Vaughan Rangers",
-      "gp": "16",
+      "gp": "17",
       "w": "7",
-      "l": "5",
+      "l": "6",
       "t": "4",
-      "gf": "40",
-      "ga": "41",
+      "gf": "41",
+      "ga": "45",
       "pts": "18"
     },
     {
       "team": "The Attack",
-      "gp": "16",
+      "gp": "17",
       "w": "6",
-      "l": "7",
+      "l": "8",
       "t": "3",
       "gf": "49",
-      "ga": "53",
+      "ga": "56",
       "pts": "15"
     },
     {
       "team": "Vaughan Panthers",
-      "gp": "15",
-      "w": "4",
+      "gp": "16",
+      "w": "5",
       "l": "10",
       "t": "1",
-      "gf": "45",
-      "ga": "74",
-      "pts": "9"
+      "gf": "48",
+      "ga": "76",
+      "pts": "11"
     },
     {
       "team": "George Bell Titans",
-      "gp": "16",
+      "gp": "17",
       "w": "2",
-      "l": "9",
+      "l": "10",
       "t": "5",
-      "gf": "31",
-      "ga": "49",
+      "gf": "33",
+      "ga": "52",
       "pts": "9"
     },
     {
       "team": "West Mall Lightning",
-      "gp": "16",
+      "gp": "17",
       "w": "2",
-      "l": "11",
+      "l": "12",
       "t": "3",
       "gf": "42",
-      "ga": "84",
+      "ga": "89",
       "pts": "7"
     }
   ],
@@ -729,10 +729,46 @@
       "home_score": "3",
       "arena": "Chesswood 1",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-20",
+      "away": "George Bell Titans",
+      "away_score": "2",
+      "home": "Vaughan Panthers",
+      "home_score": "3",
+      "arena": "Vaughan Sports Village B",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-20",
+      "away": "Humber Valley Sharks",
+      "away_score": "4",
+      "home": "Vaughan Rangers",
+      "home_score": "1",
+      "arena": "Vaughan Sports Village C",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-20",
+      "away": "The Attack",
+      "away_score": "0",
+      "home": "Toronto Eagles",
+      "home_score": "3",
+      "arena": "Lambton",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-20",
+      "away": "West Mall Lightning",
+      "away_score": "0",
+      "home": "Duffield Devils",
+      "home_score": "5",
+      "arena": "Scotiabank Pond 2",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 2,
+    "added": 4,
     "changed": 0,
     "removed": 0
   },

@@ -1,137 +1,137 @@
 {
-  "as_of_toronto": "2026-12-20",
+  "as_of_toronto": "2026-12-21",
   "division": "GTHL U11 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 148,
+  "game_count": 149,
   "team_count": 16,
   "rankings": [
     {
       "rank": "1",
       "team": "North Toronto",
-      "power_rating": "3.7794",
-      "momentum_rating": "2.1784",
+      "power_rating": "3.7687",
+      "momentum_rating": "2.0283",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "North Toronto Green",
-      "power_rating": "2.4104",
-      "momentum_rating": "2.0039",
+      "power_rating": "2.3998",
+      "momentum_rating": "2.0611",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "2.1467",
-      "momentum_rating": "2.6808",
+      "power_rating": "2.1568",
+      "momentum_rating": "2.7615",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Avenue Road Ducks",
-      "power_rating": "2.026",
-      "momentum_rating": "1.3955",
+      "power_rating": "2.0158",
+      "momentum_rating": "1.2689",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Forest Hill",
-      "power_rating": "1.0132",
-      "momentum_rating": "1.6575",
+      "power_rating": "1.024",
+      "momentum_rating": "1.8588",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Leaside Flames",
-      "power_rating": "0.8531",
-      "momentum_rating": "1.0267",
+      "power_rating": "0.8543",
+      "momentum_rating": "1.1361",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "North York Knights",
-      "power_rating": "0.7736",
-      "momentum_rating": "0.5752",
+      "power_rating": "0.7639",
+      "momentum_rating": "0.7757",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Vaughan Rangers East",
-      "power_rating": "0.6214",
-      "momentum_rating": "-0.9099",
+      "power_rating": "0.6202",
+      "momentum_rating": "-0.9298",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "West Hill Golden Hawks",
-      "power_rating": "0.6099",
-      "momentum_rating": "0.9513",
+      "power_rating": "0.6098",
+      "momentum_rating": "1.0441",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Ted Reeve Thunder",
-      "power_rating": "-0.0941",
-      "momentum_rating": "1.8223",
+      "power_rating": "-0.1062",
+      "momentum_rating": "1.7197",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "York Mills",
-      "power_rating": "-0.3493",
-      "momentum_rating": "0.1465",
+      "power_rating": "-0.36",
+      "momentum_rating": "0.0802",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "12",
       "team": "Hillcrest Canadiens",
-      "power_rating": "-1.4593",
-      "momentum_rating": "-0.6875",
+      "power_rating": "-1.4396",
+      "momentum_rating": "-0.5272",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "13",
       "team": "Markham Islanders",
-      "power_rating": "-2.6953",
-      "momentum_rating": "-3.6993",
+      "power_rating": "-2.6831",
+      "momentum_rating": "-3.7825",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "14",
       "team": "Toronto Aeros",
-      "power_rating": "-2.9625",
-      "momentum_rating": "-1.7649",
-      "games_played": "18",
+      "power_rating": "-2.7491",
+      "momentum_rating": "-1.3331",
+      "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "15",
       "team": "Victoria Village Mustangs",
-      "power_rating": "-3.1088",
-      "momentum_rating": "-3.2438",
+      "power_rating": "-3.1087",
+      "momentum_rating": "-3.2107",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "16",
       "team": "Goulding Park Rangers",
-      "power_rating": "-3.5644",
-      "momentum_rating": "-4.1327",
-      "games_played": "19",
+      "power_rating": "-3.7667",
+      "momentum_rating": "-4.9512",
+      "games_played": "20",
       "rank_change": 0
     }
   ],
@@ -267,6 +267,16 @@
       "pts": "8"
     },
     {
+      "team": "Toronto Aeros",
+      "gp": "19",
+      "w": "2",
+      "l": "15",
+      "t": "2",
+      "gf": "29",
+      "ga": "76",
+      "pts": "6"
+    },
+    {
       "team": "Victoria Village Mustangs",
       "gp": "20",
       "w": "2",
@@ -277,23 +287,13 @@
       "pts": "6"
     },
     {
-      "team": "Toronto Aeros",
-      "gp": "18",
-      "w": "1",
-      "l": "15",
-      "t": "2",
-      "gf": "24",
-      "ga": "76",
-      "pts": "4"
-    },
-    {
       "team": "Goulding Park Rangers",
-      "gp": "19",
+      "gp": "20",
       "w": "0",
-      "l": "16",
+      "l": "17",
       "t": "3",
       "gf": "23",
-      "ga": "121",
+      "ga": "126",
       "pts": "3"
     }
   ],
@@ -1628,6 +1628,15 @@
       "home": "Leaside Flames",
       "home_score": "6",
       "arena": "Scotiabank Pond 3",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-20",
+      "away": "Goulding Park Rangers",
+      "away_score": "0",
+      "home": "Toronto Aeros",
+      "home_score": "5",
+      "arena": "Chesswood 2",
       "source": "gthl_schedule"
     }
   ],
