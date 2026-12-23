@@ -1,72 +1,72 @@
 {
-  "as_of_toronto": "2026-12-18",
+  "as_of_toronto": "2026-12-22",
   "division": "GTHL U18 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 78,
+  "game_count": 81,
   "team_count": 8,
   "rankings": [
     {
       "rank": "1",
       "team": "North Toronto",
-      "power_rating": "2.4799",
-      "momentum_rating": "2.2827",
-      "games_played": "19",
+      "power_rating": "2.5669",
+      "momentum_rating": "2.97",
+      "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Forest Hill",
-      "power_rating": "1.7116",
-      "momentum_rating": "0.4211",
+      "power_rating": "1.7083",
+      "momentum_rating": "0.2839",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Avenue Road Ducks",
-      "power_rating": "1.5395",
-      "momentum_rating": "3.2921",
+      "power_rating": "1.5313",
+      "momentum_rating": "2.9777",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Victoria Village Mustangs",
-      "power_rating": "1.1867",
-      "momentum_rating": "2.0956",
-      "games_played": "18",
+      "power_rating": "1.1804",
+      "momentum_rating": "1.8839",
+      "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-0.247",
-      "momentum_rating": "-0.5413",
-      "games_played": "19",
+      "power_rating": "-0.3274",
+      "momentum_rating": "-0.0303",
+      "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "York Mills",
-      "power_rating": "-1.1531",
-      "momentum_rating": "-0.969",
+      "power_rating": "-1.1489",
+      "momentum_rating": "-1.0854",
       "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Ted Reeve Thunder",
-      "power_rating": "-2.2612",
-      "momentum_rating": "-2.4122",
+      "power_rating": "-2.2577",
+      "momentum_rating": "-2.7145",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Leaside Flames",
-      "power_rating": "-3.2563",
-      "momentum_rating": "-4.169",
+      "power_rating": "-3.2528",
+      "momentum_rating": "-4.2854",
       "games_played": "21",
       "rank_change": 0
     }
@@ -74,13 +74,13 @@
   "standings": [
     {
       "team": "North Toronto",
-      "gp": "19",
-      "w": "16",
+      "gp": "21",
+      "w": "17",
       "l": "1",
-      "t": "2",
-      "gf": "108",
-      "ga": "33",
-      "pts": "34"
+      "t": "3",
+      "gf": "116",
+      "ga": "35",
+      "pts": "37"
     },
     {
       "team": "Forest Hill",
@@ -104,23 +104,23 @@
     },
     {
       "team": "Scarborough Ice Raiders",
-      "gp": "19",
+      "gp": "21",
       "w": "10",
-      "l": "6",
-      "t": "3",
-      "gf": "57",
-      "ga": "59",
-      "pts": "23"
+      "l": "7",
+      "t": "4",
+      "gf": "61",
+      "ga": "69",
+      "pts": "24"
     },
     {
       "team": "Victoria Village Mustangs",
-      "gp": "18",
+      "gp": "20",
       "w": "10",
       "l": "7",
-      "t": "1",
-      "gf": "81",
-      "ga": "52",
-      "pts": "21"
+      "t": "3",
+      "gf": "87",
+      "ga": "58",
+      "pts": "23"
     },
     {
       "team": "York Mills",
@@ -855,10 +855,37 @@
       "home_score": "2",
       "arena": "Leaside Memorial A",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Scarborough Ice Raiders",
+      "away_score": "4",
+      "home": "Victoria Village Mustangs",
+      "home_score": "4",
+      "arena": "Don Mills Arena",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-20",
+      "away": "Scarborough Ice Raiders",
+      "away_score": "0",
+      "home": "North Toronto",
+      "home_score": "6",
+      "arena": "North Toronto",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-21",
+      "away": "Victoria Village Mustangs",
+      "away_score": "2",
+      "home": "North Toronto",
+      "home_score": "2",
+      "arena": "North Toronto",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 2,
+    "added": 3,
     "changed": 0,
     "removed": 0
   },

@@ -1,16 +1,16 @@
 {
-  "as_of_toronto": "2026-12-21",
+  "as_of_toronto": "2026-12-22",
   "division": "GTHL U10 AA East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 116,
+  "game_count": 117,
   "team_count": 12,
   "rankings": [
     {
       "rank": "1",
       "team": "Ted Reeve Thunder",
       "power_rating": "3.0006",
-      "momentum_rating": "3.9158",
+      "momentum_rating": "4.1669",
       "games_played": "20",
       "rank_change": 0
     },
@@ -18,7 +18,7 @@
       "rank": "2",
       "team": "North Toronto",
       "power_rating": "2.6686",
-      "momentum_rating": "0.656",
+      "momentum_rating": "0.5844",
       "games_played": "18",
       "rank_change": 0
     },
@@ -26,7 +26,7 @@
       "rank": "3",
       "team": "Goulding Park Rangers",
       "power_rating": "1.9093",
-      "momentum_rating": "1.2777",
+      "momentum_rating": "1.2317",
       "games_played": "20",
       "rank_change": 0
     },
@@ -34,55 +34,55 @@
       "rank": "4",
       "team": "North York Knights",
       "power_rating": "1.5402",
-      "momentum_rating": "1.3661",
+      "momentum_rating": "1.5905",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Avenue Road Ducks",
-      "power_rating": "1.3959",
-      "momentum_rating": "1.3396",
+      "power_rating": "1.3958",
+      "momentum_rating": "1.695",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Leaside Flames",
-      "power_rating": "0.3193",
-      "momentum_rating": "-0.8091",
+      "power_rating": "0.3192",
+      "momentum_rating": "-0.6776",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Markham Islanders",
-      "power_rating": "-1.4746",
-      "momentum_rating": "-1.1472",
+      "power_rating": "-1.4745",
+      "momentum_rating": "-0.8207",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Scarborough Young Bruins",
-      "power_rating": "-1.5549",
-      "momentum_rating": "-1.472",
-      "games_played": "20",
+      "power_rating": "-1.5824",
+      "momentum_rating": "-1.6021",
+      "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Toronto Aeros",
-      "power_rating": "-1.6768",
-      "momentum_rating": "-0.113",
+      "power_rating": "-1.6767",
+      "momentum_rating": "0.0781",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Forest Hill",
-      "power_rating": "-1.8791",
-      "momentum_rating": "-1.569",
+      "power_rating": "-1.8804",
+      "momentum_rating": "-1.6379",
       "games_played": "20",
       "rank_change": 0
     },
@@ -90,16 +90,16 @@
       "rank": "11",
       "team": "West Hill Golden Hawks",
       "power_rating": "-2.0598",
-      "momentum_rating": "-2.0225",
+      "momentum_rating": "-2.1362",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "12",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-2.1887",
-      "momentum_rating": "-1.4225",
-      "games_played": "19",
+      "power_rating": "-2.1598",
+      "momentum_rating": "-2.4722",
+      "games_played": "20",
       "rank_change": 0
     }
   ],
@@ -166,13 +166,13 @@
     },
     {
       "team": "Scarborough Young Bruins",
-      "gp": "20",
+      "gp": "21",
       "w": "7",
       "l": "13",
-      "t": "0",
-      "gf": "43",
-      "ga": "85",
-      "pts": "14"
+      "t": "1",
+      "gf": "46",
+      "ga": "88",
+      "pts": "15"
     },
     {
       "team": "West Hill Golden Hawks",
@@ -185,6 +185,16 @@
       "pts": "12"
     },
     {
+      "team": "Scarborough Ice Raiders",
+      "gp": "20",
+      "w": "4",
+      "l": "13",
+      "t": "3",
+      "gf": "39",
+      "ga": "90",
+      "pts": "11"
+    },
+    {
       "team": "Markham Islanders",
       "gp": "20",
       "w": "4",
@@ -193,16 +203,6 @@
       "gf": "36",
       "ga": "71",
       "pts": "11"
-    },
-    {
-      "team": "Scarborough Ice Raiders",
-      "gp": "19",
-      "w": "4",
-      "l": "13",
-      "t": "2",
-      "gf": "36",
-      "ga": "87",
-      "pts": "10"
     },
     {
       "team": "Toronto Aeros",
@@ -1269,10 +1269,19 @@
       "home_score": "3",
       "arena": "Herbert Carnegie",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-21",
+      "away": "Scarborough Young Bruins",
+      "away_score": "3",
+      "home": "Scarborough Ice Raiders",
+      "home_score": "3",
+      "arena": "Don Montgomery 1",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 4,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },

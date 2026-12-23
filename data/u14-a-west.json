@@ -1,96 +1,96 @@
 {
-  "as_of_toronto": "2026-12-21",
+  "as_of_toronto": "2026-12-22",
   "division": "GTHL U14 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 92,
+  "game_count": 93,
   "team_count": 11,
   "rankings": [
     {
       "rank": "1",
       "team": "MHL-Port Credit Storm",
-      "power_rating": "2.6495",
-      "momentum_rating": "2.4461",
+      "power_rating": "2.6079",
+      "momentum_rating": "2.3372",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "2",
-      "team": "Vaughan Rangers",
-      "power_rating": "1.6773",
-      "momentum_rating": "1.2905",
+      "team": "West Mall Lightning",
+      "power_rating": "1.5039",
+      "momentum_rating": "3.5026",
       "games_played": "17",
-      "rank_change": 0
+      "rank_change": 1
     },
     {
       "rank": "3",
-      "team": "West Mall Lightning",
-      "power_rating": "1.4853",
-      "momentum_rating": "3.3439",
-      "games_played": "17",
-      "rank_change": 0
+      "team": "Vaughan Rangers",
+      "power_rating": "1.3109",
+      "momentum_rating": "0.2887",
+      "games_played": "18",
+      "rank_change": -1
     },
     {
       "rank": "4",
       "team": "Toronto Wolverines",
-      "power_rating": "0.571",
-      "momentum_rating": "0.9119",
+      "power_rating": "0.588",
+      "momentum_rating": "0.7873",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "MHL-Heartland Dragons",
-      "power_rating": "0.4017",
-      "momentum_rating": "1.1959",
+      "power_rating": "0.4004",
+      "momentum_rating": "0.8093",
       "games_played": "17",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Humber Valley Sharks",
-      "power_rating": "0.2585",
-      "momentum_rating": "-0.1926",
+      "power_rating": "0.2589",
+      "momentum_rating": "0.1411",
       "games_played": "17",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "7",
       "team": "MHL-Lorne Park Clarkson Wild",
-      "power_rating": "0.0746",
-      "momentum_rating": "0.1378",
+      "power_rating": "0.0976",
+      "momentum_rating": "0.1465",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "MHL-Erindale Spitfires",
-      "power_rating": "-0.9613",
-      "momentum_rating": "-1.6014",
-      "games_played": "17",
-      "rank_change": 1
+      "power_rating": "-0.5927",
+      "momentum_rating": "-0.1974",
+      "games_played": "18",
+      "rank_change": 0
     },
     {
       "rank": "9",
       "team": "George Bell Titans",
-      "power_rating": "-1.0344",
-      "momentum_rating": "-1.3386",
+      "power_rating": "-1.0508",
+      "momentum_rating": "-1.7092",
       "games_played": "18",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Toronto Eagles",
-      "power_rating": "-2.1567",
-      "momentum_rating": "-2.3987",
+      "power_rating": "-2.1602",
+      "momentum_rating": "-2.566",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "The Attack",
-      "power_rating": "-2.9655",
-      "momentum_rating": "-3.7947",
+      "power_rating": "-2.964",
+      "momentum_rating": "-3.5401",
       "games_played": "16",
       "rank_change": 0
     }
@@ -108,12 +108,12 @@
     },
     {
       "team": "Vaughan Rangers",
-      "gp": "17",
+      "gp": "18",
       "w": "11",
-      "l": "3",
+      "l": "4",
       "t": "3",
-      "gf": "79",
-      "ga": "38",
+      "gf": "80",
+      "ga": "44",
       "pts": "25"
     },
     {
@@ -178,13 +178,13 @@
     },
     {
       "team": "MHL-Erindale Spitfires",
-      "gp": "17",
-      "w": "5",
+      "gp": "18",
+      "w": "6",
       "l": "9",
       "t": "3",
-      "gf": "51",
-      "ga": "68",
-      "pts": "13"
+      "gf": "57",
+      "ga": "69",
+      "pts": "15"
     },
     {
       "team": "Toronto Eagles",
@@ -1035,10 +1035,19 @@
       "home_score": "0",
       "arena": "Westwood 1",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-21",
+      "away": "Vaughan Rangers",
+      "away_score": "1",
+      "home": "MHL-Erindale Spitfires",
+      "home_score": "6",
+      "arena": "Mississauga Sports and Entertainment Centre 2",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 4,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },

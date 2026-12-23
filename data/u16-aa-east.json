@@ -1,69 +1,79 @@
 {
-  "as_of_toronto": "2026-12-20",
+  "as_of_toronto": "2026-12-22",
   "division": "GTHL U16 AA East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 68,
+  "game_count": 70,
   "team_count": 7,
   "rankings": [
     {
       "rank": "1",
-      "team": "Forest Hill",
-      "power_rating": "2.0799",
-      "momentum_rating": "0.8214",
-      "games_played": "20",
-      "rank_change": 0
+      "team": "Markham Islanders",
+      "power_rating": "2.1712",
+      "momentum_rating": "2.7881",
+      "games_played": "21",
+      "rank_change": 1
     },
     {
       "rank": "2",
-      "team": "Markham Islanders",
-      "power_rating": "1.988",
-      "momentum_rating": "1.8214",
+      "team": "Forest Hill",
+      "power_rating": "2.0717",
+      "momentum_rating": "0.5575",
       "games_played": "20",
-      "rank_change": 0
+      "rank_change": -1
     },
     {
       "rank": "3",
       "team": "North York Knights",
-      "power_rating": "0.7961",
-      "momentum_rating": "0.9714",
+      "power_rating": "0.7933",
+      "momentum_rating": "0.6825",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Ted Reeve Thunder",
-      "power_rating": "0.3712",
-      "momentum_rating": "0.0714",
-      "games_played": "20",
+      "power_rating": "0.1884",
+      "momentum_rating": "-0.3952",
+      "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "East Enders Ticats",
-      "power_rating": "-0.8755",
-      "momentum_rating": "-0.4286",
-      "games_played": "19",
+      "power_rating": "-0.9248",
+      "momentum_rating": "0.1881",
+      "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "North Toronto",
-      "power_rating": "-2.0091",
-      "momentum_rating": "0.1714",
-      "games_played": "18",
+      "power_rating": "-1.9575",
+      "momentum_rating": "-0.4008",
+      "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Scarborough Young Bruins",
-      "power_rating": "-2.3506",
-      "momentum_rating": "-3.4286",
+      "power_rating": "-2.3424",
+      "momentum_rating": "-3.4202",
       "games_played": "21",
       "rank_change": 0
     }
   ],
   "standings": [
+    {
+      "team": "Markham Islanders",
+      "gp": "21",
+      "w": "16",
+      "l": "4",
+      "t": "1",
+      "gf": "102",
+      "ga": "41",
+      "pts": "33"
+    },
     {
       "team": "Forest Hill",
       "gp": "20",
@@ -75,23 +85,13 @@
       "pts": "31"
     },
     {
-      "team": "Markham Islanders",
-      "gp": "20",
-      "w": "15",
-      "l": "4",
-      "t": "1",
-      "gf": "96",
-      "ga": "41",
-      "pts": "31"
-    },
-    {
       "team": "Ted Reeve Thunder",
-      "gp": "20",
+      "gp": "21",
       "w": "12",
-      "l": "7",
+      "l": "8",
       "t": "1",
       "gf": "57",
-      "ga": "47",
+      "ga": "53",
       "pts": "25"
     },
     {
@@ -106,13 +106,23 @@
     },
     {
       "team": "East Enders Ticats",
-      "gp": "19",
+      "gp": "20",
       "w": "6",
       "l": "11",
-      "t": "2",
-      "gf": "58",
-      "ga": "79",
-      "pts": "14"
+      "t": "3",
+      "gf": "59",
+      "ga": "80",
+      "pts": "15"
+    },
+    {
+      "team": "North Toronto",
+      "gp": "19",
+      "w": "2",
+      "l": "14",
+      "t": "3",
+      "gf": "28",
+      "ga": "70",
+      "pts": "7"
     },
     {
       "team": "Scarborough Young Bruins",
@@ -123,16 +133,6 @@
       "gf": "37",
       "ga": "99",
       "pts": "7"
-    },
-    {
-      "team": "North Toronto",
-      "gp": "18",
-      "w": "2",
-      "l": "14",
-      "t": "2",
-      "gf": "27",
-      "ga": "69",
-      "pts": "6"
     }
   ],
   "games": [
@@ -747,10 +747,28 @@
       "home_score": "6",
       "arena": "Victoria Village",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-20",
+      "away": "Markham Islanders",
+      "away_score": "6",
+      "home": "Ted Reeve Thunder",
+      "home_score": "0",
+      "arena": "Ted Reeve",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-20",
+      "away": "North Toronto",
+      "away_score": "1",
+      "home": "East Enders Ticats",
+      "home_score": "1",
+      "arena": "Scarborough Gardens",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 0,
+    "added": 2,
     "changed": 0,
     "removed": 0
   },

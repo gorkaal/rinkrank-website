@@ -1,146 +1,156 @@
 {
-  "as_of_toronto": "2026-12-18",
+  "as_of_toronto": "2026-12-22",
   "division": "GTHL U18 AA",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 124,
+  "game_count": 135,
   "team_count": 13,
   "rankings": [
     {
       "rank": "1",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "2.778",
-      "momentum_rating": "1.662",
-      "games_played": "18",
-      "rank_change": 0
-    },
-    {
-      "rank": "2",
-      "team": "Mississauga North Stars",
-      "power_rating": "2.6623",
-      "momentum_rating": "3.6291",
-      "games_played": "18",
-      "rank_change": 0
-    },
-    {
-      "rank": "3",
-      "team": "Mississauga Rattlers",
-      "power_rating": "2.4786",
-      "momentum_rating": "3.3862",
-      "games_played": "18",
-      "rank_change": 0
-    },
-    {
-      "rank": "4",
-      "team": "North York Knights",
-      "power_rating": "0.9145",
-      "momentum_rating": "1.2635",
-      "games_played": "19",
-      "rank_change": 0
-    },
-    {
-      "rank": "5",
-      "team": "Mississauga Beast",
-      "power_rating": "0.8049",
-      "momentum_rating": "1.0492",
-      "games_played": "18",
-      "rank_change": 0
-    },
-    {
-      "rank": "6",
-      "team": "Leaside Flames",
-      "power_rating": "0.7171",
-      "momentum_rating": "1.5531",
+      "power_rating": "2.9442",
+      "momentum_rating": "3.3738",
       "games_played": "21",
       "rank_change": 0
     },
     {
+      "rank": "2",
+      "team": "Mississauga Rattlers",
+      "power_rating": "2.4395",
+      "momentum_rating": "3.7539",
+      "games_played": "20",
+      "rank_change": 1
+    },
+    {
+      "rank": "3",
+      "team": "Mississauga North Stars",
+      "power_rating": "2.2334",
+      "momentum_rating": "-0.4432",
+      "games_played": "21",
+      "rank_change": -1
+    },
+    {
+      "rank": "4",
+      "team": "Mississauga Beast",
+      "power_rating": "0.839",
+      "momentum_rating": "1.5353",
+      "games_played": "19",
+      "rank_change": 1
+    },
+    {
+      "rank": "5",
+      "team": "Leaside Flames",
+      "power_rating": "0.7504",
+      "momentum_rating": "2.2289",
+      "games_played": "21",
+      "rank_change": 1
+    },
+    {
+      "rank": "6",
+      "team": "North York Knights",
+      "power_rating": "0.7276",
+      "momentum_rating": "0.5455",
+      "games_played": "21",
+      "rank_change": -2
+    },
+    {
       "rank": "7",
       "team": "Ted Reeve Thunder",
-      "power_rating": "0.431",
-      "momentum_rating": "-0.2302",
-      "games_played": "20",
+      "power_rating": "0.4692",
+      "momentum_rating": "-0.2918",
+      "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Mississauga Terriers",
-      "power_rating": "0.0649",
-      "momentum_rating": "-2.1157",
-      "games_played": "18",
+      "power_rating": "0.1814",
+      "momentum_rating": "0.1132",
+      "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Streetsville Tigers",
-      "power_rating": "-0.2138",
-      "momentum_rating": "0.1072",
-      "games_played": "20",
+      "power_rating": "-0.3417",
+      "momentum_rating": "-1.6853",
+      "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "North Toronto",
-      "power_rating": "-0.9734",
-      "momentum_rating": "-1.2675",
-      "games_played": "19",
+      "power_rating": "-0.7509",
+      "momentum_rating": "-1.0435",
+      "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "Vaughan Rangers",
-      "power_rating": "-2.4088",
-      "momentum_rating": "-3.1422",
-      "games_played": "20",
+      "power_rating": "-2.4211",
+      "momentum_rating": "-2.6212",
+      "games_played": "22",
       "rank_change": 0
     },
     {
       "rank": "12",
       "team": "Humber Valley Sharks",
-      "power_rating": "-3.4244",
-      "momentum_rating": "-4.3968",
-      "games_played": "20",
+      "power_rating": "-3.4097",
+      "momentum_rating": "-3.882",
+      "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "13",
       "team": "Toronto Royals",
-      "power_rating": "-3.8307",
-      "momentum_rating": "-1.4977",
-      "games_played": "19",
+      "power_rating": "-3.6611",
+      "momentum_rating": "-1.5837",
+      "games_played": "21",
       "rank_change": 0
     }
   ],
   "standings": [
     {
-      "team": "Mississauga North Stars",
-      "gp": "18",
-      "w": "15",
+      "team": "Scarborough Ice Raiders",
+      "gp": "21",
+      "w": "18",
       "l": "2",
       "t": "1",
-      "gf": "94",
-      "ga": "40",
-      "pts": "31"
+      "gf": "116",
+      "ga": "36",
+      "pts": "37"
     },
     {
-      "team": "Scarborough Ice Raiders",
-      "gp": "18",
-      "w": "15",
-      "l": "2",
+      "team": "Mississauga North Stars",
+      "gp": "21",
+      "w": "17",
+      "l": "3",
       "t": "1",
-      "gf": "104",
-      "ga": "34",
-      "pts": "31"
+      "gf": "103",
+      "ga": "55",
+      "pts": "35"
     },
     {
       "team": "Mississauga Rattlers",
-      "gp": "18",
-      "w": "13",
+      "gp": "20",
+      "w": "15",
       "l": "2",
       "t": "3",
-      "gf": "78",
-      "ga": "41",
-      "pts": "29"
+      "gf": "97",
+      "ga": "44",
+      "pts": "33"
+    },
+    {
+      "team": "North York Knights",
+      "gp": "21",
+      "w": "13",
+      "l": "7",
+      "t": "1",
+      "gf": "73",
+      "ga": "40",
+      "pts": "27"
     },
     {
       "team": "Leaside Flames",
@@ -153,93 +163,83 @@
       "pts": "25"
     },
     {
-      "team": "North York Knights",
-      "gp": "19",
-      "w": "11",
-      "l": "7",
-      "t": "1",
-      "gf": "68",
-      "ga": "39",
-      "pts": "23"
-    },
-    {
       "team": "Mississauga Beast",
-      "gp": "18",
+      "gp": "19",
       "w": "8",
-      "l": "5",
+      "l": "6",
       "t": "5",
-      "gf": "65",
-      "ga": "51",
+      "gf": "66",
+      "ga": "53",
       "pts": "21"
     },
     {
       "team": "Mississauga Terriers",
-      "gp": "18",
-      "w": "9",
-      "l": "8",
+      "gp": "20",
+      "w": "10",
+      "l": "9",
       "t": "1",
-      "gf": "71",
-      "ga": "58",
-      "pts": "19"
+      "gf": "78",
+      "ga": "63",
+      "pts": "21"
     },
     {
       "team": "Streetsville Tigers",
-      "gp": "20",
+      "gp": "21",
       "w": "9",
-      "l": "11",
+      "l": "12",
       "t": "0",
-      "gf": "71",
-      "ga": "68",
+      "gf": "76",
+      "ga": "75",
       "pts": "18"
     },
     {
-      "team": "Ted Reeve Thunder",
-      "gp": "20",
+      "team": "North Toronto",
+      "gp": "21",
       "w": "7",
-      "l": "10",
+      "l": "11",
       "t": "3",
-      "gf": "78",
-      "ga": "71",
+      "gf": "72",
+      "ga": "87",
       "pts": "17"
     },
     {
-      "team": "North Toronto",
-      "gp": "19",
-      "w": "6",
-      "l": "10",
+      "team": "Ted Reeve Thunder",
+      "gp": "21",
+      "w": "7",
+      "l": "11",
       "t": "3",
-      "gf": "61",
-      "ga": "77",
-      "pts": "15"
+      "gf": "81",
+      "ga": "75",
+      "pts": "17"
     },
     {
       "team": "Humber Valley Sharks",
-      "gp": "20",
+      "gp": "21",
       "w": "4",
-      "l": "16",
+      "l": "17",
       "t": "0",
-      "gf": "48",
-      "ga": "133",
+      "gf": "50",
+      "ga": "145",
       "pts": "8"
     },
     {
       "team": "Vaughan Rangers",
-      "gp": "20",
+      "gp": "22",
       "w": "2",
-      "l": "15",
+      "l": "17",
       "t": "3",
-      "gf": "43",
-      "ga": "96",
+      "gf": "47",
+      "ga": "106",
       "pts": "7"
     },
     {
       "team": "Toronto Royals",
-      "gp": "19",
+      "gp": "21",
       "w": "2",
-      "l": "17",
+      "l": "19",
       "t": "0",
-      "gf": "34",
-      "ga": "133",
+      "gf": "35",
+      "ga": "141",
       "pts": "4"
     }
   ],
@@ -1359,10 +1359,109 @@
       "home_score": "4",
       "arena": "Vic Johnston",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-18",
+      "away": "Scarborough Ice Raiders",
+      "away_score": "2",
+      "home": "Mississauga Beast",
+      "home_score": "1",
+      "arena": "Herbert Carnegie",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-18",
+      "away": "Streetsville Tigers",
+      "away_score": "5",
+      "home": "North Toronto",
+      "home_score": "7",
+      "arena": "Forest Hill/Larry Grossman",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-18",
+      "away": "Ted Reeve Thunder",
+      "away_score": "3",
+      "home": "Mississauga North Stars",
+      "home_score": "4",
+      "arena": "Scotiabank Pond 2",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-18",
+      "away": "Vaughan Rangers",
+      "away_score": "1",
+      "home": "North York Knights",
+      "home_score": "4",
+      "arena": "Chesswood 4",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Mississauga Rattlers",
+      "away_score": "7",
+      "home": "Toronto Royals",
+      "home_score": "1",
+      "arena": "Westwood 5",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-20",
+      "away": "Humber Valley Sharks",
+      "away_score": "2",
+      "home": "Mississauga Rattlers",
+      "home_score": "12",
+      "arena": "Mississauga Sports and Entertainment Centre 2",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-20",
+      "away": "Mississauga North Stars",
+      "away_score": "5",
+      "home": "North Toronto",
+      "home_score": "4",
+      "arena": "Herbert Carnegie",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-20",
+      "away": "Scarborough Ice Raiders",
+      "away_score": "2",
+      "home": "Mississauga Terriers",
+      "home_score": "1",
+      "arena": "Mississauga Sports and Entertainment Centre 3",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-21",
+      "away": "Mississauga North Stars",
+      "away_score": "0",
+      "home": "Scarborough Ice Raiders",
+      "home_score": "8",
+      "arena": "Scotiabank Pond 2",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-21",
+      "away": "Mississauga Terriers",
+      "away_score": "6",
+      "home": "Vaughan Rangers",
+      "home_score": "3",
+      "arena": "Vaughan Sports Village C",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Toronto Royals",
+      "away_score": "0",
+      "home": "North York Knights",
+      "home_score": "1",
+      "arena": "Forest Hill/Larry Grossman",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 1,
+    "added": 11,
     "changed": 0,
     "removed": 0
   },
