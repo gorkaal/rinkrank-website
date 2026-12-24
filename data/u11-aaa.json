@@ -1,5 +1,5 @@
 {
-  "as_of_toronto": "2026-12-22",
+  "as_of_toronto": "2026-12-23",
   "division": "GTHL U11 AAA",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
@@ -52,7 +52,7 @@
       "power_rating": "-0.3027",
       "momentum_rating": "0.5343",
       "games_played": "19",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "7",
@@ -60,7 +60,7 @@
       "power_rating": "-0.3743",
       "momentum_rating": "0.3968",
       "games_played": "18",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "8",
@@ -1218,7 +1218,7 @@
     }
   ],
   "changes": {
-    "added": 2,
+    "added": 0,
     "changed": 0,
     "removed": 0
   },

@@ -1,88 +1,88 @@
 {
-  "as_of_toronto": "2026-12-22",
+  "as_of_toronto": "2026-12-23",
   "division": "GTHL U13 AA East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 99,
+  "game_count": 100,
   "team_count": 10,
   "rankings": [
     {
       "rank": "1",
       "team": "Ted Reeve Thunder",
-      "power_rating": "3.1575",
-      "momentum_rating": "3.7691",
+      "power_rating": "3.157",
+      "momentum_rating": "3.7959",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Toronto Aeros",
-      "power_rating": "1.7837",
-      "momentum_rating": "2.4207",
+      "power_rating": "1.7839",
+      "momentum_rating": "2.4769",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "North Toronto",
-      "power_rating": "1.6968",
-      "momentum_rating": "1.4586",
+      "power_rating": "1.6919",
+      "momentum_rating": "1.5044",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Leaside Flames",
-      "power_rating": "1.0281",
-      "momentum_rating": "-0.2386",
-      "games_played": "20",
+      "power_rating": "0.9318",
+      "momentum_rating": "-0.4001",
+      "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Markham Islanders",
-      "power_rating": "0.458",
-      "momentum_rating": "0.8823",
+      "power_rating": "0.4624",
+      "momentum_rating": "0.9228",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "North York Knights",
-      "power_rating": "0.1947",
-      "momentum_rating": "-0.0994",
+      "power_rating": "0.1941",
+      "momentum_rating": "-0.0604",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "West Hill Golden Hawks",
-      "power_rating": "-0.6559",
-      "momentum_rating": "-0.2642",
+      "power_rating": "-0.6515",
+      "momentum_rating": "-0.2796",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "East Enders Ticats",
-      "power_rating": "-1.2807",
-      "momentum_rating": "-1.7914",
-      "games_played": "19",
+      "power_rating": "-1.1795",
+      "momentum_rating": "-1.8306",
+      "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-3.1493",
-      "momentum_rating": "-3.0319",
+      "power_rating": "-3.1533",
+      "momentum_rating": "-3.031",
       "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Scarborough Young Bruins",
-      "power_rating": "-3.2329",
-      "momentum_rating": "-3.1052",
+      "power_rating": "-3.2369",
+      "momentum_rating": "-3.0982",
       "games_played": "21",
       "rank_change": 0
     }
@@ -120,13 +120,13 @@
     },
     {
       "team": "Leaside Flames",
-      "gp": "20",
+      "gp": "21",
       "w": "10",
       "l": "5",
-      "t": "5",
-      "gf": "62",
-      "ga": "33",
-      "pts": "25"
+      "t": "6",
+      "gf": "65",
+      "ga": "36",
+      "pts": "26"
     },
     {
       "team": "Markham Islanders",
@@ -160,13 +160,13 @@
     },
     {
       "team": "East Enders Ticats",
-      "gp": "19",
+      "gp": "20",
       "w": "4",
       "l": "11",
-      "t": "4",
-      "gf": "47",
-      "ga": "76",
-      "pts": "12"
+      "t": "5",
+      "gf": "50",
+      "ga": "79",
+      "pts": "13"
     },
     {
       "team": "Scarborough Ice Raiders",
@@ -1079,6 +1079,15 @@
       "home": "Scarborough Ice Raiders",
       "home_score": "4",
       "arena": "Don Montgomery 2",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Leaside Flames",
+      "away_score": "3",
+      "home": "East Enders Ticats",
+      "home_score": "3",
+      "arena": "Scarborough Centennial Arena",
       "source": "gthl_schedule"
     }
   ],

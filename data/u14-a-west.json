@@ -1,40 +1,40 @@
 {
-  "as_of_toronto": "2026-12-22",
+  "as_of_toronto": "2026-12-23",
   "division": "GTHL U14 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 93,
+  "game_count": 94,
   "team_count": 11,
   "rankings": [
     {
       "rank": "1",
       "team": "MHL-Port Credit Storm",
       "power_rating": "2.6079",
-      "momentum_rating": "2.3372",
+      "momentum_rating": "2.2897",
       "games_played": "16",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "West Mall Lightning",
-      "power_rating": "1.5039",
-      "momentum_rating": "3.5026",
+      "power_rating": "1.5036",
+      "momentum_rating": "3.4144",
       "games_played": "17",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Vaughan Rangers",
-      "power_rating": "1.3109",
-      "momentum_rating": "0.2887",
+      "power_rating": "1.3111",
+      "momentum_rating": "0.0382",
       "games_played": "18",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Toronto Wolverines",
-      "power_rating": "0.588",
-      "momentum_rating": "0.7873",
+      "power_rating": "0.5882",
+      "momentum_rating": "0.8295",
       "games_played": "16",
       "rank_change": 0
     },
@@ -42,7 +42,7 @@
       "rank": "5",
       "team": "MHL-Heartland Dragons",
       "power_rating": "0.4004",
-      "momentum_rating": "0.8093",
+      "momentum_rating": "0.5795",
       "games_played": "17",
       "rank_change": 0
     },
@@ -50,23 +50,23 @@
       "rank": "6",
       "team": "Humber Valley Sharks",
       "power_rating": "0.2589",
-      "momentum_rating": "0.1411",
+      "momentum_rating": "0.2218",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "MHL-Lorne Park Clarkson Wild",
-      "power_rating": "0.0976",
-      "momentum_rating": "0.1465",
-      "games_played": "16",
+      "power_rating": "0.0945",
+      "momentum_rating": "0.6685",
+      "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "MHL-Erindale Spitfires",
       "power_rating": "-0.5927",
-      "momentum_rating": "-0.1974",
+      "momentum_rating": "-0.2793",
       "games_played": "18",
       "rank_change": 0
     },
@@ -74,7 +74,7 @@
       "rank": "9",
       "team": "George Bell Titans",
       "power_rating": "-1.0508",
-      "momentum_rating": "-1.7092",
+      "momentum_rating": "-1.8361",
       "games_played": "18",
       "rank_change": 0
     },
@@ -82,16 +82,16 @@
       "rank": "10",
       "team": "Toronto Eagles",
       "power_rating": "-2.1602",
-      "momentum_rating": "-2.566",
+      "momentum_rating": "-2.7227",
       "games_played": "17",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "The Attack",
-      "power_rating": "-2.964",
-      "momentum_rating": "-3.5401",
-      "games_played": "16",
+      "power_rating": "-2.9609",
+      "momentum_rating": "-3.2034",
+      "games_played": "17",
       "rank_change": 0
     }
   ],
@@ -148,13 +148,13 @@
     },
     {
       "team": "MHL-Lorne Park Clarkson Wild",
-      "gp": "16",
-      "w": "8",
+      "gp": "17",
+      "w": "9",
       "l": "6",
       "t": "2",
-      "gf": "43",
-      "ga": "40",
-      "pts": "18"
+      "gf": "48",
+      "ga": "42",
+      "pts": "20"
     },
     {
       "team": "Humber Valley Sharks",
@@ -198,12 +198,12 @@
     },
     {
       "team": "The Attack",
-      "gp": "16",
+      "gp": "17",
       "w": "0",
-      "l": "15",
+      "l": "16",
       "t": "1",
-      "gf": "28",
-      "ga": "83",
+      "gf": "30",
+      "ga": "88",
       "pts": "1"
     }
   ],
@@ -1043,6 +1043,15 @@
       "home": "MHL-Erindale Spitfires",
       "home_score": "6",
       "arena": "Mississauga Sports and Entertainment Centre 2",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "The Attack",
+      "away_score": "2",
+      "home": "MHL-Lorne Park Clarkson Wild",
+      "home_score": "5",
+      "arena": "Mississauga Sports and Entertainment Centre 3",
       "source": "gthl_schedule"
     }
   ],

@@ -1,73 +1,73 @@
 {
-  "as_of_toronto": "2026-12-22",
+  "as_of_toronto": "2026-12-23",
   "division": "GTHL U18 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 81,
+  "game_count": 83,
   "team_count": 8,
   "rankings": [
     {
       "rank": "1",
       "team": "North Toronto",
-      "power_rating": "2.5669",
-      "momentum_rating": "2.97",
+      "power_rating": "2.5593",
+      "momentum_rating": "2.9599",
       "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Forest Hill",
-      "power_rating": "1.7083",
-      "momentum_rating": "0.2839",
+      "power_rating": "1.7119",
+      "momentum_rating": "0.269",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Avenue Road Ducks",
-      "power_rating": "1.5313",
-      "momentum_rating": "2.9777",
+      "power_rating": "1.5319",
+      "momentum_rating": "3.0736",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Victoria Village Mustangs",
-      "power_rating": "1.1804",
-      "momentum_rating": "1.8839",
-      "games_played": "20",
+      "power_rating": "1.2033",
+      "momentum_rating": "1.469",
+      "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-0.3274",
-      "momentum_rating": "-0.0303",
-      "games_played": "21",
+      "power_rating": "-0.2472",
+      "momentum_rating": "-0.1282",
+      "games_played": "22",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "York Mills",
-      "power_rating": "-1.1489",
-      "momentum_rating": "-1.0854",
+      "power_rating": "-1.1537",
+      "momentum_rating": "-1.0763",
       "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Ted Reeve Thunder",
-      "power_rating": "-2.2577",
-      "momentum_rating": "-2.7145",
-      "games_played": "20",
+      "power_rating": "-2.2739",
+      "momentum_rating": "-2.2907",
+      "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Leaside Flames",
-      "power_rating": "-3.2528",
-      "momentum_rating": "-4.2854",
-      "games_played": "21",
+      "power_rating": "-3.3317",
+      "momentum_rating": "-4.2763",
+      "games_played": "22",
       "rank_change": 0
     }
   ],
@@ -93,6 +93,16 @@
       "pts": "28"
     },
     {
+      "team": "Scarborough Ice Raiders",
+      "gp": "22",
+      "w": "11",
+      "l": "7",
+      "t": "4",
+      "gf": "67",
+      "ga": "70",
+      "pts": "26"
+    },
+    {
       "team": "Avenue Road Ducks",
       "gp": "18",
       "w": "11",
@@ -103,24 +113,14 @@
       "pts": "25"
     },
     {
-      "team": "Scarborough Ice Raiders",
-      "gp": "21",
-      "w": "10",
-      "l": "7",
-      "t": "4",
-      "gf": "61",
-      "ga": "69",
-      "pts": "24"
-    },
-    {
       "team": "Victoria Village Mustangs",
-      "gp": "20",
-      "w": "10",
+      "gp": "21",
+      "w": "11",
       "l": "7",
       "t": "3",
-      "gf": "87",
-      "ga": "58",
-      "pts": "23"
+      "gf": "93",
+      "ga": "60",
+      "pts": "25"
     },
     {
       "team": "York Mills",
@@ -134,22 +134,22 @@
     },
     {
       "team": "Ted Reeve Thunder",
-      "gp": "20",
+      "gp": "21",
       "w": "2",
-      "l": "17",
+      "l": "18",
       "t": "1",
-      "gf": "46",
-      "ga": "109",
+      "gf": "48",
+      "ga": "115",
       "pts": "5"
     },
     {
       "team": "Leaside Flames",
-      "gp": "21",
+      "gp": "22",
       "w": "0",
-      "l": "20",
+      "l": "21",
       "t": "1",
-      "gf": "28",
-      "ga": "131",
+      "gf": "29",
+      "ga": "137",
       "pts": "1"
     }
   ],
@@ -882,10 +882,28 @@
       "home_score": "2",
       "arena": "North Toronto",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Scarborough Ice Raiders",
+      "away_score": "6",
+      "home": "Leaside Flames",
+      "home_score": "1",
+      "arena": "Goulding Park",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Victoria Village Mustangs",
+      "away_score": "6",
+      "home": "Ted Reeve Thunder",
+      "home_score": "2",
+      "arena": "Ted Reeve",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 3,
+    "added": 2,
     "changed": 0,
     "removed": 0
   },
