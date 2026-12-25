@@ -1,112 +1,112 @@
 {
-  "as_of_toronto": "2026-12-23",
+  "as_of_toronto": "2026-12-24",
   "division": "GTHL U14 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 159,
+  "game_count": 160,
   "team_count": 16,
   "rankings": [
     {
       "rank": "1",
       "team": "Leaside Flames",
-      "power_rating": "1.9092",
-      "momentum_rating": "3.0409",
+      "power_rating": "1.9138",
+      "momentum_rating": "3.0592",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Avenue Road Ducks",
-      "power_rating": "1.9018",
-      "momentum_rating": "1.3314",
+      "power_rating": "1.9068",
+      "momentum_rating": "1.3347",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Forest Hill",
-      "power_rating": "1.7165",
-      "momentum_rating": "1.4729",
+      "power_rating": "1.722",
+      "momentum_rating": "1.3977",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "North Toronto",
-      "power_rating": "1.3977",
-      "momentum_rating": "1.9584",
+      "power_rating": "1.3972",
+      "momentum_rating": "1.9593",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "0.694",
-      "momentum_rating": "0.9459",
+      "power_rating": "0.6896",
+      "momentum_rating": "0.8724",
       "games_played": "21",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Victoria Village Mustangs",
-      "power_rating": "0.5586",
-      "momentum_rating": "-0.1508",
+      "power_rating": "0.5584",
+      "momentum_rating": "-0.2227",
       "games_played": "19",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Ted Reeve Thunder",
-      "power_rating": "0.3794",
-      "momentum_rating": "-0.0361",
-      "games_played": "20",
+      "power_rating": "0.2648",
+      "momentum_rating": "0.1482",
+      "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Leaside Flames Gold",
-      "power_rating": "0.1448",
-      "momentum_rating": "-0.054",
+      "power_rating": "0.1452",
+      "momentum_rating": "-0.0217",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "North York Knights",
-      "power_rating": "0.1365",
-      "momentum_rating": "2.4936",
+      "power_rating": "0.1416",
+      "momentum_rating": "2.448",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Markham Islanders",
-      "power_rating": "-0.3831",
-      "momentum_rating": "-0.8372",
+      "power_rating": "-0.3883",
+      "momentum_rating": "-0.8488",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "Vaughan Rangers East",
-      "power_rating": "-0.4252",
-      "momentum_rating": "0.786",
+      "power_rating": "-0.4247",
+      "momentum_rating": "0.7305",
       "games_played": "18",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "12",
       "team": "Victoria Village Mustangs Blue",
-      "power_rating": "-0.5069",
-      "momentum_rating": "-0.9336",
+      "power_rating": "-0.5119",
+      "momentum_rating": "-0.9644",
       "games_played": "20",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "13",
       "team": "West Hill Golden Hawks",
-      "power_rating": "-0.8088",
-      "momentum_rating": "-2.3328",
+      "power_rating": "-0.809",
+      "momentum_rating": "-2.3447",
       "games_played": "21",
       "rank_change": 0
     },
@@ -114,24 +114,24 @@
       "rank": "14",
       "team": "Toronto Aeros",
       "power_rating": "-1.4507",
-      "momentum_rating": "-1.3618",
+      "momentum_rating": "-1.441",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "15",
       "team": "York Mills",
-      "power_rating": "-2.0287",
-      "momentum_rating": "-3.8924",
+      "power_rating": "-2.0291",
+      "momentum_rating": "-3.9609",
       "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "16",
       "team": "Willowdale Hawks",
-      "power_rating": "-3.2352",
-      "momentum_rating": "-2.4306",
-      "games_played": "21",
+      "power_rating": "-3.1256",
+      "momentum_rating": "-2.1458",
+      "games_played": "22",
       "rank_change": 0
     }
   ],
@@ -187,14 +187,14 @@
       "pts": "26"
     },
     {
-      "team": "North York Knights",
-      "gp": "19",
-      "w": "8",
-      "l": "5",
+      "team": "Ted Reeve Thunder",
+      "gp": "21",
+      "w": "9",
+      "l": "6",
       "t": "6",
-      "gf": "44",
-      "ga": "36",
-      "pts": "22"
+      "gf": "58",
+      "ga": "46",
+      "pts": "24"
     },
     {
       "team": "Victoria Village Mustangs",
@@ -207,13 +207,13 @@
       "pts": "22"
     },
     {
-      "team": "Ted Reeve Thunder",
-      "gp": "20",
+      "team": "North York Knights",
+      "gp": "19",
       "w": "8",
-      "l": "6",
+      "l": "5",
       "t": "6",
-      "gf": "55",
-      "ga": "44",
+      "gf": "44",
+      "ga": "36",
       "pts": "22"
     },
     {
@@ -288,12 +288,12 @@
     },
     {
       "team": "Willowdale Hawks",
-      "gp": "21",
+      "gp": "22",
       "w": "1",
-      "l": "19",
+      "l": "20",
       "t": "1",
-      "gf": "22",
-      "ga": "99",
+      "gf": "24",
+      "ga": "102",
       "pts": "3"
     }
   ],
@@ -1728,10 +1728,19 @@
       "home_score": "3",
       "arena": "Goulding Park",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Ted Reeve Thunder",
+      "away_score": "3",
+      "home": "Willowdale Hawks",
+      "home_score": "2",
+      "arena": "Forest Hill/Larry Grossman",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 4,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },

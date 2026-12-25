@@ -1,64 +1,64 @@
 {
-  "as_of_toronto": "2026-12-23",
+  "as_of_toronto": "2026-12-24",
   "division": "GTHL U18 A West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 65,
+  "game_count": 66,
   "team_count": 7,
   "rankings": [
     {
       "rank": "1",
       "team": "Avalanche",
-      "power_rating": "2.2178",
-      "momentum_rating": "0.938",
+      "power_rating": "2.2285",
+      "momentum_rating": "0.9386",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Vaughan Rangers",
-      "power_rating": "2.0268",
-      "momentum_rating": "2.438",
+      "power_rating": "2.0306",
+      "momentum_rating": "2.5246",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Toronto Eagles",
-      "power_rating": "1.2937",
-      "momentum_rating": "1.688",
+      "power_rating": "1.2887",
+      "momentum_rating": "1.6886",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Humber Valley Sharks",
-      "power_rating": "0.5174",
-      "momentum_rating": "-0.9041",
-      "games_played": "18",
+      "power_rating": "0.4057",
+      "momentum_rating": "-1.2879",
+      "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Toronto Wolverines",
-      "power_rating": "-1.1188",
-      "momentum_rating": "0.0959",
+      "power_rating": "-1.1337",
+      "momentum_rating": "0.0558",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Duffield Devils",
-      "power_rating": "-1.9078",
-      "momentum_rating": "-1.4436",
-      "games_played": "18",
+      "power_rating": "-1.7954",
+      "momentum_rating": "-1.1942",
+      "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Vaughan Panthers",
-      "power_rating": "-3.0291",
-      "momentum_rating": "-2.812",
+      "power_rating": "-3.0244",
+      "momentum_rating": "-2.7254",
       "games_played": "19",
       "rank_change": 0
     }
@@ -96,13 +96,13 @@
     },
     {
       "team": "Humber Valley Sharks",
-      "gp": "18",
+      "gp": "19",
       "w": "9",
       "l": "6",
-      "t": "3",
-      "gf": "66",
-      "ga": "55",
-      "pts": "21"
+      "t": "4",
+      "gf": "72",
+      "ga": "61",
+      "pts": "22"
     },
     {
       "team": "Toronto Wolverines",
@@ -116,13 +116,13 @@
     },
     {
       "team": "Duffield Devils",
-      "gp": "18",
+      "gp": "19",
       "w": "2",
       "l": "14",
-      "t": "2",
-      "gf": "38",
-      "ga": "82",
-      "pts": "6"
+      "t": "3",
+      "gf": "44",
+      "ga": "88",
+      "pts": "7"
     },
     {
       "team": "Vaughan Panthers",
@@ -719,6 +719,15 @@
       "home": "Duffield Devils",
       "home_score": "3",
       "arena": "Herbert Carnegie",
+      "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Humber Valley Sharks",
+      "away_score": "6",
+      "home": "Duffield Devils",
+      "home_score": "6",
+      "arena": "Westwood 2",
       "source": "gthl_schedule"
     }
   ],

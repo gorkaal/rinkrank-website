@@ -1,72 +1,72 @@
 {
-  "as_of_toronto": "2026-12-22",
+  "as_of_toronto": "2026-12-24",
   "division": "GTHL U16 AA West",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 107,
+  "game_count": 108,
   "team_count": 11,
   "rankings": [
     {
       "rank": "1",
       "team": "Mississauga Beast",
-      "power_rating": "3.0969",
-      "momentum_rating": "2.9877",
+      "power_rating": "3.0857",
+      "momentum_rating": "2.896",
       "games_played": "20",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Greater Toronto Capitals",
-      "power_rating": "3.0337",
-      "momentum_rating": "4.035",
+      "power_rating": "3.0366",
+      "momentum_rating": "4.1035",
       "games_played": "21",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "3",
       "team": "Humber Valley Sharks",
-      "power_rating": "2.921",
-      "momentum_rating": "1.5972",
+      "power_rating": "2.9209",
+      "momentum_rating": "1.689",
       "games_played": "17",
-      "rank_change": -2
+      "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Mississauga Rattlers",
-      "power_rating": "0.3361",
-      "momentum_rating": "-0.4934",
+      "power_rating": "0.3357",
+      "momentum_rating": "-0.4309",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "West Mall Lightning",
-      "power_rating": "0.1018",
-      "momentum_rating": "0.2213",
+      "power_rating": "0.1023",
+      "momentum_rating": "0.3057",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "Vaughan Rangers",
-      "power_rating": "-0.476",
-      "momentum_rating": "-1.0466",
-      "games_played": "18",
-      "rank_change": 1
+      "power_rating": "-0.5429",
+      "momentum_rating": "-1.3133",
+      "games_played": "19",
+      "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Faustina Toros",
-      "power_rating": "-0.606",
-      "momentum_rating": "-2.0227",
+      "power_rating": "-0.6",
+      "momentum_rating": "-1.9992",
       "games_played": "20",
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Mississauga Terriers",
-      "power_rating": "-1.7012",
-      "momentum_rating": "-1.2983",
+      "power_rating": "-1.6987",
+      "momentum_rating": "-1.2546",
       "games_played": "20",
       "rank_change": 0
     },
@@ -74,23 +74,23 @@
       "rank": "9",
       "team": "Toronto Eagles",
       "power_rating": "-1.8182",
-      "momentum_rating": "-1.1017",
+      "momentum_rating": "-1.1275",
       "games_played": "20",
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "rank": "10",
       "team": "Mississauga North Stars",
-      "power_rating": "-1.8985",
-      "momentum_rating": "-1.1344",
-      "games_played": "20",
-      "rank_change": -1
+      "power_rating": "-1.8382",
+      "momentum_rating": "-1.1833",
+      "games_played": "21",
+      "rank_change": 0
     },
     {
       "rank": "11",
       "team": "Vaughan Panthers",
-      "power_rating": "-2.9895",
-      "momentum_rating": "-1.7441",
+      "power_rating": "-2.9833",
+      "momentum_rating": "-1.6853",
       "games_played": "19",
       "rank_change": 0
     }
@@ -158,23 +158,23 @@
     },
     {
       "team": "Vaughan Rangers",
-      "gp": "18",
+      "gp": "19",
       "w": "5",
       "l": "11",
-      "t": "2",
-      "gf": "35",
-      "ga": "60",
-      "pts": "12"
+      "t": "3",
+      "gf": "37",
+      "ga": "62",
+      "pts": "13"
     },
     {
       "team": "Mississauga North Stars",
-      "gp": "20",
+      "gp": "21",
       "w": "5",
       "l": "14",
-      "t": "1",
-      "gf": "50",
-      "ga": "96",
-      "pts": "11"
+      "t": "2",
+      "gf": "52",
+      "ga": "98",
+      "pts": "12"
     },
     {
       "team": "Toronto Eagles",
@@ -1170,11 +1170,20 @@
       "home_score": "1",
       "arena": "Erin Mills 1",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Vaughan Rangers",
+      "away_score": "2",
+      "home": "Mississauga North Stars",
+      "home_score": "2",
+      "arena": "Tomken 2",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 5,
-    "changed": 1,
+    "added": 1,
+    "changed": 0,
     "removed": 0
   },
   "quality": {

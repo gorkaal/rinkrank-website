@@ -1,96 +1,96 @@
 {
-  "as_of_toronto": "2026-12-22",
+  "as_of_toronto": "2026-12-24",
   "division": "GTHL U16 A East",
   "season": "2026–27",
   "status": "verified_against_official_GTHL_standings",
-  "game_count": 107,
+  "game_count": 108,
   "team_count": 11,
   "rankings": [
     {
       "rank": "1",
       "team": "Markham Islanders",
-      "power_rating": "3.3816",
-      "momentum_rating": "3.6355",
+      "power_rating": "3.381",
+      "momentum_rating": "3.7981",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "2",
       "team": "Toronto Aeros",
-      "power_rating": "1.9813",
-      "momentum_rating": "1.0632",
+      "power_rating": "1.9846",
+      "momentum_rating": "1.1697",
       "games_played": "18",
       "rank_change": 0
     },
     {
       "rank": "3",
       "team": "North Toronto",
-      "power_rating": "1.1511",
-      "momentum_rating": "2.4395",
+      "power_rating": "1.148",
+      "momentum_rating": "2.5522",
       "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "4",
       "team": "Leaside Flames",
-      "power_rating": "0.9623",
-      "momentum_rating": "0.576",
+      "power_rating": "0.9593",
+      "momentum_rating": "0.6764",
       "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "5",
       "team": "Avenue Road Ducks",
-      "power_rating": "0.7665",
-      "momentum_rating": "0.9814",
+      "power_rating": "0.7698",
+      "momentum_rating": "1.1168",
       "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "6",
       "team": "East Enders Ticats",
-      "power_rating": "0.4743",
-      "momentum_rating": "-0.0732",
-      "games_played": "19",
+      "power_rating": "0.405",
+      "momentum_rating": "-0.7486",
+      "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "7",
       "team": "Leaside Flames Gold",
-      "power_rating": "0.1094",
-      "momentum_rating": "0.3624",
+      "power_rating": "0.1028",
+      "momentum_rating": "0.5158",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "8",
       "team": "Ted Reeve Thunder",
-      "power_rating": "-1.1036",
-      "momentum_rating": "-0.8512",
-      "games_played": "18",
+      "power_rating": "-1.0313",
+      "momentum_rating": "-1.0555",
+      "games_played": "19",
       "rank_change": 0
     },
     {
       "rank": "9",
       "team": "Willowdale Hawks",
-      "power_rating": "-1.448",
-      "momentum_rating": "-2.7824",
+      "power_rating": "-1.4445",
+      "momentum_rating": "-2.7036",
       "games_played": "20",
       "rank_change": 0
     },
     {
       "rank": "10",
       "team": "West Hill Golden Hawks",
-      "power_rating": "-2.5234",
-      "momentum_rating": "-2.0324",
+      "power_rating": "-2.5235",
+      "momentum_rating": "-1.9536",
       "games_played": "21",
       "rank_change": 0
     },
     {
       "rank": "11",
       "team": "Scarborough Ice Raiders",
-      "power_rating": "-3.7515",
-      "momentum_rating": "-3.3186",
+      "power_rating": "-3.7513",
+      "momentum_rating": "-3.3678",
       "games_played": "19",
       "rank_change": 0
     }
@@ -148,13 +148,13 @@
     },
     {
       "team": "East Enders Ticats",
-      "gp": "19",
+      "gp": "20",
       "w": "9",
       "l": "9",
-      "t": "1",
-      "gf": "59",
-      "ga": "48",
-      "pts": "19"
+      "t": "2",
+      "gf": "61",
+      "ga": "50",
+      "pts": "20"
     },
     {
       "team": "Leaside Flames Gold",
@@ -168,13 +168,13 @@
     },
     {
       "team": "Ted Reeve Thunder",
-      "gp": "18",
+      "gp": "19",
       "w": "7",
       "l": "10",
-      "t": "1",
-      "gf": "43",
-      "ga": "67",
-      "pts": "15"
+      "t": "2",
+      "gf": "45",
+      "ga": "69",
+      "pts": "16"
     },
     {
       "team": "Willowdale Hawks",
@@ -1170,10 +1170,19 @@
       "home_score": "1",
       "arena": "Don Montgomery 1",
       "source": "gthl_schedule"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Ted Reeve Thunder",
+      "away_score": "2",
+      "home": "East Enders Ticats",
+      "home_score": "2",
+      "arena": "Scarborough Centennial Arena",
+      "source": "gthl_schedule"
     }
   ],
   "changes": {
-    "added": 5,
+    "added": 1,
     "changed": 0,
     "removed": 0
   },
